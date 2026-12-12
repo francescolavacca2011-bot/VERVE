@@ -1,5 +1,5 @@
-// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi Normali & Giochi Gratis + Trailer)
-import { writeFile } from "node:fs/promises";
+// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi Normali & Giochi Gratis + Trailer + Storico 7 giorni)
+import { readFile, writeFile } from "node:fs/promises";
 
 const REGIONS = ["IT", "FR", "ES", "EN", "GL"];
 const ITUNES_STORE = {
@@ -11,6 +11,7 @@ const ITUNES_STORE = {
 };
 const LIMIT_PER_BUCKET = 50;
 const FREE_GAMES_LIMIT = 10;
+const HISTORY_DAYS_LIMIT = 7;
 
 async function fetchSteamTrailer(appid) {
   if (!appid) return null;
@@ -218,6 +219,65 @@ async function fetchMovies() {
   return results.flat();
 }
 
+// 4. Aggiorna lo storico leggero degli ultimi 7 giorni per il Wrapped settimanale
+async function updateWeeklyHistory(items, updatedAt) {
+  const todayKey = updatedAt.slice(0, 10); // YYYY-MM-DD
+  let history = { updatedAt, days: [] };
+
+  try {
+    const rawHistory = await readFile("./trends-history.json", "utf8");
+    const parsed = JSON.parse(rawHistory);
+    if (parsed && Array.isArray(parsed.days)) {
+      history = parsed;
+    }
+  } catch {
+    // Primo avvio: trends-history.json non esiste ancora
+  }
+
+  // Calcola la posizione progressiva per regione e categoria (o sotto-tipo gioco)
+  const counters = new Map();
+  const compactEntries = items.map(item => {
+    const bucketKey = `${item.c}:${item.cat}:${item.gameType || "default"}`;
+    const nextRank = (counters.get(bucketKey) || 0) + 1;
+    counters.set(bucketKey, nextRank);
+
+    return {
+      id: item.id,
+      c: item.c,
+      cat: item.cat,
+      gameType: item.gameType || null,
+      title: item.title,
+      rank: nextRank,
+      score: item.score
+    };
+  });
+
+  // Sostituisce lo snapshot odierno se già presente e mantiene solo gli ultimi 7 giorni
+  const filteredDays = history.days.filter(d => d && d.date !== todayKey);
+  filteredDays.push({
+    date: todayKey,
+    entries: compactEntries
+  });
+
+  filteredDays.sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const recentDays = filteredDays.slice(-HISTORY_DAYS_LIMIT);
+
+  await writeFile(
+    "./trends-history.json",
+    JSON.stringify(
+      {
+        updatedAt,
+        days: recentDays
+      },
+      null,
+      2
+    ),
+    "utf8"
+  );
+
+  return recentDays.length;
+}
+
 async function main() {
   const [movies, series, normalGames, freeGames] = await Promise.all([
     fetchMovies(),
@@ -227,12 +287,13 @@ async function main() {
   ]);
 
   const items = [...movies, ...series, ...normalGames, ...freeGames];
+  const updatedAt = new Date().toISOString();
 
   await writeFile(
     "./trends-daily.json",
     JSON.stringify(
       {
-        updatedAt: new Date().toISOString(),
+        updatedAt,
         items
       },
       null,
@@ -241,8 +302,10 @@ async function main() {
     "utf8"
   );
 
+  const savedDays = await updateWeeklyHistory(items, updatedAt);
+
   console.log(
-    `Aggiornato trends-daily.json: ${items.length} titoli totali (${movies.length} film, ${series.length} serie, ${normalGames.length} giochi normali, ${freeGames.length} giochi gratis).`
+    `Aggiornato trends-daily.json (${items.length} titoli: ${movies.length} film, ${series.length} serie, ${normalGames.length} giochi normali, ${freeGames.length} giochi gratis) e trends-history.json (${savedDays}/${HISTORY_DAYS_LIMIT} giorni salvati).`
   );
 }
 
