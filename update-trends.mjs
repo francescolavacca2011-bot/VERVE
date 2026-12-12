@@ -1,4 +1,4 @@
-// update-trends.mjs — Motore giornaliero TRENDPULSE (Film, Serie TV, Giochi)
+// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi, Giochi Gratis Top 10)
 import { writeFile } from "node:fs/promises";
 
 const REGIONS = ["IT", "FR", "ES", "EN", "GL"];
@@ -11,6 +11,7 @@ const ITUNES_STORE = {
 };
 const STREAMING_PLATFORMS = ["Netflix", "Disney+", "Prime Video", "Apple TV+"];
 const LIMIT_PER_BUCKET = 50;
+const FREE_GAMES_LIMIT = 10;
 
 function mapStreamingPlatform(rawName, fallbackIndex) {
   const text = String(rawName || "").toLowerCase();
@@ -68,6 +69,62 @@ async function fetchGames() {
     }));
 
     out.push(...consoleSlice, ...pcSlice);
+  }
+
+  return out;
+}
+
+// 1b. Top 10 Giochi Gratis (Free to Play) senza API key con fallback sicuro
+async function fetchFreeGamesTop10() {
+  const fallbackFreeTitles = [
+    "Dota 2",
+    "Team Fortress 2",
+    "Apex Legends",
+    "Warframe",
+    "Path of Exile",
+    "Destiny 2",
+    "War Thunder",
+    "Brawlhalla",
+    "SMITE",
+    "World of Warships"
+  ];
+
+  let freePool = [];
+  try {
+    const res = await fetch("https://steamspy.com/api.php?request=tag&tag=Free+to+Play");
+    if (res.ok) {
+      const raw = await res.json();
+      freePool = Object.values(raw || {})
+        .filter(g => g && (g.name || g.title))
+        .sort((a, b) => Number(b.ccu || 0) - Number(a.ccu || 0))
+        .map(g => String(g.name || g.title).trim())
+        .filter(Boolean);
+    }
+  } catch {
+    freePool = [];
+  }
+
+  const baseList = freePool.length > 0 ? freePool : fallbackFreeTitles;
+  const maxIdx = Math.max(1, FREE_GAMES_LIMIT - 1);
+  const out = [];
+
+  for (const c of REGIONS) {
+    const top10 = baseList.slice(0, FREE_GAMES_LIMIT);
+    top10.forEach((title, idx) => {
+      const score = Math.min(100, Math.max(60, Math.round(96 - idx * 3)));
+      out.push({
+        id: `free-game-${c}-${idx + 1}`,
+        c,
+        cat: "free_game",
+        title,
+        plat: "PC",
+        free: true,
+        price: 0,
+        time: idx % 2 === 0 ? "Match 20m" : "Session 45m",
+        score,
+        rank: idx + 1
+      });
+    });
   }
 
   return out;
@@ -139,13 +196,14 @@ async function fetchMovies() {
 }
 
 async function main() {
-  const [movies, series, games] = await Promise.all([
+  const [movies, series, games, freeGames] = await Promise.all([
     fetchMovies(),
     fetchSeries(),
-    fetchGames()
+    fetchGames(),
+    fetchFreeGamesTop10()
   ]);
 
-  const items = [...movies, ...series, ...games];
+  const items = [...movies, ...series, ...games, ...freeGames];
 
   await writeFile(
     "./trends-daily.json",
@@ -161,7 +219,7 @@ async function main() {
   );
 
   console.log(
-    `Aggiornato trends-daily.json: ${items.length} titoli totali (${movies.length} film, ${series.length} serie, ${games.length} giochi).`
+    `Aggiornato trends-daily.json: ${items.length} titoli totali (${movies.length} film, ${series.length} serie, ${games.length} giochi, ${freeGames.length} giochi gratis).`
   );
 }
 
