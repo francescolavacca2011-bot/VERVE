@@ -9,9 +9,19 @@ const ITUNES_STORE = {
   EN: "gb",
   GL: "us"
 };
+const STREAMING_PLATFORMS = ["Netflix", "Disney+", "Prime Video", "Apple TV+"];
 const LIMIT_PER_BUCKET = 50;
 
-// 1. Giochi reali ordinati per giocatori attivi (SteamSpy pubblico, zero API key)
+function mapStreamingPlatform(rawName, fallbackIndex) {
+  const text = String(rawName || "").toLowerCase();
+  if (text.includes("netflix")) return "Netflix";
+  if (text.includes("disney")) return "Disney+";
+  if (text.includes("prime") || text.includes("amazon")) return "Prime Video";
+  if (text.includes("apple")) return "Apple TV+";
+  return STREAMING_PLATFORMS[fallbackIndex % STREAMING_PLATFORMS.length];
+}
+
+// 1. Giochi reali PC da SteamSpy + blocco console esplicito (PS5, Xbox, Switch)
 async function fetchGames() {
   const res = await fetch("https://steamspy.com/api.php?request=top100in2weeks");
   if (!res.ok) throw new Error(`SteamSpy error: ${res.status}`);
@@ -19,30 +29,51 @@ async function fetchGames() {
   const list = Object.values(raw || {}).sort((a, b) => Number(b.ccu || 0) - Number(a.ccu || 0));
   const maxCcu = Math.max(1, Number(list[0]?.ccu || 1));
 
+  const consoleCatalog = [
+    { id: "console-ps5-1", title: "Grand Theft Auto VI", plat: "PS5", time: "Story 120m", score: 98 },
+    { id: "console-ps5-2", title: "God of War Ragnarök", plat: "PS5", time: "Story 120m", score: 93 },
+    { id: "console-xbox-1", title: "Forza Horizon 5", plat: "Xbox", time: "Session 45m", score: 92 },
+    { id: "console-xbox-2", title: "Halo Infinite", plat: "Xbox", time: "Match 20m", score: 87 },
+    { id: "console-switch-1", title: "Mario Kart 8 Deluxe", plat: "Switch", time: "Match 20m", score: 95 },
+    { id: "console-switch-2", title: "The Legend of Zelda: Tears of the Kingdom", plat: "Switch", time: "Story 120m", score: 96 }
+  ];
+
   const out = [];
   const offsets = { IT: 0, FR: 2, ES: 4, EN: 1, GL: 0 };
-  const plats = ["PC", "PS5", "Switch"];
   const times = ["Match 20m", "Session 45m", "Story 120m"];
 
   for (const c of REGIONS) {
     const start = offsets[c] || 0;
-    list.slice(start, start + LIMIT_PER_BUCKET).forEach((g, idx) => {
+    const pcSlice = list.slice(start, start + (LIMIT_PER_BUCKET - consoleCatalog.length)).map((g, idx) => {
       const score = Math.min(100, Math.max(55, Math.round(62 + (Number(g.ccu || 1) / maxCcu) * 38 - idx * 0.2)));
-      out.push({
-        id: `game-${c}-${g.appid}-${idx}`,
+      return {
+        id: `game-pc-${c}-${g.appid}-${idx}`,
         c,
         cat: "game",
         title: g.name || "Game",
-        plat: plats[idx % plats.length],
+        plat: "PC",
         time: times[idx % times.length],
         score
-      });
+      };
     });
+
+    const consoleSlice = consoleCatalog.map((item, idx) => ({
+      id: `${item.id}-${c}-${idx}`,
+      c,
+      cat: "game",
+      title: item.title,
+      plat: item.plat,
+      time: item.time,
+      score: item.score
+    }));
+
+    out.push(...consoleSlice, ...pcSlice);
   }
+
   return out;
 }
 
-// 2. Serie TV reali (TVMaze pubblico, zero API key)
+// 2. Serie TV reali (TVMaze pubblico, zero API key) con verifica webChannel/network quando presente
 async function fetchSeries() {
   const res = await fetch("https://api.tvmaze.com/shows?page=0");
   if (!res.ok) throw new Error(`TVMaze error: ${res.status}`);
@@ -53,19 +84,19 @@ async function fetchSeries() {
 
   const out = [];
   const offsets = { IT: 0, FR: 10, ES: 20, EN: 5, GL: 0 };
-  const plats = ["Netflix", "Disney+"];
 
   for (const c of REGIONS) {
     const start = offsets[c] || 0;
     sorted.slice(start, start + LIMIT_PER_BUCKET).forEach((s, idx) => {
       const mins = Number(s.averageRuntime || s.runtime || 45);
       const score = Math.min(100, Math.max(60, Math.round((s.rating.average || 7) * 9.5 - idx * 0.15)));
+      const channelName = s.webChannel?.name || s.network?.name || "";
       out.push({
         id: `series-${c}-${s.id}-${idx}`,
         c,
         cat: "series",
         title: s.name,
-        plat: plats[idx % plats.length],
+        plat: mapStreamingPlatform(channelName, idx),
         time: `${mins}m/ep`,
         score
       });
@@ -83,7 +114,6 @@ async function fetchMoviesForRegion(c) {
   const data = await res.json();
   const entries = data?.feed?.entry || [];
 
-  const plats = ["Netflix", "Disney+"];
   const times = ["88m", "105m", "124m", "142m"];
 
   return entries.slice(0, LIMIT_PER_BUCKET).map((entry, idx) => {
@@ -96,7 +126,7 @@ async function fetchMoviesForRegion(c) {
       c,
       cat: "movie",
       title,
-      plat: plats[idx % plats.length],
+      plat: STREAMING_PLATFORMS[idx % STREAMING_PLATFORMS.length],
       time: times[idx % times.length],
       score
     };
