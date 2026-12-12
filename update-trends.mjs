@@ -1,4 +1,4 @@
-// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi, Giochi Gratis + Trailer Gratuiti)
+// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi Normali & Giochi Gratis + Trailer)
 import { writeFile } from "node:fs/promises";
 
 const REGIONS = ["IT", "FR", "ES", "EN", "GL"];
@@ -12,7 +12,6 @@ const ITUNES_STORE = {
 const LIMIT_PER_BUCKET = 50;
 const FREE_GAMES_LIMIT = 10;
 
-// Recupera trailer MP4/WebM ufficiale gratuito da Steam Store (solo per i primi giochi per non rallentare il robot)
 async function fetchSteamTrailer(appid) {
   if (!appid) return null;
   try {
@@ -29,15 +28,14 @@ async function fetchSteamTrailer(appid) {
   return null;
 }
 
-// 1. Giochi reali PC da SteamSpy + trailer ufficiali Steam + blocco console
-async function fetchGames() {
+// 1. Giochi normali (a pagamento / standard) senza minuti
+async function fetchNormalGames() {
   const res = await fetch("https://steamspy.com/api.php?request=top100in2weeks");
   if (!res.ok) throw new Error(`SteamSpy error: ${res.status}`);
   const raw = await res.json();
   const list = Object.values(raw || {}).sort((a, b) => Number(b.ccu || 0) - Number(a.ccu || 0));
   const maxCcu = Math.max(1, Number(list[0]?.ccu || 1));
 
-  // Scarica i trailer ufficiali per i primi 15 giochi PC (così il robot resta veloce e gratuito)
   const trailerCache = new Map();
   for (const g of list.slice(0, 15)) {
     if (g.appid) {
@@ -46,51 +44,51 @@ async function fetchGames() {
     }
   }
 
-  const consoleCatalog = [
-    { id: "console-ps5-1", title: "Grand Theft Auto VI", time: "Story 120m", score: 98, trailerUrl: null },
-    { id: "console-ps5-2", title: "God of War Ragnarök", time: "Story 120m", score: 93, trailerUrl: null },
-    { id: "console-xbox-1", title: "Forza Horizon 5", time: "Session 45m", score: 92, trailerUrl: null },
-    { id: "console-xbox-2", title: "Halo Infinite", time: "Match 20m", score: 87, trailerUrl: null },
-    { id: "console-switch-1", title: "Mario Kart 8 Deluxe", time: "Match 20m", score: 95, trailerUrl: null },
-    { id: "console-switch-2", title: "The Legend of Zelda: Tears of the Kingdom", time: "Story 120m", score: 96, trailerUrl: null }
+  const featuredPaidGames = [
+    { id: "featured-game-1", title: "Grand Theft Auto VI", score: 98, trailerUrl: null },
+    { id: "featured-game-2", title: "God of War Ragnarök", score: 93, trailerUrl: null },
+    { id: "featured-game-3", title: "Forza Horizon 5", score: 92, trailerUrl: null },
+    { id: "featured-game-4", title: "Mario Kart 8 Deluxe", score: 95, trailerUrl: null },
+    { id: "featured-game-5", title: "The Legend of Zelda: Tears of the Kingdom", score: 96, trailerUrl: null }
   ];
 
   const out = [];
   const offsets = { IT: 0, FR: 2, ES: 4, EN: 1, GL: 0 };
-  const times = ["Match 20m", "Session 45m", "Story 120m"];
 
   for (const c of REGIONS) {
     const start = offsets[c] || 0;
-    const pcSlice = list.slice(start, start + (LIMIT_PER_BUCKET - consoleCatalog.length)).map((g, idx) => {
+    const pcSlice = list.slice(start, start + (LIMIT_PER_BUCKET - featuredPaidGames.length)).map((g, idx) => {
       const score = Math.min(100, Math.max(55, Math.round(62 + (Number(g.ccu || 1) / maxCcu) * 38 - idx * 0.2)));
       return {
-        id: `game-pc-${c}-${g.appid}-${idx}`,
+        id: `game-paid-${c}-${g.appid}-${idx}`,
         c,
         cat: "game",
+        gameType: "paid",
+        isFree: false,
         title: g.name || "Game",
-        time: times[idx % times.length],
         score,
         trailerUrl: trailerCache.get(g.appid) || null
       };
     });
 
-    const consoleSlice = consoleCatalog.map((item, idx) => ({
+    const featuredSlice = featuredPaidGames.map((item, idx) => ({
       id: `${item.id}-${c}-${idx}`,
       c,
       cat: "game",
+      gameType: "paid",
+      isFree: false,
       title: item.title,
-      time: item.time,
       score: item.score,
       trailerUrl: item.trailerUrl
     }));
 
-    out.push(...consoleSlice, ...pcSlice);
+    out.push(...featuredSlice, ...pcSlice);
   }
 
   return out;
 }
 
-// 1b. Top 10 Giochi Gratis (Free to Play) con trailer ufficiali Steam
+// 1b. Top 10 Giochi Gratis (sempre cat: "game", gameType: "free", senza minuti)
 async function fetchFreeGamesTop10() {
   const fallbackFreeTitles = [
     { title: "Dota 2", appid: 570 },
@@ -136,13 +134,12 @@ async function fetchFreeGamesTop10() {
     baseList.forEach((item, idx) => {
       const score = Math.min(100, Math.max(60, Math.round(96 - idx * 3)));
       out.push({
-        id: `free-game-${c}-${idx + 1}`,
+        id: `game-free-${c}-${idx + 1}`,
         c,
-        cat: "free_game",
+        cat: "game",
+        gameType: "free",
+        isFree: true,
         title: item.title,
-        free: true,
-        price: 0,
-        time: idx % 2 === 0 ? "Match 20m" : "Session 45m",
         score,
         rank: idx + 1,
         trailerUrl: trailerCache.get(item.appid) || null
@@ -153,7 +150,7 @@ async function fetchFreeGamesTop10() {
   return out;
 }
 
-// 2. Serie TV reali (TVMaze pubblico, zero API key)
+// 2. Serie TV reali (TVMaze pubblico, zero API key) con durata
 async function fetchSeries() {
   const res = await fetch("https://api.tvmaze.com/shows?page=0");
   if (!res.ok) throw new Error(`TVMaze error: ${res.status}`);
@@ -184,7 +181,7 @@ async function fetchSeries() {
   return out;
 }
 
-// 3. Film reali dalle classifiche Apple iTunes RSS per paese (con estrazione anteprima video ufficiale gratuita)
+// 3. Film reali dalle classifiche Apple iTunes RSS per paese con durata e trailer
 async function fetchMoviesForRegion(c) {
   const store = ITUNES_STORE[c] || "us";
   const url = `https://itunes.apple.com/${store}/rss/topmovies/limit=${LIMIT_PER_BUCKET}/json`;
@@ -200,7 +197,6 @@ async function fetchMoviesForRegion(c) {
     const rawId = entry?.id?.attributes?.["im:id"] || idx;
     const score = Math.min(100, Math.max(55, Math.round(98 - idx * 0.8)));
 
-    // Estrae il link dell'anteprima video ufficiale Apple se presente nel feed RSS
     const links = Array.isArray(entry?.link) ? entry.link : entry?.link ? [entry.link] : [];
     const previewLink = links.find(l => String(l?.attributes?.type || "").includes("video"));
     const trailerUrl = previewLink?.attributes?.href || null;
@@ -223,14 +219,14 @@ async function fetchMovies() {
 }
 
 async function main() {
-  const [movies, series, games, freeGames] = await Promise.all([
+  const [movies, series, normalGames, freeGames] = await Promise.all([
     fetchMovies(),
     fetchSeries(),
-    fetchGames(),
+    fetchNormalGames(),
     fetchFreeGamesTop10()
   ]);
 
-  const items = [...movies, ...series, ...games, ...freeGames];
+  const items = [...movies, ...series, ...normalGames, ...freeGames];
 
   await writeFile(
     "./trends-daily.json",
@@ -246,7 +242,7 @@ async function main() {
   );
 
   console.log(
-    `Aggiornato trends-daily.json: ${items.length} titoli totali (${movies.length} film, ${series.length} serie, ${games.length} giochi, ${freeGames.length} giochi gratis).`
+    `Aggiornato trends-daily.json: ${items.length} titoli totali (${movies.length} film, ${series.length} serie, ${normalGames.length} giochi normali, ${freeGames.length} giochi gratis).`
   );
 }
 
