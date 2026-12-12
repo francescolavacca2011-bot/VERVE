@@ -81,7 +81,7 @@ body{
 .icon-btn{position:relative}
 .icon-btn.locked::after{content:"🔒";position:absolute;bottom:0;right:0;font-size:9px;line-height:1}
 .tabs{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;
   background:var(--surface);border:1px solid var(--bd);border-radius:var(--r);padding:6px;
   position:sticky;top:max(8px,env(safe-area-inset-top));z-index:5
 }
@@ -100,7 +100,7 @@ body{
 }
 .settings-panel,.detail-panel{
   width:100%;max-width:560px;background:var(--surface);border:1px solid var(--bd);
-  border-radius:20px 20px 14px 14px;padding:24px;display:grid;gap:18px;max-height:84vh;overflow:auto
+  border-radius:20px 20px 14px 14px;padding:24px;display:grid;gap:20px;max-height:84vh;overflow:auto
 }
 .settings-head,.detail-head{display:flex;align-items:center;justify-content:space-between}
 .settings-title,.detail-title{font-size:18px;font-weight:700}
@@ -117,7 +117,14 @@ body{
 }
 .lib-group{margin-top:16px}
 .code{font-family:ui-monospace,monospace;font-size:12px;background:var(--surface-2);padding:6px 10px;border-radius:8px;border:1px solid var(--bd);display:inline-block;word-break:break-all}
-.db-status{font-size:12px;color:var(--mut)}
+  .db-status{font-size:12px;color:var(--mut)}.db-status.ok{color:var(--green)}
+  .db-details{border:1px solid var(--bd);border-radius:12px;padding:12px;background:var(--surface-2)}
+  .db-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+  .db-summary::-webkit-details-marker{display:none}
+  .db-summary::marker{content:""}
+  .db-summary .settings-label{margin:0}
+  .db-body{display:grid;gap:10px;margin-top:10px}
+  .db-body .row{margin:0;gap:10px}
 .green-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:4px;vertical-align:middle}
 .lock-icon{font-size:12px;margin-left:4px}
 @media (max-width:639px){
@@ -143,6 +150,13 @@ body{
 .trend{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--bd);color:var(--mut);white-space:nowrap;line-height:1.4}
 .trend.up{color:#22c55e;border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.08)}
 .trend.new{color:var(--acc);border-color:rgba(59,130,246,.35);background:rgba(59,130,246,.08)}
+.wrapped-banner{border:1px solid rgba(59,130,246,.35);background:linear-gradient(180deg,rgba(59,130,246,.08),var(--surface));border-radius:var(--r);padding:16px;display:grid;gap:10px;margin-bottom:8px}
+.wrapped-banner .title{font-size:15px;font-weight:700}
+.wrapped-section{display:grid;gap:10px;margin-top:16px}
+.wrapped-section h3{font-size:13px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;margin:0}
+.wrapped-row{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:start;border:1px solid var(--bd);border-radius:12px;padding:12px;background:var(--surface)}
+.wrapped-pos{font-size:20px;font-weight:800;color:var(--acc);line-height:1}
+.wrapped-meta{font-size:12px;color:var(--mut);margin-top:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -158,6 +172,7 @@ body{
 
   <nav class="tabs" id="tabBar" role="tablist">
     <button type="button" class="tab" role="tab" id="tab-top" data-tab="top" aria-controls="panel-top" aria-selected="true">Top 10</button>
+    <button type="button" class="tab" role="tab" id="tab-wrapped" data-tab="wrapped" aria-controls="panel-wrapped" aria-selected="false">Wrapped</button>
     <button type="button" class="tab" role="tab" id="tab-ticket" data-tab="ticket" aria-controls="panel-ticket" aria-selected="false">Ticket &amp; XP</button>
     <button type="button" class="tab" role="tab" id="tab-library" data-tab="library" aria-controls="panel-library" aria-selected="false">Libreria</button>
     <button type="button" class="tab" role="tab" id="tab-plus" data-tab="plus" aria-controls="panel-plus" aria-selected="false">Plus</button>
@@ -187,17 +202,21 @@ body{
           <button type="button" class="chip" data-c="GL">🌍 Global</button>
         </div>
       </div>
-      <div class="settings-section">
-        <span class="settings-label" id="dbLabel">Database condiviso</span>
-        <p class="mut" id="dbHelp"></p>
-        <input class="input" id="dbUrl" placeholder="https://xxx.supabase.co" style="margin-top:4px">
-        <input class="input" id="dbKey" placeholder="anon public key" style="margin-top:4px">
-        <div class="row" style="margin-top:8px">
-          <button type="button" class="btn pri" id="dbSave">Salva</button>
-          <button type="button" class="btn" id="dbClear">Rimuovi</button>
+      <details class="settings-section db-details" id="dbDetails">
+        <summary class="db-summary">
+          <span class="settings-label" id="dbLabel">Database condiviso</span>
+          <span class="db-status" id="dbStatus"></span>
+        </summary>
+        <div class="db-body">
+          <p class="mut" id="dbHelp"></p>
+          <input class="input" id="dbUrl" placeholder="https://xxx.supabase.co">
+          <input class="input" id="dbKey" placeholder="anon public key">
+          <div class="row">
+            <button type="button" class="btn pri" id="dbSave">Salva</button>
+            <button type="button" class="btn" id="dbClear">Rimuovi</button>
+          </div>
         </div>
-        <p class="db-status" id="dbStatus"></p>
-      </div>
+      </details>
     </div>
   </div>
 
@@ -213,7 +232,22 @@ body{
     </div>
   </div>
 
+  <div class="panel" id="panel-wrapped" role="tabpanel" aria-labelledby="tab-wrapped" hidden>
+  <section class="card">
+    <div class="row">
+      <strong id="wrappedTitle">Wrapped settimanale</strong>
+    </div>
+    <p class="mut" id="wrappedSub" style="margin-top:4px"></p>
+    <div id="wrappedContent" style="margin-top:8px"></div>
+  </section>
+  </div>
+
   <div class="panel" id="panel-top" role="tabpanel" aria-labelledby="tab-top">
+  <div class="wrapped-banner" id="wrappedBanner" hidden>
+    <strong class="title" id="wrappedBannerTitle"></strong>
+    <p class="mut" id="wrappedBannerText"></p>
+    <button type="button" class="btn pri" id="wrappedBannerBtn"></button>
+  </div>
   <section class="card">
     <p class="section-title" id="catLabelTitle">Categoria</p>
     <div class="chips" style="margin-top:0" id="catBar" role="group" aria-label="Categoria">
@@ -314,7 +348,7 @@ const I18N={
     accTitle:"Account",accHint:"Scegli un nome e condividi il tuo codice.",codeLabel:"Il tuo codice:",copyCode:"Copia codice",copiedCode:"Codice copiato ✓",
     dbLabel:"Database condiviso",dbHelp:"Incolla URL e chiave pubblica (anon) di Supabase. Lascia vuoto per uso locale.",dbSave:"Salva",dbClear:"Rimuovi",dbStatusOk:"Configurato",dbStatusNo:"Non configurato",
     detailSeen:"Ho già visto",detailConfirm:"Conferma visione",detailPlayed:"Ho giocato",detailConfirmGame:"Conferma",detailStartSeries:"Inizia Serie TV",detailPick:"Pass serata",
-    libSectionMovie:"Film",libSectionSeries:"Serie TV",libSectionGame:"Videogiochi",libInVision:"In visione",libFinish:"Ho finito",libDuplicate:"Già presente nello storico",libAdded:"Aggiunto allo storico ✓",libSeriesAdded:"Serie aggiunta in visione ✓",libMaxSeries:"Hai già 2 serie in visione: finiscine una per aggiungerne un'altra.",libShare:"Condividi",libShared:"Link copiato ✓",libGuestTitle:"Libreria di {name}",lockedMsg:"Accedi per usare questa funzione",trailer:"Trailer",playTrailer:"Guarda il trailer",watchTrailerYT:"Guarda il trailer su YouTube",gameType:"Tipo di gioco",gameAll:"Tutti i giochi",gamePaid:"Giochi normali",gameFree:"Giochi gratis",gamePaidLabel:"Gioco normale",gameFreeLabel:"Gioco gratis",libRecover:"Da recuperare",libRecoverEmpty:"Nessun titolo da recuperare.",libRecoverSave:"Salvato in Da recuperare ✓",libMoveWatching:"In visione",libMoveSeen:"Già visto",btnRecover:"Da recuperare",trendUp:"In salita",trendStable:"Stabile",trendNew:"Nuovo ingresso"},
+    libSectionMovie:"Film",libSectionSeries:"Serie TV",libSectionGame:"Videogiochi",libInVision:"In visione",libFinish:"Ho finito",libDuplicate:"Già presente nello storico",libAdded:"Aggiunto allo storico ✓",libSeriesAdded:"Serie aggiunta in visione ✓",libMaxSeries:"Hai già 2 serie in visione: finiscine una per aggiungerne un'altra.",libShare:"Condividi",libShared:"Link copiato ✓",libGuestTitle:"Libreria di {name}",lockedMsg:"Accedi per usare questa funzione",trailer:"Trailer",playTrailer:"Guarda il trailer",watchTrailerYT:"Guarda il trailer su YouTube",gameType:"Tipo di gioco",gameAll:"Tutti i giochi",gamePaid:"Giochi normali",gameFree:"Giochi gratis",gamePaidLabel:"Gioco normale",gameFreeLabel:"Gioco gratis",libRecover:"Da recuperare",libRecoverEmpty:"Nessun titolo da recuperare.",libRecoverSave:"Salvato in Da recuperare ✓",libMoveWatching:"In visione",libMoveSeen:"Già visto",btnRecover:"Da recuperare",trendUp:"In salita",trendStable:"Stabile",trendNew:"Nuovo ingresso",tabWrapped:"Wrapped",wrappedTitle:"Wrapped settimanale",wrappedSub:"Il riepilogo della tua settimana: i 3 migliori per categoria.",wrappedBannerTitle:"Il tuo Wrapped settimanale è pronto",wrappedBannerText:"Sono passati alcuni giorni: guarda il riepilogo della settimana.",wrappedBannerBtn:"Apri il Wrapped",wrappedTop3:"Top 3 {cat}",wrappedScore:"Punteggio settimana",wrappedConsistency:"Costanza {n}/7",wrappedEmpty:"Nessun dato settimanale.",wrappedDetail:"Dettaglio"},
   en:{tagline:"Find what to watch or play today, without wasting time.",lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Activate Plus",plusDesc:"Unlock the full Top 50 and a wider evening search.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",emptyFilter:"Widen filters.",max:"Top level reached 🏆",
     time:"Free time",all:"All",short:"≤ 90 min",long:"90+ min",forMe:"Tonight's pick",share:"Share",copy:"Copy",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",more:"Show more",forMeHint:"Picked by your available time.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catLabel:"Category",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",
     tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Library",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"at",settings:"Settings",close:"Close",langLabel:"Language",marketLabel:"Market",plusBenefits:"Full Top 50 · Wider evening search",
@@ -322,7 +356,7 @@ const I18N={
     accTitle:"Account",accHint:"Choose a name and share your code.",codeLabel:"Your code:",copyCode:"Copy code",copiedCode:"Code copied ✓",
     dbLabel:"Shared database",dbHelp:"Paste Supabase URL and anon public key. Leave empty for local use.",dbSave:"Save",dbClear:"Remove",dbStatusOk:"Configured",dbStatusNo:"Not configured",
     detailSeen:"Already seen",detailConfirm:"Confirm view",detailPlayed:"Played",detailConfirmGame:"Confirm",detailStartSeries:"Start series",detailPick:"Tonight pass",
-    libSectionMovie:"Movies",libSectionSeries:"TV Series",libSectionGame:"Games",libInVision:"Watching",libFinish:"Finished",libDuplicate:"Already in history",libAdded:"Added to history ✓",libSeriesAdded:"Series added to watching ✓",libMaxSeries:"You already have 2 series in progress: finish one to add another.",libShare:"Share",libShared:"Link copied ✓",libGuestTitle:"Library of {name}",lockedMsg:"Sign in to use this feature",trailer:"Trailer",playTrailer:"Watch trailer",watchTrailerYT:"Watch trailer on YouTube",gameType:"Game type",gameAll:"All games",gamePaid:"Normal games",gameFree:"Free games",gamePaidLabel:"Normal game",gameFreeLabel:"Free game",libRecover:"To recover",libRecoverEmpty:"No titles to recover.",libRecoverSave:"Saved to recover ✓",libMoveWatching:"Watching",libMoveSeen:"Seen",btnRecover:"Save for later",trendUp:"Rising",trendStable:"Stable",trendNew:"New entry"},
+    libSectionMovie:"Movies",libSectionSeries:"TV Series",libSectionGame:"Games",libInVision:"Watching",libFinish:"Finished",libDuplicate:"Already in history",libAdded:"Added to history ✓",libSeriesAdded:"Series added to watching ✓",libMaxSeries:"You already have 2 series in progress: finish one to add another.",libShare:"Share",libShared:"Link copied ✓",libGuestTitle:"Library of {name}",lockedMsg:"Sign in to use this feature",trailer:"Trailer",playTrailer:"Watch trailer",watchTrailerYT:"Watch trailer on YouTube",gameType:"Game type",gameAll:"All games",gamePaid:"Normal games",gameFree:"Free games",gamePaidLabel:"Normal game",gameFreeLabel:"Free game",libRecover:"To recover",libRecoverEmpty:"No titles to recover.",libRecoverSave:"Saved to recover ✓",libMoveWatching:"Watching",libMoveSeen:"Seen",btnRecover:"Save for later",trendUp:"Rising",trendStable:"Stable",trendNew:"New entry",tabWrapped:"Wrapped",wrappedTitle:"Weekly Wrapped",wrappedSub:"Your week in review: the top 3 per category.",wrappedBannerTitle:"Your Weekly Wrapped is ready",wrappedBannerText:"It's been a few days: check your weekly summary.",wrappedBannerBtn:"Open Wrapped",wrappedTop3:"Top 3 {cat}",wrappedScore:"Week score",wrappedConsistency:"Consistency {n}/7",wrappedEmpty:"No weekly data.",wrappedDetail:"Detail"},
   fr:{tagline:"Trouve quoi regarder ou jouer aujourd'hui, sans perdre de temps.",lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Activer Plus",plusDesc:"Débloque le Top 50 complet et une recherche du soir plus large.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",emptyFilter:"Élargis les filtres.",max:"Niveau maximum atteint 🏆",
     time:"Temps libre",all:"Tous",short:"≤ 90 min",long:"90+ min",forMe:"Choix du soir",share:"Partager",copy:"Copier",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",more:"Voir plus",forMeHint:"Choisi selon ton temps disponible.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catLabel:"Catégorie",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",
     tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Bibliothèque",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"à",settings:"Paramètres",close:"Fermer",langLabel:"Langue",marketLabel:"Marché",plusBenefits:"Top 50 complet · Recherche du soir plus large",
@@ -330,7 +364,7 @@ const I18N={
     accTitle:"Compte",accHint:"Choisis un nom et partage ton code.",codeLabel:"Ton code :",copyCode:"Copier le code",copiedCode:"Code copié ✓",
     dbLabel:"Base partagée",dbHelp:"Colle l'URL et la clé publique (anon) Supabase. Laisse vide pour usage local.",dbSave:"Enregistrer",dbClear:"Supprimer",dbStatusOk:"Configuré",dbStatusNo:"Non configuré",
     detailSeen:"Déjà vu",detailConfirm:"Confirmer la vue",detailPlayed:"Joué",detailConfirmGame:"Confirmer",detailStartSeries:"Commencer la série",detailPick:"Pass soirée",
-    libSectionMovie:"Films",libSectionSeries:"Séries TV",libSectionGame:"Jeux",libInVision:"En cours",libFinish:"Terminé",libDuplicate:"Déjà dans l'historique",libAdded:"Ajouté à l'historique ✓",libSeriesAdded:"Série ajoutée en cours ✓",libMaxSeries:"Tu as déjà 2 séries en cours : termine-en une pour en ajouter une autre.",libShare:"Partager",libShared:"Lien copié ✓",libGuestTitle:"Bibliothèque de {name}",lockedMsg:"Connecte-toi pour utiliser cette fonction",trailer:"Bande-annonce",playTrailer:"Voir la bande-annonce",watchTrailerYT:"Voir la bande-annonce sur YouTube",gameType:"Type de jeu",gameAll:"Tous les jeux",gamePaid:"Jeux classiques",gameFree:"Jeux gratuits",gamePaidLabel:"Jeu classique",gameFreeLabel:"Jeu gratuit",libRecover:"À récupérer",libRecoverEmpty:"Aucun titre à récupérer.",libRecoverSave:"Enregistré ✓",libMoveWatching:"En cours",libMoveSeen:"Vu",btnRecover:"À récupérer",trendUp:"En hausse",trendStable:"Stable",trendNew:"Nouvelle entrée"}
+    libSectionMovie:"Films",libSectionSeries:"Séries TV",libSectionGame:"Jeux",libInVision:"En cours",libFinish:"Terminé",libDuplicate:"Déjà dans l'historique",libAdded:"Ajouté à l'historique ✓",libSeriesAdded:"Série ajoutée en cours ✓",libMaxSeries:"Tu as déjà 2 séries en cours : termine-en une pour en ajouter une autre.",libShare:"Partager",libShared:"Lien copié ✓",libGuestTitle:"Bibliothèque de {name}",lockedMsg:"Connecte-toi pour utiliser cette fonction",trailer:"Bande-annonce",playTrailer:"Voir la bande-annonce",watchTrailerYT:"Voir la bande-annonce sur YouTube",gameType:"Type de jeu",gameAll:"Tous les jeux",gamePaid:"Jeux classiques",gameFree:"Jeux gratuits",gamePaidLabel:"Jeu classique",gameFreeLabel:"Jeu gratuit",libRecover:"À récupérer",libRecoverEmpty:"Aucun titre à récupérer.",libRecoverSave:"Enregistré ✓",libMoveWatching:"En cours",libMoveSeen:"Vu",btnRecover:"À récupérer",trendUp:"En hausse",trendStable:"Stable",trendNew:"Nouvelle entrée",tabWrapped:"Wrapped",wrappedTitle:"Bilan hebdomadaire",wrappedSub:"Le résumé de ta semaine : les 3 meilleurs par catégorie.",wrappedBannerTitle:"Ton Wrapped hebdomadaire est prêt",wrappedBannerText:"Quelques jours se sont écoulés : consulte ton résumé hebdomadaire.",wrappedBannerBtn:"Ouvrir le Wrapped",wrappedTop3:"Top 3 {cat}",wrappedScore:"Score de la semaine",wrappedConsistency:"Régularité {n}/7",wrappedEmpty:"Aucune donnée hebdomadaire.",wrappedDetail:"Détail"}
 };
 
 const FALLBACK_ITEMS=[
@@ -377,7 +411,7 @@ const FALLBACK_ITEMS=[
 ].map(x=>({...x,id:String(x.id)}));
 
 const STORE_KEY="trendpulse:v1",MAX_XP=5,TOP_SIZE=50,PAGE_SIZE=12;
-const TABS=["top","ticket","library","plus"];
+const TABS=["top","wrapped","ticket","library","plus"];
 const COUNTRIES=["IT","FR","ES","EN","GL"],CATS=["movie","series","game"];
 const COUNTRY_NAMES={IT:"🇮🇹 Italia",FR:"🇫🇷 France",ES:"🇪🇸 España",EN:"🇬🇧 UK/EN",GL:"🌍 Global"};
 const XP_DAILY=3;
@@ -400,6 +434,8 @@ let shownCount=PAGE_SIZE;
 let guestMode=false;
 let guestData=null;
 let libSection="movie";
+let weeklySnapshots=null;
+let wrappedBannerReady=false;
 let detailItem=null;
 const $=id=>document.getElementById(id);
 const findItem=id=>source.find(i=>i.id===id);
@@ -538,6 +574,20 @@ async function loadFeed(){
   finally{clearTimeout(timer);}
 }
 
+async function loadWeekly(){
+  if(!location.protocol.startsWith("http"))return;
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),FEED_TIMEOUT);
+  try{
+    const res=await fetch("./trends-weekly.json",{cache:"no-store",signal:ctrl.signal});
+    if(!res.ok)return;
+    const data=await res.json();
+    const snaps=data?.days||data?.snapshots||data?.history||data?.weeks;
+    if(Array.isArray(snaps)&&snaps.length){weeklySnapshots=snaps;}
+    else if(Array.isArray(data?.items)){weeklySnapshots=[{items:data.items}];}
+  }catch(e){}
+  finally{clearTimeout(timer);}
+}
 function isShort(x){
   const m=x.time.match(/(\d+)m/);
   return m?Number(m[1])<=90:x.time==="Session";
@@ -654,6 +704,64 @@ function trendOf(x){
 }
 function trendLabel(x){const t=I18N[lang];const k=trendOf(x);return k==="up"?t.trendUp:k==="new"?t.trendNew:t.trendStable;}
 function trendCls(x){const k=trendOf(x);return k==="up"?"up":k==="new"?"new":"stable";}
+function hashStr(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h);}
+function weeklyHistoryFor(country,cat){
+  if(!weeklySnapshots||!Array.isArray(weeklySnapshots))return null;
+  const snaps=weeklySnapshots;
+  const map=new Map();
+  for(const snap of snaps){
+    const items=cleanItems(snap.items||snap.data||[]).filter(x=>x.c===country&&x.cat===cat);
+    const sorted=[...items].sort((a,b)=>Number(b.score)-Number(a.score)||a.title.localeCompare(b.title));
+    sorted.forEach((x,i)=>{
+      if(!map.has(x.id))map.set(x.id,{item:x,ranks:[],present:0});
+      const e=map.get(x.id);e.ranks.push(i+1);e.present++;e.item=x;
+    });
+  }
+  const totalDays=snaps.length||1;
+  const TOP=TOP_SIZE;
+  const out=[];
+  for(const [id,e] of map){
+    const missing=totalDays-e.present;
+    const sumRanks=e.ranks.reduce((a,b)=>a+b,0)+missing*(TOP+1);
+    const avgRank=sumRanks/totalDays;
+    const weeklyScore=Math.round((TOP+1-avgRank)+e.present*2);
+    out.push({...e.item,weeklyScore,consistency:e.present,totalDays});
+  }
+  if(!out.length)return null;
+  return out.sort((a,b)=>b.weeklyScore-a.weeklyScore||a.title.localeCompare(b.title)).slice(0,3).map((x,i)=>({...x,rank:i+1}));
+}
+function weeklyFallback(country,cat){
+  const base=charts[`${country}|${cat}`]||[];
+  if(!base.length)return [];
+  const days=7;
+  const TOP=TOP_SIZE;
+  const ranksById=new Map();
+  for(let d=0;d<days;d++){
+    const arr=base.map(x=>{
+      const noise=(hashStr(x.id+"|"+d)%7)-3;
+      return {x,dayScore:x.score+noise};
+    }).sort((a,b)=>b.dayScore-a.dayScore||a.x.title.localeCompare(b.x.title));
+    arr.forEach((e,i)=>{
+      if(!ranksById.has(e.x.id))ranksById.set(e.x.id,[]);
+      ranksById.get(e.x.id).push(i+1);
+    });
+  }
+  const out=base.map(x=>{
+    const ranks=ranksById.get(x.id)||[];
+    const missing=days-ranks.length;
+    const sum=ranks.reduce((a,b)=>a+b,0)+missing*(TOP+1);
+    const avg=sum/days;
+    const consistency=ranks.length;
+    const weeklyScore=Math.round((TOP+1-avg)+consistency*2);
+    return {...x,weeklyScore,consistency,totalDays:days};
+  });
+  return out.sort((a,b)=>b.weeklyScore-a.weeklyScore||a.title.localeCompare(b.title)).slice(0,3).map((x,i)=>({...x,rank:i+1}));
+}
+function weeklyTop3(cat){
+  const h=weeklyHistoryFor(country,cat);
+  if(h&&h.length)return h;
+  return weeklyFallback(country,cat);
+}
 function markSeenXp(item){
   if(!item||isGuest())return;
   if(completedItems.has(item.id))return;
@@ -754,10 +862,15 @@ function syncControls(){
   $("accName").placeholder=t.accTitle;
   $("shareLibBtn").textContent=t.libShare;
   $("dbLabel").textContent=t.dbLabel;
+  $("wrappedTitle").textContent=t.wrappedTitle;
+  $("wrappedSub").textContent=t.wrappedSub;
+  $("wrappedBannerTitle").textContent=t.wrappedBannerTitle;
+  $("wrappedBannerText").textContent=t.wrappedBannerText;
+  $("wrappedBannerBtn").textContent=t.wrappedBannerBtn;
   $("dbHelp").textContent=t.dbHelp;
   $("dbSave").textContent=t.dbSave;
   $("dbClear").textContent=t.dbClear;
-  $("dbStatus").textContent=dbReady()?t.dbStatusOk:t.dbStatusNo;
+  const dbSt=$("dbStatus");dbSt.textContent=dbReady()?t.dbStatusOk:t.dbStatusNo;dbSt.classList.toggle("ok",dbReady());
   $("dbUrl").value=dbCfg().url||"";
   $("dbKey").value=dbCfg().key||"";
   $("accName").value=userName;
@@ -802,10 +915,11 @@ function render(){
   $("tab-plus").textContent=t.tabPlus;
   $("tab-ticket").textContent=t.tabTicket;
   $("tab-library").textContent=t.tabLibrary;
+  $("tab-wrapped").textContent=t.tabWrapped;
   if(isGuest()){
-    ["top","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.add("locked");});
+    ["top","wrapped","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.add("locked");});
   }else{
-    ["top","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.remove("locked");});
+    ["top","wrapped","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.remove("locked");});
   }
   $("updatedAt").textContent=updatedLabel();
   $("recalc").textContent=t.recalc;
@@ -847,6 +961,8 @@ function render(){
   $("list").innerHTML=html;
   renderTicket();
   renderLibrary();
+  renderWrapped();
+  renderWrappedBanner();
   syncControls();
 }
 function renderLibrary(){
@@ -914,6 +1030,42 @@ function renderLibrary(){
   $("shareLibBtn").hidden=isGuest();
   $("accountGroup").hidden=isGuest();
   syncControls();
+}
+function renderWrapped(){
+  const t=I18N[lang];
+  const box=$("wrappedContent");if(!box)return;
+  const cats=["movie","series","game"];
+  let html="";
+  let any=false;
+  for(const c of cats){
+    const items=weeklyTop3(c);
+    if(!items||!items.length)continue;
+    any=true;
+    const catLabel=catName(c);
+    html+=`<div class="wrapped-section"><h3>${esc(t.wrappedTop3.replace("{cat}",catLabel))}</h3>`;
+    for(const x of items){
+      const done=completedItems.has(x.id);
+      html+=`<div class="wrapped-row">
+        <div class="wrapped-pos">#${x.rank}</div>
+        <div>
+          <strong class="title">${esc(x.title)}</strong>
+          <div class="wrapped-meta">${esc(t.wrappedScore)}: ${x.weeklyScore} · ${esc(t.wrappedConsistency.replace("{n}",String(x.consistency)))}${x.cat==="game"?"":" · "+esc(fmtTime(x.time))}</div>
+          <div class="item-actions" style="margin-top:6px">
+            <button type="button" class="btn" data-wrapped-detail="${esc(x.id)}">${esc(t.wrappedDetail)}</button>
+            <button type="button" class="btn" data-wrapped-recover="${esc(x.id)}">${esc(t.btnRecover)}</button>
+          </div>
+        </div>
+      </div>`;
+    }
+    html+=`</div>`;
+  }
+  if(!any)html=`<p class="mut" style="margin-top:8px">${esc(t.wrappedEmpty)}</p>`;
+  box.innerHTML=html;
+}
+function renderWrappedBanner(){
+  const el=$("wrappedBanner");if(!el)return;
+  if(!wrappedBannerReady||isGuest()){el.hidden=true;return;}
+  el.hidden=false;
 }
 const update=()=>{render();save();};
 
@@ -1087,6 +1239,13 @@ $("libContent").addEventListener("click",e=>{
   const rm=e.target.closest("[data-lib-remove]");
   if(rm){library=library.filter(i=>i.id!==rm.dataset.libRemove);update();}
 });
+$("wrappedContent").addEventListener("click",e=>{
+  const det=e.target.closest("[data-wrapped-detail]");
+  if(det){const item=findItem(det.dataset.wrappedDetail);if(item)openDetail(item);return;}
+  const rec=e.target.closest("[data-wrapped-recover]");
+  if(rec){const item=findItem(rec.dataset.wrappedRecover);if(item)addToRecover(item);return;}
+});
+$("wrappedBannerBtn").addEventListener("click",()=>setTab("wrapped"));
 $("shareLibBtn").addEventListener("click",()=>{
   const t=I18N[lang];
   const payload={name:userName||"Massimo",library};
@@ -1129,10 +1288,19 @@ if(guestMode){tab="library";shownCount=PAGE_SIZE;}
 const previousRun=lastRun;
 runDailyEngine();
 if(previousRun&&isToday(previousRun))lastRun=previousRun;
+// wrapped banner: 5+ days since last visit
+try{
+  const last=Number(localStorage.getItem("verve:lastvisit"))||0;
+  if(last>0){
+    const days=(Date.now()-last)/(1000*60*60*24);
+    wrappedBannerReady=days>=5;
+  }
+  localStorage.setItem("verve:lastvisit",String(Date.now()));
+}catch(e){}
 syncControls();
 showTab();
 update();
-if(!guestMode)loadFeed();
+if(!guestMode){loadFeed();loadWeekly().then(()=>{renderWrapped();});}
 </script>
 </body>
 </html>
