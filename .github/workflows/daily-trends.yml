@@ -1,0 +1,36 @@
+name: Daily Trends Update
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # Ogni giorno alle 05:00 UTC (06:00 ora italiana in inverno)
+  workflow_dispatch: {}    # Permette di avviarlo a mano con un clic quando vuoi testare
+
+permissions:
+  contents: write
+
+jobs:
+  update-trends:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run daily trends script
+        run: node update-trends.mjs
+
+      - name: Commit and push updated trends-daily.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trends-daily.json
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica in trends-daily.json"
+          else
+            git commit -m "chore: update daily trends [skip ci]"
+            git push
+          fi
