@@ -11,7 +11,7 @@
 <style>
 :root{
   --bg:#0b0c10;--surface:#12141a;--surface-2:#181b23;--txt:#f3f4f6;--mut:#9aa0ad;
-  --acc:#3b82f6;--acc-2:#1d4ed8;--plus:#e07a5f;--bd:#232733;--r:16px;--green:#22c55e;
+  --acc:#3b82f6;--acc-2:#1d4ed8;--plus:#3b82f6;--bd:#232733;--r:16px;--green:#22c55e;
 }
 *{box-sizing:border-box;margin:0;padding:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 html,body{min-height:100%}
@@ -35,8 +35,8 @@ body{
 }
 .chip:active,.btn:active{transform:scale(.97);opacity:.85}
 .chip.on,.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
-.btn.plus-btn{background:var(--plus);border-color:var(--plus);color:#0b0c10}
-.btn.plus-btn.on{background:#2a1f1a;color:var(--plus)}
+.btn.plus-btn{background:var(--plus);border-color:var(--plus);color:#fff}
+.btn.plus-btn.on{background:rgba(59,130,246,.12);color:var(--plus)}
 .btn.wide{width:100%;margin-top:16px;padding:12px 16px;border-radius:12px}
 .chip:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .item{
@@ -90,7 +90,7 @@ body{
   font-size:13px;font-weight:700;min-height:44px;transition:transform .08s ease,opacity .15s ease,background .15s ease
 }
 .tab[aria-selected="true"]{background:var(--acc);color:#fff}
-.tab[data-tab="plus"][aria-selected="true"]{background:var(--plus);color:#0b0c10}
+.tab[data-tab="plus"][aria-selected="true"]{background:var(--plus);color:#fff}
 .tab:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .tab.locked{opacity:.6}
 .panel{display:grid;gap:24px}
@@ -140,21 +140,27 @@ body{
   .card{padding:32px}
   .item{padding:22px}
 }
+.trend{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--bd);color:var(--mut);white-space:nowrap;line-height:1.4}
+.trend.up{color:#22c55e;border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.08)}
+.trend.new{color:var(--acc);border-color:rgba(59,130,246,.35);background:rgba(59,130,246,.08)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="app">
   <header class="topbar">
-    <strong class="brand">Verve</strong>
+    <div>
+      <strong class="brand">Verve</strong>
+      <p class="mut" id="tagline" style="margin:4px 0 0;font-size:13px;line-height:1.45;max-width:46ch"></p>
+    </div>
     <button type="button" class="icon-btn" id="settingsBtn" aria-label="Impostazioni" aria-haspopup="dialog">⚙</button>
   </header>
 
   <nav class="tabs" id="tabBar" role="tablist">
     <button type="button" class="tab" role="tab" id="tab-top" data-tab="top" aria-controls="panel-top" aria-selected="true">Top 10</button>
-    <button type="button" class="tab" role="tab" id="tab-plus" data-tab="plus" aria-controls="panel-plus" aria-selected="false">Plus</button>
     <button type="button" class="tab" role="tab" id="tab-ticket" data-tab="ticket" aria-controls="panel-ticket" aria-selected="false">Ticket &amp; XP</button>
     <button type="button" class="tab" role="tab" id="tab-library" data-tab="library" aria-controls="panel-library" aria-selected="false">Libreria</button>
+    <button type="button" class="tab" role="tab" id="tab-plus" data-tab="plus" aria-controls="panel-plus" aria-selected="false">Plus</button>
   </nav>
 
   <div class="settings-overlay" id="settingsOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
@@ -209,23 +215,32 @@ body{
 
   <div class="panel" id="panel-top" role="tabpanel" aria-labelledby="tab-top">
   <section class="card">
-    <p class="section-title">Categoria</p>
+    <p class="section-title" id="catLabelTitle">Categoria</p>
     <div class="chips" style="margin-top:0" id="catBar" role="group" aria-label="Categoria">
       <button type="button" class="chip on" data-cat="movie">🎬 Film</button>
       <button type="button" class="chip" data-cat="series">📺 Serie TV</button>
       <button type="button" class="chip" data-cat="game">🎮 Giochi</button>
-      <button type="button" class="chip" data-cat="freegame">🆓 Giochi gratis</button>
     </div>
-    <p class="mut" id="timeLabel" style="margin-top:12px">Tempo libero</p>
-    <div class="chips" style="margin-top:4px" id="timeBar" role="group" aria-labelledby="timeLabel">
-      <button type="button" class="chip on" data-time="all"></button>
-      <button type="button" class="chip" data-time="short"></button>
-      <button type="button" class="chip" data-time="long"></button>
+    <div id="timeWrap">
+      <p class="mut" id="timeLabel" style="margin-top:12px">Tempo libero</p>
+      <div class="chips" style="margin-top:4px" id="timeBar" role="group" aria-labelledby="timeLabel">
+        <button type="button" class="chip on" data-time="all"></button>
+        <button type="button" class="chip" data-time="short"></button>
+        <button type="button" class="chip" data-time="long"></button>
+      </div>
+    </div>
+    <div id="gameTypeWrap" hidden>
+      <p class="mut" id="gameTypeLabel" style="margin-top:12px">Tipo di gioco</p>
+      <div class="chips" style="margin-top:4px" id="gameBar" role="group" aria-labelledby="gameTypeLabel">
+        <button type="button" class="chip on" data-gametype="all"></button>
+        <button type="button" class="chip" data-gametype="paid"></button>
+        <button type="button" class="chip" data-gametype="free"></button>
+      </div>
     </div>
     <button type="button" class="btn pri wide" id="pickForMe"></button>
     <p class="mut" id="forMeHint" style="margin-top:6px"></p>
     <div class="row" style="margin-top:12px">
-      <span class="mut" id="updatedAt"></span>
+      <span class="mut" id="updatedAt" style="font-size:12px;opacity:.8"></span>
       <button type="button" class="btn" id="recalc"></button>
     </div>
     <div id="list" aria-live="polite"></div>
@@ -269,6 +284,7 @@ body{
       <button type="button" class="chip on" data-libsec="movie">Film</button>
       <button type="button" class="chip" data-libsec="series">Serie TV</button>
       <button type="button" class="chip" data-libsec="game">Videogiochi</button>
+      <button type="button" class="chip" data-libsec="recover">Da recuperare</button>
     </div>
     <div id="libContent" style="margin-top:8px"></div>
     <button type="button" class="btn pri wide" id="shareLibBtn">Condividi</button>
@@ -291,30 +307,30 @@ const DB_CONFIG={url:"",key:""};
 function dbCfg(){try{const s=JSON.parse(localStorage.getItem("verve:db"));return s&&s.url&&s.key?s:DB_CONFIG;}catch(e){return DB_CONFIG;}}
 function dbReady(){const c=dbCfg();return !!(c.url&&c.key);}
 const I18N={
-  it:{lvl:"Livello Explorer",sub:"Segna i titoli visti o giocati per salire di grado",pick:"Scegli",done:"Già visto",doneSeen:"Già visto ✓",plusTitle:"✨ Plus · Il Mio Mondo",plusOn:"Plus Attivo",plusOff:"Attiva Plus",plusDesc:"Sblocca la Top 50 completa e la ricerca serale più ampia.",badgeFree:"GRATIS",badgePlus:"PLUS",tkHead:"🎟️ Ticket della Serata",tkHint:"Scegli un titolo dalla classifica per generare il pass.",tkReady:"PASS SERATA PRONTO",trend:"Indice Trend",empty:"Nessun titolo con questi filtri.",emptyFilter:"Allarga i filtri.",max:"Livello massimo raggiunto 🏆",
-    time:"Tempo libero",all:"Tutti",short:"≤ 90 min",long:"90+ min",forMe:"Consiglio stasera",share:"Condividi",copy:"Copia",copied:"Ticket copiato negli appunti ✓",shared:"Ticket condiviso ✓",fail:"Condivisione non riuscita",code:"Codice",reset:"Reset filtri",more:"Mostra altri",forMeHint:"In base a tempo disponibile.",xpLeft:"Punti oggi: {n}/{max} · restano {r}",xpEnd:"Limite di oggi raggiunto: titolo salvato, 0 XP.",catMovie:"Film",catSeries:"Serie TV",catGame:"Giochi",catFreeGame:"Giochi gratis",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Libreria",today:"Aggiornato oggi",on:"Aggiornato il",recalc:"↻ Ricalcola",recalcDone:"Classifica ricalcolata ✓",calc:"calcolo",settings:"Impostazioni",close:"Chiudi",langLabel:"Lingua",marketLabel:"Mercato",plusBenefits:"Top 50 completa · Ricerca serale più ampia",
+  it:{tagline:"Scopri cosa guardare o giocare oggi, senza perdere tempo.",lvl:"Livello Explorer",sub:"Segna i titoli visti o giocati per salire di grado",pick:"Scegli",done:"Già visto",doneSeen:"Già visto ✓",plusTitle:"✨ Plus · Il Mio Mondo",plusOn:"Plus Attivo",plusOff:"Attiva Plus",plusDesc:"Sblocca la Top 50 completa e la ricerca serale più ampia.",badgeFree:"GRATIS",badgePlus:"PLUS",tkHead:"🎟️ Ticket della Serata",tkHint:"Scegli un titolo dalla classifica per generare il pass.",tkReady:"PASS SERATA PRONTO",trend:"Indice Trend",empty:"Nessun titolo con questi filtri.",emptyFilter:"Allarga i filtri.",max:"Livello massimo raggiunto 🏆",
+    time:"Tempo libero",all:"Tutti",short:"≤ 90 min",long:"90+ min",forMe:"Consiglio stasera",share:"Condividi",copy:"Copia",copied:"Ticket copiato negli appunti ✓",shared:"Ticket condiviso ✓",fail:"Condivisione non riuscita",code:"Codice",reset:"Reset filtri",more:"Mostra altri",forMeHint:"Scelto in base al tempo che hai.",xpLeft:"Punti oggi: {n}/{max} · restano {r}",xpEnd:"Limite di oggi raggiunto: titolo salvato, 0 XP.",catLabel:"Categoria",catMovie:"Film",catSeries:"Serie TV",catGame:"Giochi",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Libreria",today:"Aggiornato oggi",on:"Aggiornato il",recalc:"↻ Ricalcola",recalcDone:"Classifica ricalcolata ✓",calc:"alle",settings:"Impostazioni",close:"Chiudi",langLabel:"Lingua",marketLabel:"Mercato",plusBenefits:"Top 50 completa · Ricerca serale più ampia",
     libTitle:"Libreria personale",libHint:"I titoli si aggiungono automaticamente dai dettagli.",libAdd:"Aggiungi titolo",libName:"Nome titolo",libType:"Tipo",libStatus:"Stato",libAddBtn:"Aggiungi",libWatching:"In corso",libSeen:"Visto",libEmptyWatching:"Nessun titolo in corso.",libEmptySeen:"Nessun titolo nello storico.",libRemove:"Rimuovi",libMarkWatching:"In corso",libMarkSeen:"Visto",libWatchingTitle:"In corso",libSeenTitle:"Storico",
     accTitle:"Account",accHint:"Scegli un nome e condividi il tuo codice.",codeLabel:"Il tuo codice:",copyCode:"Copia codice",copiedCode:"Codice copiato ✓",
     dbLabel:"Database condiviso",dbHelp:"Incolla URL e chiave pubblica (anon) di Supabase. Lascia vuoto per uso locale.",dbSave:"Salva",dbClear:"Rimuovi",dbStatusOk:"Configurato",dbStatusNo:"Non configurato",
     detailSeen:"Ho già visto",detailConfirm:"Conferma visione",detailPlayed:"Ho giocato",detailConfirmGame:"Conferma",detailStartSeries:"Inizia Serie TV",detailPick:"Pass serata",
-    libSectionMovie:"Film",libSectionSeries:"Serie TV",libSectionGame:"Videogiochi",libInVision:"In visione",libFinish:"Ho finito",libDuplicate:"Già presente nello storico",libAdded:"Aggiunto allo storico ✓",libSeriesAdded:"Serie aggiunta in visione ✓",libMaxSeries:"Puoi avere al massimo 2 serie in visione. Finiscine una per aggiungerne un'altra.",libShare:"Condividi",libShared:"Link copiato ✓",libGuestTitle:"Libreria di {name}",lockedMsg:"Accedi per usare questa funzione",trailer:"Trailer",watchTrailerYT:"Guarda il trailer su YouTube"},
-  en:{lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Activate Plus",plusDesc:"Unlock the full Top 50 and a wider evening search.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",emptyFilter:"Widen filters.",max:"Top level reached 🏆",
-    time:"Free time",all:"All",short:"≤ 90 min",long:"90+ min",forMe:"Tonight's pick",share:"Share",copy:"Copy",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",more:"Show more",forMeHint:"By available time.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",catFreeGame:"Free games",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Library",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"computed",settings:"Settings",close:"Close",langLabel:"Language",marketLabel:"Market",plusBenefits:"Full Top 50 · Wider evening search",
+    libSectionMovie:"Film",libSectionSeries:"Serie TV",libSectionGame:"Videogiochi",libInVision:"In visione",libFinish:"Ho finito",libDuplicate:"Già presente nello storico",libAdded:"Aggiunto allo storico ✓",libSeriesAdded:"Serie aggiunta in visione ✓",libMaxSeries:"Hai già 2 serie in visione: finiscine una per aggiungerne un'altra.",libShare:"Condividi",libShared:"Link copiato ✓",libGuestTitle:"Libreria di {name}",lockedMsg:"Accedi per usare questa funzione",trailer:"Trailer",playTrailer:"Guarda il trailer",watchTrailerYT:"Guarda il trailer su YouTube",gameType:"Tipo di gioco",gameAll:"Tutti i giochi",gamePaid:"Giochi normali",gameFree:"Giochi gratis",gamePaidLabel:"Gioco normale",gameFreeLabel:"Gioco gratis",libRecover:"Da recuperare",libRecoverEmpty:"Nessun titolo da recuperare.",libRecoverSave:"Salvato in Da recuperare ✓",libMoveWatching:"In visione",libMoveSeen:"Già visto",btnRecover:"Da recuperare",trendUp:"In salita",trendStable:"Stabile",trendNew:"Nuovo ingresso"},
+  en:{tagline:"Find what to watch or play today, without wasting time.",lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Activate Plus",plusDesc:"Unlock the full Top 50 and a wider evening search.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",emptyFilter:"Widen filters.",max:"Top level reached 🏆",
+    time:"Free time",all:"All",short:"≤ 90 min",long:"90+ min",forMe:"Tonight's pick",share:"Share",copy:"Copy",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",more:"Show more",forMeHint:"Picked by your available time.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catLabel:"Category",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Library",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"at",settings:"Settings",close:"Close",langLabel:"Language",marketLabel:"Market",plusBenefits:"Full Top 50 · Wider evening search",
     libTitle:"Personal library",libHint:"Titles are added automatically from details.",libAdd:"Add title",libName:"Title name",libType:"Type",libStatus:"Status",libAddBtn:"Add",libWatching:"Watching",libSeen:"Seen",libEmptyWatching:"No titles in progress.",libEmptySeen:"No titles in history.",libRemove:"Remove",libMarkWatching:"Watching",libMarkSeen:"Seen",libWatchingTitle:"Watching",libSeenTitle:"History",
     accTitle:"Account",accHint:"Choose a name and share your code.",codeLabel:"Your code:",copyCode:"Copy code",copiedCode:"Code copied ✓",
     dbLabel:"Shared database",dbHelp:"Paste Supabase URL and anon public key. Leave empty for local use.",dbSave:"Save",dbClear:"Remove",dbStatusOk:"Configured",dbStatusNo:"Not configured",
     detailSeen:"Already seen",detailConfirm:"Confirm view",detailPlayed:"Played",detailConfirmGame:"Confirm",detailStartSeries:"Start series",detailPick:"Tonight pass",
-    libSectionMovie:"Movies",libSectionSeries:"TV Series",libSectionGame:"Games",libInVision:"Watching",libFinish:"Finished",libDuplicate:"Already in history",libAdded:"Added to history ✓",libSeriesAdded:"Series added to watching ✓",libMaxSeries:"You can have at most 2 series in progress. Finish one to add another.",libShare:"Share",libShared:"Link copied ✓",libGuestTitle:"Library of {name}",lockedMsg:"Sign in to use this feature",trailer:"Trailer",watchTrailerYT:"Watch trailer on YouTube"},
-  fr:{lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Activer Plus",plusDesc:"Débloque le Top 50 complet et une recherche du soir plus large.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",emptyFilter:"Élargis les filtres.",max:"Niveau maximum atteint 🏆",
-    time:"Temps libre",all:"Tous",short:"≤ 90 min",long:"90+ min",forMe:"Choix du soir",share:"Partager",copy:"Copier",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",more:"Voir plus",forMeHint:"Selon le temps disponible.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",catFreeGame:"Jeux gratuits",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Bibliothèque",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"calcul",settings:"Paramètres",close:"Fermer",langLabel:"Langue",marketLabel:"Marché",plusBenefits:"Top 50 complet · Recherche du soir plus large",
+    libSectionMovie:"Movies",libSectionSeries:"TV Series",libSectionGame:"Games",libInVision:"Watching",libFinish:"Finished",libDuplicate:"Already in history",libAdded:"Added to history ✓",libSeriesAdded:"Series added to watching ✓",libMaxSeries:"You already have 2 series in progress: finish one to add another.",libShare:"Share",libShared:"Link copied ✓",libGuestTitle:"Library of {name}",lockedMsg:"Sign in to use this feature",trailer:"Trailer",playTrailer:"Watch trailer",watchTrailerYT:"Watch trailer on YouTube",gameType:"Game type",gameAll:"All games",gamePaid:"Normal games",gameFree:"Free games",gamePaidLabel:"Normal game",gameFreeLabel:"Free game",libRecover:"To recover",libRecoverEmpty:"No titles to recover.",libRecoverSave:"Saved to recover ✓",libMoveWatching:"Watching",libMoveSeen:"Seen",btnRecover:"Save for later",trendUp:"Rising",trendStable:"Stable",trendNew:"New entry"},
+  fr:{tagline:"Trouve quoi regarder ou jouer aujourd'hui, sans perdre de temps.",lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Activer Plus",plusDesc:"Débloque le Top 50 complet et une recherche du soir plus large.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",emptyFilter:"Élargis les filtres.",max:"Niveau maximum atteint 🏆",
+    time:"Temps libre",all:"Tous",short:"≤ 90 min",long:"90+ min",forMe:"Choix du soir",share:"Partager",copy:"Copier",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",more:"Voir plus",forMeHint:"Choisi selon ton temps disponible.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catLabel:"Catégorie",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",tabLibrary:"Bibliothèque",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"à",settings:"Paramètres",close:"Fermer",langLabel:"Langue",marketLabel:"Marché",plusBenefits:"Top 50 complet · Recherche du soir plus large",
     libTitle:"Bibliothèque personnelle",libHint:"Les titres s'ajoutent automatiquement depuis les détails.",libAdd:"Ajouter un titre",libName:"Nom du titre",libType:"Type",libStatus:"Statut",libAddBtn:"Ajouter",libWatching:"En cours",libSeen:"Vu",libEmptyWatching:"Aucun titre en cours.",libEmptySeen:"Aucun titre dans l'historique.",libRemove:"Supprimer",libMarkWatching:"En cours",libMarkSeen:"Vu",libWatchingTitle:"En cours",libSeenTitle:"Historique",
     accTitle:"Compte",accHint:"Choisis un nom et partage ton code.",codeLabel:"Ton code :",copyCode:"Copier le code",copiedCode:"Code copié ✓",
     dbLabel:"Base partagée",dbHelp:"Colle l'URL et la clé publique (anon) Supabase. Laisse vide pour usage local.",dbSave:"Enregistrer",dbClear:"Supprimer",dbStatusOk:"Configuré",dbStatusNo:"Non configuré",
     detailSeen:"Déjà vu",detailConfirm:"Confirmer la vue",detailPlayed:"Joué",detailConfirmGame:"Confirmer",detailStartSeries:"Commencer la série",detailPick:"Pass soirée",
-    libSectionMovie:"Films",libSectionSeries:"Séries TV",libSectionGame:"Jeux",libInVision:"En cours",libFinish:"Terminé",libDuplicate:"Déjà dans l'historique",libAdded:"Ajouté à l'historique ✓",libSeriesAdded:"Série ajoutée en cours ✓",libMaxSeries:"Tu peux avoir au maximum 2 séries en cours. Termine-en une pour en ajouter une autre.",libShare:"Partager",libShared:"Lien copié ✓",libGuestTitle:"Bibliothèque de {name}",lockedMsg:"Connecte-toi pour utiliser cette fonction",trailer:"Bande-annonce",watchTrailerYT:"Voir la bande-annonce sur YouTube"}
+    libSectionMovie:"Films",libSectionSeries:"Séries TV",libSectionGame:"Jeux",libInVision:"En cours",libFinish:"Terminé",libDuplicate:"Déjà dans l'historique",libAdded:"Ajouté à l'historique ✓",libSeriesAdded:"Série ajoutée en cours ✓",libMaxSeries:"Tu as déjà 2 séries en cours : termine-en une pour en ajouter une autre.",libShare:"Partager",libShared:"Lien copié ✓",libGuestTitle:"Bibliothèque de {name}",lockedMsg:"Connecte-toi pour utiliser cette fonction",trailer:"Bande-annonce",playTrailer:"Voir la bande-annonce",watchTrailerYT:"Voir la bande-annonce sur YouTube",gameType:"Type de jeu",gameAll:"Tous les jeux",gamePaid:"Jeux classiques",gameFree:"Jeux gratuits",gamePaidLabel:"Jeu classique",gameFreeLabel:"Jeu gratuit",libRecover:"À récupérer",libRecoverEmpty:"Aucun titre à récupérer.",libRecoverSave:"Enregistré ✓",libMoveWatching:"En cours",libMoveSeen:"Vu",btnRecover:"À récupérer",trendUp:"En hausse",trendStable:"Stable",trendNew:"Nouvelle entrée"}
 };
 
 const FALLBACK_ITEMS=[
@@ -325,10 +341,15 @@ const FALLBACK_ITEMS=[
   {id:5,c:"IT",cat:"series",rank:1,title:"La Legge di Lidia Poët",plat:"Netflix",time:"50m/ep",score:"94"},
   {id:6,c:"FR",cat:"series",rank:1,title:"Lupin",plat:"Netflix",time:"48m/ep",score:"96"},
   {id:7,c:"GL",cat:"series",rank:1,title:"The Bear",plat:"Disney+",time:"35m/ep",score:"98"},
-  {id:8,c:"IT",cat:"game",rank:1,title:"EA Sports FC 26",plat:"PS5",time:"Match 15m",score:"97"},
-  {id:9,c:"IT",cat:"game",rank:2,title:"Mario Kart 8 Deluxe",plat:"Switch",time:"Cup 20m",score:"93",free:true},
-  {id:10,c:"FR",cat:"game",rank:1,title:"Clair Obscur: Expedition 33",plat:"PC",time:"Story",score:"96"},
-  {id:11,c:"GL",cat:"game",rank:1,title:"GTA Online",plat:"PS5",time:"Session",score:"99"},
+  {id:8,c:"IT",cat:"game",rank:1,title:"EA Sports FC 26",plat:"PS5",time:"",score:"97",gameType:"paid"},
+  {id:9,c:"IT",cat:"game",rank:2,title:"Mario Kart 8 Deluxe",plat:"Switch",time:"",score:"93",gameType:"paid"},
+  {id:35,c:"IT",cat:"game",rank:3,title:"Fortnite",plat:"PS5",time:"",score:"92",gameType:"free"},
+  {id:36,c:"IT",cat:"game",rank:4,title:"Genshin Impact",plat:"PC",time:"",score:"91",gameType:"free"},
+  {id:10,c:"FR",cat:"game",rank:1,title:"Clair Obscur: Expedition 33",plat:"PC",time:"",score:"96",gameType:"paid"},
+  {id:37,c:"FR",cat:"game",title:"Valorant",plat:"PC",time:"",score:"90",gameType:"free"},
+  {id:38,c:"FR",cat:"game",title:"Warframe",plat:"PS5",time:"",score:"89",gameType:"free"},
+  {id:11,c:"GL",cat:"game",rank:1,title:"GTA Online",plat:"PS5",time:"",score:"99",gameType:"paid"},
+  {id:39,c:"GL",cat:"game",title:"Apex Legends",plat:"PS5",time:"",score:"93",gameType:"free"},
   {id:12,c:"IT",cat:"movie",title:"Pranzo di ferragosto",plat:"Netflix",time:"75m",score:"88"},
   {id:13,c:"IT",cat:"movie",title:"Il Re Leone (1994)",plat:"Disney+",time:"88m",score:"92"},
   {id:14,c:"FR",cat:"movie",title:"Le Dîner de cons",plat:"Netflix",time:"80m",score:"90"},
@@ -346,25 +367,26 @@ const FALLBACK_ITEMS=[
   {id:26,c:"EN",cat:"series",title:"Heartstopper",plat:"Netflix",time:"30m/ep",score:"93"},
   {id:27,c:"EN",cat:"series",title:"The Crown",plat:"Netflix",time:"58m/ep",score:"92"},
   {id:28,c:"IT",cat:"series",title:"Strappare lungo i bordi",plat:"Netflix",time:"20m/ep",score:"92"},
-  {id:29,c:"ES",cat:"game",title:"Blasphemous 2",plat:"Switch",time:"Story",score:"90"},
-  {id:30,c:"ES",cat:"game",title:"Gris",plat:"Switch",time:"Story",score:"89",free:true},
-  {id:31,c:"ES",cat:"game",title:"Rocket League",plat:"PC",time:"Match 5m",score:"88"},
-  {id:32,c:"EN",cat:"game",title:"Astro Bot",plat:"PS5",time:"Story",score:"97",free:true},
-  {id:33,c:"EN",cat:"game",title:"Hades",plat:"PC",time:"Run 40m",score:"95"},
-  {id:34,c:"GL",cat:"game",title:"Tetris Effect",plat:"PS5",time:"Session",score:"90",free:true}
+  {id:29,c:"ES",cat:"game",title:"Blasphemous 2",plat:"Switch",time:"",score:"90",gameType:"paid"},
+  {id:30,c:"ES",cat:"game",title:"Gris",plat:"Switch",time:"",score:"89",gameType:"paid"},
+  {id:31,c:"ES",cat:"game",title:"Rocket League",plat:"PC",time:"",score:"88",gameType:"free"},
+  {id:32,c:"EN",cat:"game",title:"Astro Bot",plat:"PS5",time:"",score:"97",gameType:"paid"},
+  {id:40,c:"EN",cat:"game",title:"Destiny 2",plat:"PS5",time:"",score:"91",gameType:"free"},
+  {id:33,c:"EN",cat:"game",title:"Hades",plat:"PC",time:"",score:"95",gameType:"paid"},
+  {id:34,c:"GL",cat:"game",title:"Tetris Effect",plat:"PS5",time:"",score:"90",gameType:"paid"}
 ].map(x=>({...x,id:String(x.id)}));
 
 const STORE_KEY="trendpulse:v1",MAX_XP=5,TOP_SIZE=50,PAGE_SIZE=12;
-const TABS=["top","plus","ticket","library"];
+const TABS=["top","ticket","library","plus"];
 const COUNTRIES=["IT","FR","ES","EN","GL"],CATS=["movie","series","game"];
 const COUNTRY_NAMES={IT:"🇮🇹 Italia",FR:"🇫🇷 France",ES:"🇪🇸 España",EN:"🇬🇧 UK/EN",GL:"🌍 Global"};
 const XP_DAILY=3;
-const visibleLimit=()=>cat==="freegame"?10:(plus?TOP_SIZE:10);
+const visibleLimit=()=>plus?TOP_SIZE:10;
 const FEED_URL="./trends-daily.json",FEED_TIMEOUT=5000;
 let source=FALLBACK_ITEMS;
 let feedDate=0;
 let tab="top",lastRun=0,charts={};
-let lang="it",country="IT",cat="movie",timeFilter="all",plus=false;
+let lang="it",country="IT",cat="movie",timeFilter="all",gameFilter="all",plus=false;
 let selected=null;
 let xpTotal=2,xpDay="",xpToday=0;
 let suggestedToday=[];
@@ -408,7 +430,7 @@ parseGuest();
 
 let saveTimer=null,lastSavedSig="";
 function stateSig(){
-  return JSON.stringify({lang,country,cat,timeFilter,plus,selected,tab,lastRun,suggestedToday,suggestedDay,suggestedFeed,xpTotal,xpDay,xpToday,done:[...completedItems],library});
+  return JSON.stringify({lang,country,cat,timeFilter,gameFilter,plus,selected,tab,lastRun,suggestedToday,suggestedDay,suggestedFeed,xpTotal,xpDay,xpToday,done:[...completedItems],library});
 }
 function doSave(){
   const sig=stateSig();
@@ -427,8 +449,10 @@ function load(){
   if(!s||typeof s!=="object")return;
   if(Object.keys(I18N).includes(s.lang))lang=s.lang;
   if(COUNTRIES.includes(s.country))country=s.country;
-  if(["movie","series","game","freegame"].includes(s.cat))cat=s.cat;
+  if(s.cat==="freegame"){cat="game";gameFilter="free";}
+  else if(CATS.includes(s.cat))cat=s.cat;
   if(["all","short","long"].includes(s.timeFilter))timeFilter=s.timeFilter;
+  if(["all","paid","free"].includes(s.gameFilter))gameFilter=s.gameFilter;
   plus=s.plus===true;
   if(TABS.includes(s.tab))tab=s.tab;
   if(Number.isFinite(s.lastRun)&&s.lastRun>0)lastRun=s.lastRun;
@@ -440,20 +464,34 @@ function load(){
   xpTotal=Number.isFinite(s.xpTotal)?Math.max(0,Math.min(MAX_XP,s.xpTotal)):Math.min(MAX_XP,completedItems.size);
   xpDay=String(s.xpDay||"");xpToday=Number(s.xpToday)||0;
   if(xpDay!==todayKey()){xpDay=todayKey();xpToday=0;}
-  if(Array.isArray(s.library))library=s.library.filter(x=>x&&isText(x.title)&&["watching","seen"].includes(x.status)).map(x=>({
+  if(Array.isArray(s.library))library=s.library.filter(x=>x&&isText(x.title)&&["watching","seen","torecover"].includes(x.status)).map(x=>({
     id:String(x.id),title:x.title,cat:CATS.includes(x.cat)?x.cat:"movie",status:x.status,date:Number(x.date)||Date.now()
   }));
   const k=s.selected;
   const x=k&&(k.title?k:findItem(String(k.id)));
   if(x&&x.title)selected={
-    id:String(k.id??x.id),title:x.title,time:x.time||"",
-    cat:x.cat||k.cat||"",c:x.c||k.c||"",date:Number(k.date)||Date.now()
+    id:String(k.id??x.id),title:x.title,time:x.cat==="game"?"":(x.time||k.time||""),
+    cat:x.cat||k.cat||"",c:x.c||k.c||"",date:Number(k.date)||Date.now(),
+    free:x.free===true||x.isFree===true||x.gameType==="free"||k.free===true||k.gameType==="free",
+    gameType:(x.gameType==="free"||x.isFree===true||x.free===true||k.gameType==="free")?"free":((x.cat==="game"||k.cat==="game")?"paid":x.gameType||k.gameType||"")
   };
   lastSavedSig=stateSig();
   userName=localStorage.getItem("verve:username")||userName;
 }
 
 const isText=v=>typeof v==="string"&&v.trim()!=="";
+const isFreeGame=x=>!!x&&(x.gameType==="free"||x.isFree===true||x.free===true);
+function gameTypeOf(x){
+  if(isFreeGame(x))return "free";
+  if(x&&x.gameType==="paid")return "paid";
+  return x&&x.cat==="game"?"paid":(x&&x.gameType)||"";
+}
+function gameLabel(x){const t=I18N[lang];return isFreeGame(x)?t.gameFreeLabel:t.gamePaidLabel;}
+function metaLine(x){
+  if(!x)return "";
+  if(x.cat==="game")return [catName(x.cat),COUNTRY_NAMES[x.c],gameLabel(x)].filter(Boolean).join(" · ");
+  return [catName(x.cat),COUNTRY_NAMES[x.c],x.time?fmtTime(x.time):""].filter(Boolean).join(" · ");
+}
 function cleanItems(list){
   if(!Array.isArray(list))return [];
   const ids=new Set();
@@ -465,7 +503,8 @@ function cleanItems(list){
       &&(isText(x.score)||typeof x.score==="number")&&Number.isFinite(Number(x.score));
     if(ok&&!ids.has(String(x.id))){
       ids.add(String(x.id));
-      out.push({id:String(x.id),c:x.c,cat:x.cat,title:x.title,time:x.time||"",score:Number(x.score),free:x.free===true,trailerUrl:isText(x.trailerUrl)?x.trailerUrl:null});
+      const gt=x.cat==="game"?(isFreeGame(x)?"free":"paid"):x.gameType||"";
+      out.push({id:String(x.id),c:x.c,cat:x.cat,title:x.title,time:x.cat==="game"?"":(x.time||""),score:Number(x.score),free:gt==="free",isFree:gt==="free",gameType:gt,trailerUrl:isText(x.trailerUrl)?x.trailerUrl:null});
     }
   }
   return out;
@@ -479,16 +518,16 @@ async function loadFeed(){
     if(!res.ok)return;
     const data=await res.json();
     const items=cleanItems(data?.items);
-    const freeItems=cleanItems(data?.freeGames).map(x=>({...x,cat:"game",free:true}));
+    const freeItems=cleanItems(data?.freeGames).map(x=>({...x,cat:"game",free:true,isFree:true,gameType:"free",time:""}));
     const merged=[...items];
     const ids=new Set(merged.map(x=>x.id));
     for(const x of freeItems){
       if(!ids.has(x.id)){merged.push(x);ids.add(x.id);}
-      else{const i=merged.findIndex(m=>m.id===x.id);if(i>=0)merged[i].free=true;}
+      else{const i=merged.findIndex(m=>m.id===x.id);if(i>=0){merged[i].free=true;merged[i].isFree=true;merged[i].gameType="free";if(merged[i].cat==="game")merged[i].time="";}}
     }
     if(!merged.length)return;
-    if(!merged.some(x=>x.free===true)){
-      const fbFree=FALLBACK_ITEMS.filter(x=>x.free===true);
+    if(!merged.some(x=>x.cat==="game"&&isFreeGame(x))){
+      const fbFree=FALLBACK_ITEMS.filter(x=>x.cat==="game"&&isFreeGame(x));
       const ids=new Set(merged.map(x=>x.id));
       for(const x of fbFree){if(!ids.has(x.id)){merged.push({...x});ids.add(x.id);}}
     }
@@ -506,9 +545,15 @@ function isShort(x){
 function fmtTime(v){return String(v).replace(/(\d+)m(\/ep)?/g,(_,n,s)=>`${n} min${s||""}`);}
 let poolCacheKey=null,poolCacheVal=null;
 function getPool(){
-  const key=`${country}|${cat}|${timeFilter}|${plus}`;
+  const key=`${country}|${cat}|${timeFilter}|${gameFilter}|${plus}`;
   if(poolCacheKey===key&&poolCacheVal)return poolCacheVal;
-  const val=(charts[`${country}|${cat}`]||[]).filter(x=>(timeFilter==="all"||isShort(x)===(timeFilter==="short")));
+  let val=charts[`${country}|${cat}`]||[];
+  if(cat==="game"){
+    if(gameFilter==="free")val=val.filter(isFreeGame);
+    else if(gameFilter==="paid")val=val.filter(x=>!isFreeGame(x));
+  }else{
+    val=val.filter(x=>(timeFilter==="all"||isShort(x)===(timeFilter==="short")));
+  }
   poolCacheKey=key;poolCacheVal=val;
   return val;
 }
@@ -528,7 +573,7 @@ function rollXp(){
   if(xpDay!==day){xpDay=day;xpToday=0;}
 }
 function resetFilters(){
-  timeFilter="all";
+  timeFilter="all";gameFilter="all";
   if(!getRows().length){
     const key=Object.keys(charts).find(k=>charts[k].length);
     if(key)[country,cat]=key.split("|");
@@ -546,13 +591,6 @@ function runDailyEngine(){
       .sort((a,b)=>Number(b.score)-Number(a.score)||a.title.localeCompare(b.title))
       .slice(0,TOP_SIZE)
       .map((x,i)=>({...x,rank:i+1}));
-  });
-  COUNTRIES.forEach(c=>{
-    const list=source.filter(x=>x.c===c&&x.cat==="game"&&x.free===true)
-      .sort((a,b)=>Number(b.score)-Number(a.score)||a.title.localeCompare(b.title))
-      .slice(0,TOP_SIZE)
-      .map((x,i)=>({...x,rank:i+1}));
-    if(list.length)charts[`${c}|freegame`]=list;
   });
   lastRun=Date.now();
   poolCacheKey=null;poolCacheVal=null;
@@ -587,6 +625,35 @@ function startSeries(item){
   library.unshift({id:item.id,title:item.title,cat:"series",status:"watching",date:Date.now()});
   update();toast(I18N[lang].libSeriesAdded);
 }
+function addToRecover(item){
+  if(!item||isGuest())return;
+  const idx=library.findIndex(x=>x.id===item.id);
+  if(idx>=0)library[idx]={...library[idx],status:"torecover",date:Date.now()};
+  else library.unshift({id:item.id,title:item.title,cat:CATS.includes(item.cat)?item.cat:"movie",status:"torecover",date:Date.now()});
+  update();toast(I18N[lang].libRecoverSave);
+}
+function moveRecoverToWatching(id){
+  if(isGuest())return;
+  const x=library.find(i=>i.id===id&&i.status==="torecover");
+  if(!x)return;
+  const wc=library.filter(i=>i.cat==="series"&&i.status==="watching").length;
+  if(wc>=2){toast(I18N[lang].libMaxSeries);return;}
+  x.status="watching";x.date=Date.now();update();
+}
+function moveRecoverToSeen(id){
+  if(isGuest())return;
+  const x=library.find(i=>i.id===id&&i.status==="torecover");
+  if(!x)return;
+  x.status="seen";x.date=Date.now();update();
+}
+function trendOf(x){
+  const key=String(x.id)+"|"+todayKey();
+  let h=0;for(let i=0;i<key.length;i++)h=(h*31+key.charCodeAt(i))|0;
+  const r=Math.abs(h)%3;
+  return r===0?"up":r===1?"stable":"new";
+}
+function trendLabel(x){const t=I18N[lang];const k=trendOf(x);return k==="up"?t.trendUp:k==="new"?t.trendNew:t.trendStable;}
+function trendCls(x){const k=trendOf(x);return k==="up"?"up":k==="new"?"new":"stable";}
 function markSeenXp(item){
   if(!item||isGuest())return;
   if(completedItems.has(item.id))return;
@@ -600,8 +667,8 @@ function markSeenXp(item){
 }
 
 function createTicket(item){
-  selected={id:item.id,title:item.title,time:item.time||"",
-    cat:item.cat,c:item.c,date:Date.now()};
+  selected={id:item.id,title:item.title,time:item.cat==="game"?"":(item.time||""),
+    cat:item.cat,c:item.c,date:Date.now(),free:isFreeGame(item),isFree:isFreeGame(item),gameType:gameTypeOf(item)};
   renderTicket();setTab("ticket");
 }
 const catName=c=>{const t=I18N[lang];return {movie:t.catMovie,series:t.catSeries,game:t.catGame}[c]||"";};
@@ -609,7 +676,7 @@ const typeIcon=c=>({movie:"🎬",series:"📺",game:"🎮"}[c]||"•");
 const passDate=ms=>ms?new Date(ms).toLocaleDateString(lang,{day:"2-digit",month:"short",year:"numeric"}):"";
 function ticketText(){
   const t=I18N[lang],x=selected;
-  const meta=[catName(x.cat),COUNTRY_NAMES[x.c],x.time].filter(Boolean).join(" · ");
+  const meta=metaLine(x);
   return `🎟️ Verve · ${t.tkReady}\n${x.title}\n${meta}\n${passDate(x.date)}`;
 }
 async function copyText(text){
@@ -635,7 +702,7 @@ function renderTicket(){
   const t=I18N[lang],box=$("ticketBox");
   if(!selected){box.classList.remove("show");box.innerHTML="";return;}
   const x=selected;
-  const meta=[catName(x.cat),COUNTRY_NAMES[x.c],x.time].filter(Boolean).map(esc).join(" · ");
+  const meta=esc(metaLine(x));
   const when=passDate(x.date);
   box.innerHTML=`<div class="row"><strong>${t.tkReady}</strong><span class="mut">${when}</span></div>
   <p class="ticket-title">${esc(x.title)}</p>
@@ -666,10 +733,11 @@ function setGroup(bar,active){
   });
 }
 function syncControls(){
-  [["langBar","lang",lang],["countryBar","c",country],["catBar","cat",cat],["timeBar","time",timeFilter]]
+  [["langBar","lang",lang],["countryBar","c",country],["catBar","cat",cat],["timeBar","time",timeFilter],["gameBar","gametype",gameFilter]]
     .forEach(([id,key,val])=>setGroup($(id),$(id).querySelector(`[data-${key}="${val}"]`)));
   const t=I18N[lang];
   $("settingsTitle").textContent=t.settings;
+  $("tagline").textContent=t.tagline;
   $("closeSettings").setAttribute("aria-label",t.close);
   $("langLabel").textContent=t.langLabel;
   $("marketLabel").textContent=t.marketLabel;
@@ -677,10 +745,10 @@ function syncControls(){
   if(benefits){benefits.innerHTML=t.plusBenefits.split("·").map(s=>`<li>${s.trim()}</li>`).join("");}
   $("libTitle").textContent=isGuest()?t.libGuestTitle.replace("{name}",guestData.name):t.libTitle;
   $("libHint").textContent=isGuest()?"":t.libHint;
-  const catLabels={movie:"🎬 "+t.catMovie,series:"📺 "+t.catSeries,game:"🎮 "+t.catGame,freegame:"🆓 "+t.catFreeGame};
+  const catLabels={movie:"🎬 "+t.catMovie,series:"📺 "+t.catSeries,game:"🎮 "+t.catGame};
   $("catBar").querySelectorAll(".chip").forEach(b=>{if(catLabels[b.dataset.cat])b.textContent=catLabels[b.dataset.cat];});
   const secBar=$("libSectionBar");
-  if(secBar){secBar.querySelectorAll("button").forEach(b=>{b.textContent={movie:t.libSectionMovie,series:t.libSectionSeries,game:t.libSectionGame}[b.dataset.libsec]||b.textContent;});setGroup(secBar,secBar.querySelector(`[data-libsec="${libSection}"]`));}
+  if(secBar){secBar.querySelectorAll("button").forEach(b=>{b.textContent={movie:t.libSectionMovie,series:t.libSectionSeries,game:t.libSectionGame,recover:t.libRecover}[b.dataset.libsec]||b.textContent;});setGroup(secBar,secBar.querySelector(`[data-libsec="${libSection}"]`));}
   $("accTitle").textContent=t.accTitle;
   $("accHint").textContent=t.accHint;
   $("accName").placeholder=t.accTitle;
@@ -702,7 +770,7 @@ function render(){
   const t=I18N[lang];
   const rows=getRows();
   const libSig=(isGuest()?(guestData?.library||[]):library).map(x=>x.id+x.status).join(",");
-  const sig=[lang,country,cat,timeFilter,plus,selected?selected.id:"",completedItems.size,xpTotal,xpToday,tab,lastRun,feedDate,rows.length,shownCount,libSig,libSection,guestMode].join("|");
+  const sig=[lang,country,cat,timeFilter,gameFilter,plus,selected?selected.id:"",completedItems.size,xpTotal,xpToday,tab,lastRun,feedDate,rows.length,shownCount,libSig,libSection,guestMode].join("|");
   if(sig===lastRenderSig)return;
   lastRenderSig=sig;
   document.documentElement.lang=lang;
@@ -724,13 +792,20 @@ function render(){
   $("tkHint").textContent=t.tkHint;
   $("timeLabel").textContent=t.time;
   $("timeBar").querySelectorAll(".chip").forEach(b=>b.textContent=t[b.dataset.time]);
+  $("catLabelTitle").textContent=t.catLabel;
+  $("gameTypeLabel").textContent=t.gameType;
+  $("gameBar").querySelectorAll(".chip").forEach(b=>b.textContent=t[{all:"gameAll",paid:"gamePaid",free:"gameFree"}[b.dataset.gametype]]);
+  $("timeWrap").hidden=cat==="game";
+  $("gameTypeWrap").hidden=cat!=="game";
   $("pickForMe").textContent=t.forMe;
   $("tab-top").textContent=t.tabTop.replace("10",String(visibleLimit()));
   $("tab-plus").textContent=t.tabPlus;
   $("tab-ticket").textContent=t.tabTicket;
   $("tab-library").textContent=t.tabLibrary;
   if(isGuest()){
-    ["top","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b&&!b.textContent.includes("🔒"))b.textContent+=" 🔒";});
+    ["top","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.add("locked");});
+  }else{
+    ["top","plus","ticket"].forEach(n=>{const b=$("tab-"+n);if(b)b.classList.remove("locked");});
   }
   $("updatedAt").textContent=updatedLabel();
   $("recalc").textContent=t.recalc;
@@ -749,10 +824,13 @@ function render(){
         <div class="item-meta">
           <span>${esc(x.score)}/100</span>
           <span class="dot">·</span>
-          <span>${fmtTime(x.time)}</span>
+          <span>${x.cat==="game"?esc(gameLabel(x)):esc(fmtTime(x.time))}</span>
+          <span class="dot">·</span>
+          <span class="trend ${trendCls(x)}">${esc(trendLabel(x))}</span>
         </div>
         <div class="item-actions">
           <button type="button" class="btn${done?" seen":""}" data-done="${esc(x.id)}" aria-pressed="${done}"${done?" disabled":""}>${done?t.doneSeen:t.done}</button>
+          <button type="button" class="btn" data-recover="${esc(x.id)}">${t.btnRecover}</button>
           <button type="button" class="btn pri" data-pick="${esc(x.id)}">${t.pick}</button>
         </div>
       </div>
@@ -774,9 +852,26 @@ function render(){
 function renderLibrary(){
   const t=I18N[lang];
   const libs=isGuest()?(guestData.library||[]):library;
-  const items=libs.filter(x=>x.cat===libSection);
   let html="";
-  if(libSection==="series"){
+  if(libSection==="recover"){
+    const items=libs.filter(x=>x.status==="torecover");
+    html+=`<p class="section-title">${t.libRecover}</p>`;
+    if(items.length){
+      html+=items.map(x=>`<div class="item" data-id="${esc(x.id)}">
+        <div class="rank" style="font-size:16px">${typeIcon(x.cat)}</div>
+        <div class="item-body">
+          <div class="item-head"><strong class="title">${esc(x.title)}</strong></div>
+          <div class="item-meta"><span>${catName(x.cat)}</span><span class="dot">·</span><span>${passDate(x.date)}</span></div>
+          ${!isGuest()?`<div class="item-actions">
+            ${x.cat==="series"?`<button type="button" class="btn pri" data-lib-move-watching="${esc(x.id)}">${t.libMoveWatching}</button>`:""}
+            <button type="button" class="btn" data-lib-move-seen="${esc(x.id)}">${t.libMoveSeen}</button>
+            <button type="button" class="btn" data-lib-remove="${esc(x.id)}">${t.libRemove}</button>
+          </div>`:""}
+        </div>
+      </div>`).join("");
+    }else html+=`<p class="mut" style="margin-top:8px">${t.libRecoverEmpty}</p>`;
+  }else if(libSection==="series"){
+    const items=libs.filter(x=>x.cat===libSection);
     const watching=items.filter(x=>x.status==="watching");
     const seen=items.filter(x=>x.status==="seen");
     html+=`<p class="section-title">${t.libInVision}</p>`;
@@ -802,6 +897,7 @@ function renderLibrary(){
       </div>`).join("");
     }else html+=`<p class="mut" style="margin-top:8px">${t.libEmptySeen}</p>`;
   }else{
+    const items=libs.filter(x=>x.cat===libSection);
     html+=`<p class="section-title">${t.libSeenTitle}</p>`;
     if(items.length){
       html+=items.map(x=>`<div class="item" data-id="${esc(x.id)}">
@@ -828,7 +924,7 @@ function renderTrailer(item){
   const url=item&&item.trailerUrl?String(item.trailerUrl).trim():"";
   const isDirect=/\.(mp4|webm|m4v)(\?|#|$)/i.test(url);
   if(isDirect){
-    box.innerHTML=`<div class="trailer"><video controls playsinline preload="metadata" src="${esc(url)}"></video></div>`;
+    box.innerHTML=`<div class="trailer"><div class="yt-fallback"><p>${esc(t.trailer)}</p><button type="button" class="btn pri" data-play-trailer="${esc(url)}">${esc(t.playTrailer)}</button></div></div>`;
   }else if(url){
     box.innerHTML=`<div class="trailer"><div class="yt-fallback"><p>${esc(t.trailer)}</p><a class="btn pri" href="${esc(url)}" target="_blank" rel="noopener">${esc(t.watchTrailerYT)}</a></div></div>`;
   }else{
@@ -847,7 +943,7 @@ function openDetail(item){
   detailItem=item;
   const t=I18N[lang];
   $("detailTitle").textContent=item.title;
-  $("detailMeta").textContent=`${catName(item.cat)} · ${COUNTRY_NAMES[item.c]} · ${fmtTime(item.time)}`;
+  $("detailMeta").textContent=metaLine(item);
   renderTrailer(item);
   const actions=$("detailActions");
   let html="";
@@ -860,6 +956,7 @@ function openDetail(item){
   }else if(item.cat==="series"){
     html+=`<button type="button" class="btn pri" data-detail-start-series>${t.detailStartSeries}</button>`;
   }
+  html+=`<button type="button" class="btn" data-detail-recover>${t.btnRecover}</button>`;
   html+=`<button type="button" class="btn" data-detail-pick>${t.detailPick}</button>`;
   actions.innerHTML=html;
   $("detailOverlay").hidden=false;
@@ -874,6 +971,12 @@ $("list").addEventListener("click",e=>{
     const item=findItem(doneBtn.dataset.done);
     if(!item||completedItems.has(item.id))return;
     markSeenXp(item);
+    return;
+  }
+  const recBtn=e.target.closest("[data-recover]");
+  if(recBtn){
+    const item=findItem(recBtn.dataset.recover);
+    if(item)addToRecover(item);
     return;
   }
   const pickBtn=e.target.closest("[data-pick]");
@@ -911,7 +1014,7 @@ $("ticketBox").addEventListener("click",e=>{
   if(e.target.closest("[data-copy]")){if(selected)copyText(ticketText()).then(ok=>toast(ok?I18N[lang].copied:I18N[lang].fail));return;}
   if(e.target.closest("[data-share]"))shareTicket();
 });
-[["langBar","lang",v=>lang=v],["countryBar","c",v=>country=v],["catBar","cat",v=>cat=v],["timeBar","time",v=>timeFilter=v]]
+[["langBar","lang",v=>lang=v],["countryBar","c",v=>country=v],["catBar","cat",v=>cat=v],["timeBar","time",v=>timeFilter=v],["gameBar","gametype",v=>gameFilter=v]]
   .forEach(([id,key,set])=>$(id).addEventListener("click",e=>{
     const b=e.target.closest(`[data-${key}]`);if(!b)return;
     setGroup($(id),b);set(b.dataset[key]);shownCount=PAGE_SIZE;update();
@@ -951,11 +1054,18 @@ document.addEventListener("keydown",e=>{
 $("closeDetail").addEventListener("click",()=>{closeDetail();});
 $("detailOverlay").addEventListener("click",e=>{
   if(e.target===$("detailOverlay")){closeDetail();return;}
+  const playBtn=e.target.closest("[data-play-trailer]");
+  if(playBtn){
+    const u=playBtn.getAttribute("data-play-trailer");
+    $("detailTrailer").innerHTML=`<div class="trailer"><video controls playsinline autoplay src="${esc(u)}"></video></div>`;
+    return;
+  }
   if(e.target.closest("[data-detail-seen]")){if(detailItem)markSeenXp(detailItem);return;}
   if(e.target.closest("[data-detail-played]")){if(detailItem)markSeenXp(detailItem);return;}
   if(e.target.closest("[data-detail-confirm]")){if(detailItem)addToHistory(detailItem);return;}
   if(e.target.closest("[data-detail-confirm-game]")){if(detailItem)addToHistory(detailItem);return;}
   if(e.target.closest("[data-detail-start-series]")){if(detailItem)startSeries(detailItem);return;}
+  if(e.target.closest("[data-detail-recover]")){if(detailItem){addToRecover(detailItem);}return;}
   if(e.target.closest("[data-detail-pick]")){if(detailItem){createTicket(detailItem);closeDetail();}return;}
 });
 
@@ -970,6 +1080,10 @@ $("libContent").addEventListener("click",e=>{
   if(isGuest())return;
   const finish=e.target.closest("[data-lib-finish]");
   if(finish){const x=library.find(i=>i.id===finish.dataset.libFinish);if(x){x.status="seen";x.date=Date.now();update();}return;}
+  const mw=e.target.closest("[data-lib-move-watching]");
+  if(mw){moveRecoverToWatching(mw.dataset.libMoveWatching);return;}
+  const ms=e.target.closest("[data-lib-move-seen]");
+  if(ms){moveRecoverToSeen(ms.dataset.libMoveSeen);return;}
   const rm=e.target.closest("[data-lib-remove]");
   if(rm){library=library.filter(i=>i.id!==rm.dataset.libRemove);update();}
 });
