@@ -3,53 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#121316">
-<title>TRENDPULSE · Classifiche Live &amp; Ticket</title>
+<meta name="theme-color" content="#0b0c10">
+<title>Verve · Classifiche Live &amp; Ticket</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#121316;--card:#1c1e24;--txt:#f5f6f8;--mut:#9aa0ad;--acc:#f5a524;--bd:#2c303a;--plus:#7c5cff}
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--bg:#0b0c10;--card:#15171d;--card2:#1b1e26;--txt:#f3f4f6;--mut:#9aa0ad;--acc:#3b82f6;--acc2:#1d4ed8;--plus:#e07a5f;--bd:#262a34;--r:12px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-content:center;min-height:100vh;-webkit-text-size-adjust:100%}
-.app{width:100%;max-width:460px;display:grid;gap:12px;align-content:start}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;min-width:0}
+.app{width:100%;max-width:460px;display:grid;gap:14px;align-content:start}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:16px;min-width:0}
 .row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
-.mut{color:var(--mut);font-size:13px;line-height:1.4}
-.bar{height:8px;background:#2a2d37;border-radius:99px;overflow:hidden;margin:8px 0}
-.bar>i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .25s}
-.chips,.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.chip,.btn{border:1px solid var(--bd);background:#242730;color:var(--txt);padding:8px 11px;border-radius:10px;cursor:pointer;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;transition:background .15s,border-color .15s;min-height:38px;display:inline-flex;align-items:center;justify-content:center}
-.chip.on,.btn.pri{background:var(--acc);color:#121316;border-color:var(--acc)}
-.btn.plus-btn{background:var(--plus);border-color:var(--plus);color:#fff}
-.btn.plus-btn.on{background:#241f3d}
-.btn.wide{width:100%;margin-top:10px;padding:11px}
+.mut{color:var(--mut);font-size:13px;line-height:1.5}
+.bar{height:6px;background:#1f222b;border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.bar>i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip,.btn{border:1px solid var(--bd);background:var(--card2);color:var(--txt);padding:9px 13px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;transition:transform .08s ease,opacity .15s ease;min-height:40px;display:inline-flex;align-items:center;justify-content:center}
+.chip:active,.btn:active{transform:scale(.97);opacity:.8}
+.chip.on,.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btn.plus-btn{background:var(--plus);border-color:var(--plus);color:#0b0c10}
+.btn.plus-btn.on{background:#2a1f1a;color:var(--plus)}
+.btn.wide{width:100%;margin-top:12px;padding:12px;border-radius:10px}
 .chip:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.item{border:1px solid var(--bd);border-radius:12px;padding:11px;display:grid;gap:8px;margin-top:8px;min-width:0}
-.item .title{min-width:0;overflow-wrap:anywhere}
-.rank{background:rgba(245,165,36,.16);color:var(--acc);padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700;white-space:nowrap}
-.plat{background:#262a35;color:#cbd2e0;padding:2px 7px;border-radius:6px;font-size:11px;white-space:nowrap;flex:0 0 auto}
-.item-actions{display:flex;gap:6px;flex-shrink:0;margin-left:auto}
-.item .row.mut{flex-wrap:wrap;row-gap:6px}
-.item.seen{border-color:rgba(245,165,36,.55);background:rgba(245,165,36,.05)}
-.btn.seen{background:rgba(245,165,36,.18);border-color:var(--acc);color:var(--acc);cursor:default}
-.ticket{border:1px dashed var(--acc);border-radius:12px;padding:12px;margin-top:10px;display:none;background:#17191f;overflow-wrap:anywhere}
-.ticket-title{font-size:17px;font-weight:700;line-height:1.3;margin-top:8px;overflow-wrap:anywhere}
-.ticket.show{display:block;animation:pop .2s ease-out}
-@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-.plus-box{border:1px solid rgba(124,92,255,.45);background:linear-gradient(180deg,rgba(124,92,255,.12),#1c1e24)}
+.item{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;border:1px solid var(--bd);border-radius:var(--r);padding:14px;margin-top:10px;min-width:0;background:var(--card)}
+.item.seen{border-color:rgba(59,130,246,.45);background:rgba(59,130,246,.03)}
+.rank{font-size:24px;font-weight:800;color:var(--acc);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.item-body{min-width:0;display:grid;gap:8px}
+.item-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-width:0}
+.title{min-width:0;overflow-wrap:anywhere;font-size:15px;font-weight:700;letter-spacing:-.1px;line-height:1.25}
+.plat{background:var(--card2);color:#d6dbe7;padding:3px 9px;border-radius:999px;font-size:11px;white-space:nowrap;flex:0 0 auto;font-weight:600;border:1px solid var(--bd)}
+.item-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.item-meta .dot{opacity:.5}
+.item-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.btn.seen{background:rgba(59,130,246,.14);border-color:var(--acc);color:var(--acc);cursor:default}
+.ticket{border:1px dashed var(--acc);border-radius:var(--r);padding:14px;margin-top:12px;display:none;background:var(--card);overflow-wrap:anywhere}
+.ticket-title{font-size:18px;font-weight:700;line-height:1.25;margin-top:8px;overflow-wrap:anywhere}
+.ticket.show{display:block}
+.plus-box{border:1px solid rgba(224,122,95,.35);background:linear-gradient(180deg,rgba(224,122,95,.08),var(--card))}
 #lvlBadge.free{background:rgba(154,160,173,.16);color:#cbd2e0}
-.toast{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--acc);color:#121316;padding:9px 15px;border-radius:99px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;width:max-content;max-width:calc(100vw - 28px);text-align:center;z-index:9}
+.toast{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;width:max-content;max-width:calc(100vw - 28px);text-align:center;z-index:9}
 .toast.show{opacity:1}
 [hidden]{display:none!important}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:4px;position:sticky;top:max(6px,env(safe-area-inset-top));z-index:5}
-.tab{border:0;background:none;color:var(--mut);padding:11px 4px;border-radius:10px;cursor:pointer;font-size:13px;font-weight:700;min-height:44px}
-.tab[aria-selected="true"]{background:var(--acc);color:#121316}
-.tab[data-tab="plus"][aria-selected="true"]{background:var(--plus);color:#fff}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 6px}
+.brand{font-size:19px;font-weight:800;letter-spacing:-.3px}
+.icon-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--txt);cursor:pointer;font-size:18px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;transition:transform .08s ease,opacity .15s ease}
+.icon-btn:active{transform:scale(.95)}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:4px;position:sticky;top:max(6px,env(safe-area-inset-top));z-index:5}
+.tab{border:0;background:none;color:var(--mut);padding:11px 4px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:700;min-height:44px;transition:transform .08s ease,opacity .15s ease}
+.tab[aria-selected="true"]{background:var(--acc);color:#fff}
+.tab[data-tab="plus"][aria-selected="true"]{background:var(--plus);color:#0b0c10}
 .tab:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.panel{display:grid;gap:12px}
+.panel{display:grid;gap:14px}
+.settings-overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center;z-index:30;padding:12px}
+.settings-panel{width:100%;max-width:460px;background:var(--card);border:1px solid var(--bd);border-radius:20px 20px 14px 14px;padding:18px;display:grid;gap:14px;max-height:82vh;overflow:auto}
+.settings-head{display:flex;align-items:center;justify-content:space-between}
+.settings-title{font-size:17px;font-weight:700}
+.settings-section{display:grid;gap:8px}
+.settings-label{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.7px}
+.section-title{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.7px;margin-bottom:2px}
+.benefits{list-style:none;display:grid;gap:6px;margin-top:8px}
+.benefits li{font-size:13px;color:var(--txt);padding-left:16px;position:relative}
+.benefits li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--plus)}
 @media (max-width:359px){
   body{padding:10px}
-  .card{padding:12px}
-  .chip,.btn{padding:8px 9px;font-size:11px}
+  .card{padding:14px}
+  .chip,.btn{padding:8px 10px;font-size:11px;min-height:38px}
   .item-actions{flex-wrap:wrap}
+  .topbar .brand{font-size:17px}
+  .rank{font-size:20px}
 }
 @media (min-width:560px){body{padding:24px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -57,24 +79,10 @@ body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-con
 </head>
 <body>
 <div class="app">
-  <!-- Top Bar: Lingua + Paese -->
-  <section class="card">
-    <div class="row">
-      <strong>⚡ TRENDPULSE</strong>
-      <div class="chips" style="margin:0" id="langBar" role="group" aria-label="Lingua">
-        <button type="button" class="chip on" data-lang="it">IT</button>
-        <button type="button" class="chip" data-lang="en">EN</button>
-        <button type="button" class="chip" data-lang="fr">FR</button>
-      </div>
-    </div>
-    <div class="chips" id="countryBar" role="group" aria-label="Paese">
-      <button type="button" class="chip on" data-c="IT">🇮🇹 Italia</button>
-      <button type="button" class="chip" data-c="FR">🇫🇷 France</button>
-      <button type="button" class="chip" data-c="ES">🇪🇸 España</button>
-      <button type="button" class="chip" data-c="EN">🇬🇧 UK/EN</button>
-      <button type="button" class="chip" data-c="GL">🌍 Global</button>
-    </div>
-  </section>
+  <header class="topbar">
+    <strong class="brand">Verve</strong>
+    <button type="button" class="icon-btn" id="settingsBtn" aria-label="Impostazioni" aria-haspopup="dialog">⚙</button>
+  </header>
 
   <nav class="tabs" id="tabBar" role="tablist">
     <button type="button" class="tab" role="tab" id="tab-top" data-tab="top" aria-controls="panel-top" aria-selected="true">Top 10</button>
@@ -82,15 +90,42 @@ body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-con
     <button type="button" class="tab" role="tab" id="tab-ticket" data-tab="ticket" aria-controls="panel-ticket" aria-selected="false">Ticket &amp; XP</button>
   </nav>
 
+  <div class="settings-overlay" id="settingsOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="settings-panel">
+      <div class="settings-head">
+        <strong class="settings-title" id="settingsTitle">Impostazioni</strong>
+        <button type="button" class="icon-btn" id="closeSettings" aria-label="Chiudi">✕</button>
+      </div>
+      <div class="settings-section">
+        <span class="settings-label" id="langLabel">Lingua</span>
+        <div class="chips" id="langBar" role="group" aria-label="Lingua">
+          <button type="button" class="chip on" data-lang="it">IT</button>
+          <button type="button" class="chip" data-lang="en">EN</button>
+          <button type="button" class="chip" data-lang="fr">FR</button>
+        </div>
+      </div>
+      <div class="settings-section">
+        <span class="settings-label" id="marketLabel">Mercato</span>
+        <div class="chips" id="countryBar" role="group" aria-label="Paese">
+          <button type="button" class="chip on" data-c="IT">🇮🇹 Italia</button>
+          <button type="button" class="chip" data-c="FR">🇫🇷 France</button>
+          <button type="button" class="chip" data-c="ES">🇪🇸 España</button>
+          <button type="button" class="chip" data-c="EN">🇬🇧 UK/EN</button>
+          <button type="button" class="chip" data-c="GL">🌍 Global</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="panel" id="panel-top" role="tabpanel" aria-labelledby="tab-top">
-  <!-- Classifiche Live -->
   <section class="card">
+    <p class="section-title">Categoria</p>
     <div class="chips" style="margin-top:0" id="catBar" role="group" aria-label="Categoria">
       <button type="button" class="chip on" data-cat="movie">🎬 Film</button>
       <button type="button" class="chip" data-cat="series">📺 Serie TV</button>
       <button type="button" class="chip" data-cat="game">🎮 Giochi</button>
     </div>
-    <p class="mut" id="timeLabel" style="margin-top:10px">Tempo libero</p>
+    <p class="mut" id="timeLabel" style="margin-top:12px">Tempo libero</p>
     <div class="chips" style="margin-top:4px" id="timeBar" role="group" aria-labelledby="timeLabel">
       <button type="button" class="chip on" data-time="all"></button>
       <button type="button" class="chip" data-time="short"></button>
@@ -98,34 +133,40 @@ body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-con
     </div>
     <button type="button" class="btn pri wide" id="pickForMe"></button>
     <p class="mut" id="forMeHint" style="margin-top:6px"></p>
-    <div class="row" style="margin-top:10px">
+    <div class="row" style="margin-top:12px">
       <span class="mut" id="updatedAt"></span>
       <button type="button" class="btn" id="recalc"></button>
     </div>
     <div id="list" aria-live="polite"></div>
   </section>
-
   </div>
+
   <div class="panel" id="panel-plus" role="tabpanel" aria-labelledby="tab-plus" hidden>
-  <!-- Sezione PLUS -->
   <section class="card plus-box">
     <div class="row">
       <strong id="plusTitle">✨ Plus · Il Mio Mondo</strong>
       <button type="button" class="btn plus-btn" id="togglePlus" aria-expanded="false">Attiva Demo Plus</button>
     </div>
     <p class="mut" id="plusDesc" style="margin-top:6px">Filtra le classifiche solo su abbonamenti e console che possiedi.</p>
+    <ul class="benefits" id="plusBenefitsList">
+      <li>Top 50 completa per paese</li>
+      <li>Filtri su abbonamenti e console</li>
+      <li>Ricerca serale più ampia</li>
+    </ul>
     <div class="chips" id="subFilters" style="display:none" role="group" aria-label="I miei abbonamenti">
       <button type="button" class="chip on" data-sub="Netflix">Netflix</button>
       <button type="button" class="chip on" data-sub="Disney+">Disney+</button>
-      <button type="button" class="chip on" data-sub="PS5">PS5</button>
-      <button type="button" class="chip on" data-sub="Switch">Switch</button>
+      <button type="button" class="chip on" data-sub="Prime Video">Prime Video</button>
+      <button type="button" class="chip on" data-sub="Apple TV+">Apple TV+</button>
       <button type="button" class="chip on" data-sub="PC">PC</button>
+      <button type="button" class="chip on" data-sub="PS5">PS5</button>
+      <button type="button" class="chip on" data-sub="Xbox">Xbox</button>
+      <button type="button" class="chip on" data-sub="Switch">Switch</button>
     </div>
   </section>
-
   </div>
+
   <div class="panel" id="panel-ticket" role="tabpanel" aria-labelledby="tab-ticket" hidden>
-  <!-- Livello Personale -->
   <section class="card">
     <div class="row">
       <strong id="lvlTitle">Livello Explorer · 2/5</strong>
@@ -136,7 +177,6 @@ body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-con
     <p class="mut" id="xpLimit" style="margin-top:4px"></p>
   </section>
 
-  <!-- Ticket della Serata -->
   <section class="card" id="ticketCard">
     <strong id="tkHeader">🎟️ Ticket della Serata</strong>
     <p class="mut" id="tkHint" style="margin-top:4px">Scegli un titolo dalla classifica per generare il pass.</p>
@@ -148,16 +188,37 @@ body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-con
 
 <script>
 const I18N={
-  it:{lvl:"Livello Explorer",sub:"Segna i titoli visti o giocati per salire di grado",pick:"Scegli",done:"Già visto",doneSeen:"Già visto ✓",plusTitle:"✨ Plus · Il Mio Mondo",plusOn:"Plus Attivo",plusOff:"Attiva Demo Plus",plusDesc:"Filtra le classifiche solo su abbonamenti e console che possiedi.",badgeFree:"GRATIS",badgePlus:"PLUS",tkHead:"🎟️ Ticket della Serata",tkHint:"Scegli un titolo dalla classifica per generare il pass.",tkReady:"PASS SERATA PRONTO",trend:"Indice Trend",empty:"Nessun titolo con questi filtri.",max:"Livello massimo raggiunto 🏆",
-    time:"Tempo libero",all:"Tutti",short:"Veloce ≤90m / Sessione",long:"Lungo >90m",forMe:"🎲 Scegli per me stasera",share:"Condividi Ticket",copied:"Ticket copiato negli appunti ✓",shared:"Ticket condiviso ✓",fail:"Condivisione non riuscita",code:"Codice",reset:"Reset filtri",forMeHint:"Sceglie in base al tempo libero e agli abbonamenti attivi.",xpLeft:"Punti oggi: {n}/{max} · restano {r}",xpEnd:"Limite di oggi raggiunto: titolo salvato, 0 XP.",catMovie:"Film",catSeries:"Serie TV",catGame:"Giochi",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Aggiornato oggi",on:"Aggiornato il",recalc:"↻ Ricalcola",recalcDone:"Classifica ricalcolata ✓",calc:"calcolo"},
-  en:{lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Try Plus Demo",plusDesc:"Filter charts strictly by subscriptions and consoles you own.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",max:"Top level reached 🏆",
-    time:"Free time",all:"All",short:"Quick ≤90m / Session",long:"Long >90m",forMe:"🎲 Pick for me tonight",share:"Share Ticket",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",forMeHint:"Picks by your free time and active subscriptions.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"computed"},
-  fr:{lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Démo Plus",plusDesc:"Filtre les classements selon tes abonnements et consoles.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",max:"Niveau maximum atteint 🏆",
-    time:"Temps libre",all:"Tous",short:"Rapide ≤90m / Session",long:"Long >90m",forMe:"🎲 Choisis pour moi ce soir",share:"Partager le Ticket",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",forMeHint:"Choisit selon ton temps libre et tes abonnements actifs.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",
-    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"calcul"}
+  it:{lvl:"Livello Explorer",sub:"Segna i titoli visti o giocati per salire di grado",pick:"Scegli",done:"Già visto",doneSeen:"Già visto ✓",plusTitle:"✨ Plus · Il Mio Mondo",plusOn:"Plus Attivo",plusOff:"Attiva Demo Plus",plusDesc:"Filtra le classifiche solo su abbonamenti e console che possiedi.",badgeFree:"GRATIS",badgePlus:"PLUS",tkHead:"🎟️ Ticket della Serata",tkHint:"Scegli un titolo dalla classifica per generare il pass.",tkReady:"PASS SERATA PRONTO",trend:"Indice Trend",empty:"Nessun titolo con questi filtri.",emptyFilter:"Allarga filtri o abbonamenti.",max:"Livello massimo raggiunto 🏆",
+    time:"Tempo libero",all:"Tutti",short:"≤ 90 min",long:"90+ min",forMe:"Consiglio stasera",share:"Condividi",copy:"Copia",copied:"Ticket copiato negli appunti ✓",shared:"Ticket condiviso ✓",fail:"Condivisione non riuscita",code:"Codice",reset:"Reset filtri",more:"Mostra altri",forMeHint:"In base a tempo e abbonamenti.",xpLeft:"Punti oggi: {n}/{max} · restano {r}",xpEnd:"Limite di oggi raggiunto: titolo salvato, 0 XP.",catMovie:"Film",catSeries:"Serie TV",catGame:"Giochi",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Aggiornato oggi",on:"Aggiornato il",recalc:"↻ Ricalcola",recalcDone:"Classifica ricalcolata ✓",calc:"calcolo",settings:"Impostazioni",close:"Chiudi",langLabel:"Lingua",marketLabel:"Mercato",plusBenefits:"Top 50 · Filtri avanzati · Ricerca serale"},
+  en:{lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Try Plus Demo",plusDesc:"Filter charts strictly by subscriptions and consoles you own.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",emptyFilter:"Widen filters or subscriptions.",max:"Top level reached 🏆",
+    time:"Free time",all:"All",short:"≤ 90 min",long:"90+ min",forMe:"Tonight's pick",share:"Share",copy:"Copy",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",more:"Show more",forMeHint:"By time and subscriptions.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"computed",settings:"Settings",close:"Close",langLabel:"Language",marketLabel:"Market",plusBenefits:"Top 50 · Advanced filters · Evening search"},
+  fr:{lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Démo Plus",plusDesc:"Filtre les classements selon tes abonnements et consoles.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",emptyFilter:"Élargis filtres ou abonnements.",max:"Niveau maximum atteint 🏆",
+    time:"Temps libre",all:"Tous",short:"≤ 90 min",long:"90+ min",forMe:"Choix du soir",share:"Partager",copy:"Copier",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",more:"Voir plus",forMeHint:"Selon temps et abonnements.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"calcul",settings:"Paramètres",close:"Fermer",langLabel:"Langue",marketLabel:"Marché",plusBenefits:"Top 50 · Filtres avancés · Recherche du soir"}
 };
+
+const STREAMING=["Netflix","Disney+","Prime Video","Apple TV+"];
+const GAMING=["PC","PS5","Xbox","Switch"];
+const ALL_PLATS=[...STREAMING,...GAMING];
+const PLAT_ALIASES={
+  netflix:"Netflix",disney:"Disney+",disneyplus:"Disney+","disney+":"Disney+",
+  prime:"Prime Video",primevideo:"Prime Video","prime video":"Prime Video",amazonprime:"Prime Video",
+  appletv:"Apple TV+",appletvplus:"Apple TV+","appletv+":"Apple TV+","apple tv":"Apple TV+","apple tv plus":"Apple TV+",
+  pc:"PC",
+  ps5:"PS5",playstation5:"PS5","playstation 5":"PS5",
+  xbox:"Xbox",xboxseries:"Xbox",xboxseriesx:"Xbox",xboxseriesxs:"Xbox",
+  switch:"Switch",nintendoswitch:"Switch"
+};
+function normPlat(v){return String(v||"").toLowerCase().replace(/[^a-z0-9+]/g,"");}
+function canonicalPlat(v){
+  const n=normPlat(v);
+  if(PLAT_ALIASES[n])return PLAT_ALIASES[n];
+  for(const p of ALL_PLATS)if(normPlat(p)===n)return p;
+  for(const [k,val] of Object.entries(PLAT_ALIASES))if(n.includes(k)||k.includes(n))return val;
+  return String(v||"").trim();
+}
 
 const FALLBACK_ITEMS=[
   {id:1,c:"IT",cat:"movie",rank:1,title:"Dune: Parte Due",plat:"Netflix",time:"166m",score:"98"},
@@ -194,27 +255,27 @@ const FALLBACK_ITEMS=[
   {id:32,c:"EN",cat:"game",title:"Astro Bot",plat:"PS5",time:"Story",score:"97"},
   {id:33,c:"EN",cat:"game",title:"Hades",plat:"PC",time:"Run 40m",score:"95"},
   {id:34,c:"GL",cat:"game",title:"Tetris Effect",plat:"PS5",time:"Session",score:"90"}
-].map(x=>({...x,id:String(x.id)}));
+].map(x=>({...x,id:String(x.id),plat:canonicalPlat(x.plat)}));
 
-const STORE_KEY="trendpulse:v1",MAX_XP=5,TOP_SIZE=50;
+const STORE_KEY="trendpulse:v1",MAX_XP=5,TOP_SIZE=50,PAGE_SIZE=12;
 const TABS=["top","plus","ticket"];
 const COUNTRIES=["IT","FR","ES","EN","GL"],CATS=["movie","series","game"];
 const COUNTRY_NAMES={IT:"🇮🇹 Italia",FR:"🇫🇷 France",ES:"🇪🇸 España",EN:"🇬🇧 UK/EN",GL:"🌍 Global"};
-const XP_DAILY=3; // massimo XP guadagnabili al giorno con "Già visto"
-const visibleLimit=()=>plus?TOP_SIZE:10; // Top 10 gratis, Top 50 con Plus
-const FEED_URL="./trends-daily.json",FEED_TIMEOUT=8000;
-let source=FALLBACK_ITEMS; // sostituita dal feed se valido
-let feedDate=0;            // updatedAt del feed (0 = non disponibile)
+const XP_DAILY=3;
+const visibleLimit=()=>plus?TOP_SIZE:10;
+const FEED_URL="./trends-daily.json",FEED_TIMEOUT=5000;
+let source=FALLBACK_ITEMS;
+let feedDate=0;
 let tab="top",lastRun=0,charts={};
 let lang="it",country="IT",cat="movie",timeFilter="all",plus=false;
-let selected=null; // {id, title, plat, time, cat, c, date}
-let xpTotal=2,xpDay="",xpToday=0; // XP totali + contatore giornaliero anti-farm
-let suggestedToday=[];                  // ID già proposti da "Scegli per me"
-let suggestedDay="",suggestedFeed=0;     // giorno e feed a cui si riferiscono
-let completedItems=new Set(["1","2"]); // valori demo al primo avvio
+let selected=null;
+let xpTotal=2,xpDay="",xpToday=0;
+let suggestedToday=[];
+let suggestedDay="",suggestedFeed=0;
+let completedItems=new Set(["1","2"]);
+let shownCount=PAGE_SIZE;
 const $=id=>document.getElementById(id);
 const findItem=id=>source.find(i=>i.id===id);
-// I dati del feed sono esterni: vanno sempre resi innocui prima di usare innerHTML
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let toastTimer=null;
 const toast=m=>{
@@ -222,18 +283,24 @@ const toast=m=>{
   clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),1800);
 };
 
-/* ---------- Persistenza ---------- */
 function getActiveSubs(){
   return [...document.querySelectorAll("#subFilters .chip.on")].map(b=>b.dataset.sub);
 }
-function save(){
-  try{
-    localStorage.setItem(STORE_KEY,JSON.stringify({
-      lang,country,cat,timeFilter,plus,selected,tab,lastRun,suggestedToday,suggestedDay,suggestedFeed,
-      xpTotal,xpDay,xpToday,subs:getActiveSubs(),done:[...completedItems]
-    }));
-  }catch(e){/* storage bloccato o pieno: l'app continua a funzionare */}
+let saveTimer=null,lastSavedSig="";
+function stateSig(){
+  return JSON.stringify({lang,country,cat,timeFilter,plus,selected,tab,lastRun,suggestedToday,suggestedDay,suggestedFeed,xpTotal,xpDay,xpToday,subs:getActiveSubs(),done:[...completedItems]});
 }
+function doSave(){
+  const sig=stateSig();
+  if(sig===lastSavedSig)return;
+  try{localStorage.setItem(STORE_KEY,sig);lastSavedSig=sig;}catch(e){}
+}
+function save(){
+  if(saveTimer)clearTimeout(saveTimer);
+  saveTimer=setTimeout(()=>{saveTimer=null;doSave();},250);
+}
+function saveNow(){if(saveTimer){clearTimeout(saveTimer);saveTimer=null;}doSave();}
+window.addEventListener("beforeunload",saveNow);
 function load(){
   let s;
   try{s=JSON.parse(localStorage.getItem(STORE_KEY));}catch(e){return;}
@@ -245,7 +312,6 @@ function load(){
   plus=s.plus===true;
   if(TABS.includes(s.tab))tab=s.tab;
   if(Number.isFinite(s.lastRun)&&s.lastRun>0)lastRun=s.lastRun;
-  // "proposals" è il formato del salvataggio precedente
   const ids=s.suggestedToday??s.proposals?.ids;
   if(Array.isArray(ids))suggestedToday=ids.map(String);
   suggestedDay=String(s.suggestedDay??s.proposals?.date??"");
@@ -254,21 +320,21 @@ function load(){
   xpTotal=Number.isFinite(s.xpTotal)?Math.max(0,Math.min(MAX_XP,s.xpTotal)):Math.min(MAX_XP,completedItems.size);
   xpDay=String(s.xpDay||"");xpToday=Number(s.xpToday)||0;
   if(xpDay!==todayKey()){xpDay=todayKey();xpToday=0;}
-  if(Array.isArray(s.subs))document.querySelectorAll("#subFilters .chip").forEach(b=>{
-    b.classList.toggle("on",s.subs.includes(b.dataset.sub));
-  });
+  if(Array.isArray(s.subs)){
+    const saved=s.subs.map(canonicalPlat);
+    document.querySelectorAll("#subFilters .chip").forEach(b=>{
+      b.classList.toggle("on",saved.includes(canonicalPlat(b.dataset.sub)));
+    });
+  }
   const k=s.selected;
-  // I vecchi salvataggi avevano un codice casuale: ora il Pass non ne ha più.
   const x=k&&(k.title?k:findItem(String(k.id)));
   if(x&&x.title)selected={
     id:String(k.id??x.id),title:x.title,plat:x.plat||"",time:x.time||"",
     cat:x.cat||k.cat||"",c:x.c||k.c||"",date:Number(k.date)||Date.now()
   };
+  lastSavedSig=stateSig();
 }
 
-/* ---------- Motore Top 10 giornaliera ---------- */
-// Ordina per punteggio ogni classifica (paese + categoria) e tiene i primi 10.
-// Lavora su `source`: feed giornaliero se caricato, altrimenti catalogo locale.
 function runDailyEngine(){
   const groups={};
   source.forEach(x=>(groups[`${x.c}|${x.cat}`]??=[]).push(x));
@@ -280,35 +346,34 @@ function runDailyEngine(){
       .map((x,i)=>({...x,rank:i+1}));
   });
   lastRun=Date.now();
+  poolCacheKey=null;poolCacheVal=null;
 }
 const isToday=ms=>new Date(ms).toDateString()===new Date().toDateString();
 function updatedLabel(){
   const t=I18N[lang];
   const day=ms=>isToday(ms)?t.today:`${t.on} ${new Date(ms).toLocaleDateString(lang)}`;
   const hour=new Date(lastRun).toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"});
-  // Con il feed: data dei dati + ora dell'ultimo calcolo, tenute distinte
   return feedDate?`${day(feedDate)} · ${t.calc} ${hour}`:`${day(lastRun)} · ${hour}`;
 }
 
-/* ---------- Feed esterno ---------- */
 const isText=v=>typeof v==="string"&&v.trim()!=="";
 function cleanItems(list){
   if(!Array.isArray(list))return [];
   const ids=new Set();
-  return list.reduce((out,x)=>{
+  const out=[];
+  for(const x of list){
     const ok=x&&(isText(x.id)||Number.isFinite(x.id))
       &&COUNTRIES.includes(x.c)&&CATS.includes(x.cat)
       &&[x.title,x.plat,x.time].every(isText)
       &&(isText(x.score)||typeof x.score==="number")&&Number.isFinite(Number(x.score));
     if(ok&&!ids.has(String(x.id))){
       ids.add(String(x.id));
-      out.push({id:String(x.id),c:x.c,cat:x.cat,title:x.title,plat:x.plat,time:x.time,score:Number(x.score)});
+      out.push({id:String(x.id),c:x.c,cat:x.cat,title:x.title,plat:canonicalPlat(x.plat),time:x.time,score:Number(x.score)});
     }
-    return out;
-  },[]);
+  }
+  return out;
 }
 async function loadFeed(){
-  // Aprendo il file da disco (file://) fetch non è consentito: resta il fallback
   if(!location.protocol.startsWith("http"))return;
   const ctrl=new AbortController();
   const timer=setTimeout(()=>ctrl.abort(),FEED_TIMEOUT);
@@ -321,43 +386,42 @@ async function loadFeed(){
     source=items;
     feedDate=Date.parse(data.updatedAt)||0;
     runDailyEngine();update();
-  }catch(e){/* offline o JSON non valido: si continua con i dati attuali */}
+  }catch(e){}
   finally{clearTimeout(timer);}
 }
 
-/* ---------- Filtri ---------- */
 function isShort(x){
   const m=x.time.match(/(\d+)m/);
   return m?Number(m[1])<=90:x.time==="Session";
 }
+function fmtTime(v){return String(v).replace(/(\d+)m(\/ep)?/g,(_,n,s)=>`${n} min${s||""}`);}
+let poolCacheKey=null,poolCacheVal=null;
 function getPool(){
-  const subs=getActiveSubs();
-  return (charts[`${country}|${cat}`]||[]).filter(x=>(!plus||subs.includes(x.plat))
+  const subsArr=getActiveSubs().map(canonicalPlat).map(normPlat);
+  const subsKey=subsArr.slice().sort().join(",");
+  const key=`${country}|${cat}|${timeFilter}|${plus}|${subsKey}`;
+  if(poolCacheKey===key&&poolCacheVal)return poolCacheVal;
+  const subs=new Set(subsArr);
+  const val=(charts[`${country}|${cat}`]||[]).filter(x=>(!plus||subs.has(normPlat(canonicalPlat(x.plat))))
     &&(timeFilter==="all"||isShort(x)===(timeFilter==="short")));
+  poolCacheKey=key;poolCacheVal=val;
+  return val;
 }
-function getRows(){
-  return getPool().slice(0,visibleLimit());
-}
-// Chiave del giorno locale: la memoria di "Scegli per me" si azzera a mezzanotte
+function getRows(){return getPool().slice(0,visibleLimit());}
 function todayKey(){
   const d=new Date();
   return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 }
-// Azzera la rotazione se cambia il giorno o la data del feed.
-// Finché il feed non è caricato (feedDate 0) la sua data non viene confrontata.
 function refreshSuggested(){
   const day=todayKey();
   if(day!==suggestedDay||(feedDate&&feedDate!==suggestedFeed))suggestedToday=[];
   suggestedDay=day;
   if(feedDate)suggestedFeed=feedDate;
 }
-// Contatore XP del giorno: si azzera a mezzanotte
 function rollXp(){
   const day=todayKey();
   if(xpDay!==day){xpDay=day;xpToday=0;}
 }
-
-// Allenta i filtri un passo alla volta, fermandosi appena ci sono risultati
 function resetFilters(){
   timeFilter="all";
   if(!getRows().length)document.querySelectorAll("#subFilters .chip").forEach(b=>b.classList.add("on"));
@@ -365,10 +429,10 @@ function resetFilters(){
     const key=Object.keys(charts).find(k=>charts[k].length);
     if(key)[country,cat]=key.split("|");
   }
+  shownCount=PAGE_SIZE;
   syncControls();update();
 }
 
-/* ---------- Ticket ---------- */
 function createTicket(item){
   selected={id:item.id,title:item.title,plat:item.plat,time:item.time,
     cat:item.cat,c:item.c,date:Date.now()};
@@ -379,7 +443,7 @@ const passDate=ms=>ms?new Date(ms).toLocaleDateString(lang,{day:"2-digit",month:
 function ticketText(){
   const t=I18N[lang],x=selected;
   const meta=[catName(x.cat),COUNTRY_NAMES[x.c],x.time,x.plat].filter(Boolean).join(" · ");
-  return `🎟️ TRENDPULSE · ${t.tkReady}\n${x.title}\n${meta}\n${passDate(x.date)}`;
+  return `🎟️ Verve · ${t.tkReady}\n${x.title}\n${meta}\n${passDate(x.date)}`;
 }
 async function copyText(text){
   try{await navigator.clipboard.writeText(text);return true;}catch(e){}
@@ -395,8 +459,8 @@ async function shareTicket(){
   if(!selected)return;
   const t=I18N[lang],text=ticketText();
   if(navigator.share){
-    try{await navigator.share({title:"TRENDPULSE",text});toast(t.shared);return;}
-    catch(e){if(e.name==="AbortError")return;} // annullato dall'utente
+    try{await navigator.share({title:"Verve",text});toast(t.shared);return;}
+    catch(e){if(e.name==="AbortError")return;}
   }
   toast(await copyText(text)?t.copied:t.fail);
 }
@@ -409,11 +473,13 @@ function renderTicket(){
   box.innerHTML=`<div class="row"><strong>${t.tkReady}</strong><span class="mut">${when}</span></div>
   <p class="ticket-title">${esc(x.title)}</p>
   <p class="mut" style="margin-top:4px">${meta}</p>
-  <button type="button" class="btn wide" data-share>${t.share}</button>`;
+  <div class="item-actions" style="margin-top:8px">
+    <button type="button" class="btn" data-copy>${t.copy}</button>
+    <button type="button" class="btn pri" data-share>${t.share}</button>
+  </div>`;
   box.classList.add("show");
 }
 
-/* ---------- Schede ---------- */
 function showTab(){
   document.querySelectorAll(".tab").forEach(b=>{
     const on=b.dataset.tab===tab;
@@ -422,10 +488,9 @@ function showTab(){
   });
 }
 function setTab(name){
-  tab=name;showTab();save();window.scrollTo({top:0});
+  tab=name;showTab();shownCount=PAGE_SIZE;save();window.scrollTo({top:0,behavior:"auto"});
 }
 
-/* ---------- Interfaccia ---------- */
 function setGroup(bar,active){
   bar.querySelectorAll(".chip").forEach(c=>{
     const on=c===active;c.classList.toggle("on",on);c.setAttribute("aria-pressed",String(on));
@@ -436,9 +501,22 @@ function syncControls(){
     .forEach(([id,key,val])=>setGroup($(id),$(id).querySelector(`[data-${key}="${val}"]`)));
   document.querySelectorAll("#subFilters .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.classList.contains("on"))));
   $("subFilters").style.display=plus?"flex":"none";
+  const t=I18N[lang];
+  $("settingsTitle").textContent=t.settings;
+  $("closeSettings").setAttribute("aria-label",t.close);
+  $("langLabel").textContent=t.langLabel;
+  $("marketLabel").textContent=t.marketLabel;
+  const benefits=$("plusBenefitsList");
+  if(benefits){benefits.innerHTML=t.plusBenefits.split("·").map(s=>`<li>${s.trim()}</li>`).join("");}
 }
+
+let lastRenderSig="";
 function render(){
   const t=I18N[lang];
+  const rows=getRows();
+  const sig=[lang,country,cat,timeFilter,plus,selected?selected.id:"",completedItems.size,xpTotal,xpToday,tab,lastRun,feedDate,rows.length,shownCount].join("|");
+  if(sig===lastRenderSig)return;
+  lastRenderSig=sig;
   document.documentElement.lang=lang;
   rollXp();
   const shownXp=Math.min(xpTotal,MAX_XP);
@@ -465,30 +543,47 @@ function render(){
   $("updatedAt").textContent=updatedLabel();
   $("recalc").textContent=t.recalc;
 
-  $("list").innerHTML=getRows().map(x=>{
-    const done=completedItems.has(x.id);
-    return `<div class="item${done?" seen":""}">
-      <div class="row">
-        <strong class="title">#${x.rank} ${esc(x.title)}</strong>
-        <span class="plat">${esc(x.plat)}</span>
-      </div>
-      <div class="row mut">
-        <span>${t.trend}: ${esc(x.score)}/100 · ${esc(x.time)}</span>
+  const visible=rows.slice(0,shownCount);
+  let html="";
+  if(visible.length){
+    for(const x of visible){
+      const done=completedItems.has(x.id);
+      html+=`<div class="item${done?" seen":""}">
+      <div class="rank">#${x.rank}</div>
+      <div class="item-body">
+        <div class="item-head">
+          <strong class="title">${esc(x.title)}</strong>
+          <span class="plat">${esc(x.plat)}</span>
+        </div>
+        <div class="item-meta">
+          <span>${esc(x.score)}/100</span>
+          <span class="dot">·</span>
+          <span>${fmtTime(x.time)}</span>
+        </div>
         <div class="item-actions">
           <button type="button" class="btn${done?" seen":""}" data-done="${esc(x.id)}" aria-pressed="${done}"${done?" disabled":""}>${done?t.doneSeen:t.done}</button>
           <button type="button" class="btn pri" data-pick="${esc(x.id)}">${t.pick}</button>
         </div>
       </div>
     </div>`;
-  }).join("")||`<p class="mut" style="margin-top:8px">${t.empty}</p>
+    }
+    if(rows.length>shownCount){
+      html+=`<button type="button" class="btn wide" data-more>${t.more}</button>`;
+    }
+  }else{
+    html=`<p class="mut" style="margin-top:8px">${t.empty}</p>
+    <p class="mut" style="margin-top:4px">${t.emptyFilter}</p>
     <button type="button" class="btn wide" data-reset>${t.reset}</button>`;
+  }
+  $("list").innerHTML=html;
   renderTicket();
 }
 const update=()=>{render();save();};
 
-/* ---------- Eventi ---------- */
 $("list").addEventListener("click",e=>{
   if(e.target.closest("[data-reset]")){resetFilters();return;}
+  const moreBtn=e.target.closest("[data-more]");
+  if(moreBtn){shownCount=Math.min(shownCount+PAGE_SIZE,getRows().length);render();return;}
   const doneBtn=e.target.closest("[data-done]");
   if(doneBtn){
     const item=findItem(doneBtn.dataset.done);
@@ -508,40 +603,38 @@ $("list").addEventListener("click",e=>{
   }
 });
 $("pickForMe").addEventListener("click",()=>{
-  // Intero bacino del giorno (fino a 50), non solo i titoli visibili.
-  // I titoli già visti vengono saltati, così non tornano nei consigli.
   const full=getPool();
   if(!full.length){toast(I18N[lang].empty);return;}
   let pool=full.filter(x=>!completedItems.has(x.id));
-  if(!pool.length)pool=full; // tutto visto: si riparte dal bacino completo
+  if(!pool.length)pool=full;
   refreshSuggested();
   let fresh=pool.filter(x=>!suggestedToday.includes(x.id));
   if(!fresh.length){
-    // Giro completato: riparte solo questo bacino, le altre categorie restano
     const inPool=new Set(pool.map(x=>x.id));
     suggestedToday=suggestedToday.filter(id=>!inPool.has(id));
     fresh=pool;
   }
-  const others=fresh.filter(x=>x.id!==selected?.id); // no doppione immediato
+  const others=fresh.filter(x=>x.id!==selected?.id);
   const choices=others.length?others:fresh;
   const pick=choices[Math.floor(Math.random()*choices.length)];
   suggestedToday.push(pick.id);
-  createTicket(pick); // salva anche suggestedToday
+  createTicket(pick);
 });
 $("ticketBox").addEventListener("click",e=>{
+  if(e.target.closest("[data-copy]")){if(selected)copyText(ticketText()).then(ok=>toast(ok?I18N[lang].copied:I18N[lang].fail));return;}
   if(e.target.closest("[data-share]"))shareTicket();
 });
 [["langBar","lang",v=>lang=v],["countryBar","c",v=>country=v],["catBar","cat",v=>cat=v],["timeBar","time",v=>timeFilter=v]]
   .forEach(([id,key,set])=>$(id).addEventListener("click",e=>{
     const b=e.target.closest(`[data-${key}]`);if(!b)return;
-    setGroup($(id),b);set(b.dataset[key]);update();
+    setGroup($(id),b);set(b.dataset[key]);shownCount=PAGE_SIZE;update();
   }));
 $("togglePlus").addEventListener("click",()=>{
-  plus=!plus;syncControls();update();
+  plus=!plus;shownCount=PAGE_SIZE;syncControls();update();
 });
 $("subFilters").addEventListener("click",e=>{
   const b=e.target.closest("[data-sub]");if(!b)return;
-  b.classList.toggle("on");syncControls();update();
+  b.classList.toggle("on");shownCount=PAGE_SIZE;syncControls();update();
 });
 
 $("tabBar").addEventListener("click",e=>{
@@ -554,22 +647,29 @@ $("tabBar").addEventListener("keydown",e=>{
   $("tab-"+tab).focus();
 });
 $("recalc").addEventListener("click",()=>{
-  runDailyEngine();update();toast(I18N[lang].recalcDone);
+  runDailyEngine();shownCount=PAGE_SIZE;update();toast(I18N[lang].recalcDone);
 });
-// Se la pagina resta aperta oltre mezzanotte, ricalcola al ritorno
 document.addEventListener("visibilitychange",()=>{
   if(!document.hidden&&!isToday(lastRun)){runDailyEngine();update();loadFeed();}
 });
 
+$("settingsBtn").addEventListener("click",()=>{$("settingsOverlay").hidden=false;});
+$("closeSettings").addEventListener("click",()=>{$("settingsOverlay").hidden=true;});
+$("settingsOverlay").addEventListener("click",e=>{
+  if(e.target===$("settingsOverlay"))$("settingsOverlay").hidden=true;
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape")$("settingsOverlay").hidden=true;
+});
+
 load();
-// I ranking si ricostruiscono a ogni avvio; l'orario cambia solo se è un nuovo giorno
 const previousRun=lastRun;
 runDailyEngine();
 if(previousRun&&isToday(previousRun))lastRun=previousRun;
 syncControls();
 showTab();
-update();   // mostra subito il fallback
-loadFeed(); // poi prova il feed, senza bloccare l'app
+update();
+loadFeed();
 </script>
 </body>
 </html>
