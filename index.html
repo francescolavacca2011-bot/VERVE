@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121316">
+<title>TRENDPULSE · Classifiche Live &amp; Ticket</title>
+<style>
+:root{--bg:#121316;--card:#1c1e24;--txt:#f5f6f8;--mut:#9aa0ad;--acc:#f5a524;--bd:#2c303a;--plus:#7c5cff}
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+body{background:var(--bg);color:var(--txt);padding:14px;display:flex;justify-content:center;min-height:100vh;-webkit-text-size-adjust:100%}
+.app{width:100%;max-width:460px;display:grid;gap:12px;align-content:start}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;min-width:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.mut{color:var(--mut);font-size:13px;line-height:1.4}
+.bar{height:8px;background:#2a2d37;border-radius:99px;overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .25s}
+.chips,.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip,.btn{border:1px solid var(--bd);background:#242730;color:var(--txt);padding:8px 11px;border-radius:10px;cursor:pointer;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;transition:background .15s,border-color .15s;min-height:38px;display:inline-flex;align-items:center;justify-content:center}
+.chip.on,.btn.pri{background:var(--acc);color:#121316;border-color:var(--acc)}
+.btn.plus-btn{background:var(--plus);border-color:var(--plus);color:#fff}
+.btn.plus-btn.on{background:#241f3d}
+.btn.wide{width:100%;margin-top:10px;padding:11px}
+.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.item{border:1px solid var(--bd);border-radius:12px;padding:11px;display:grid;gap:8px;margin-top:8px;min-width:0}
+.item .title{min-width:0;overflow-wrap:anywhere}
+.rank{background:rgba(245,165,36,.16);color:var(--acc);padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700;white-space:nowrap}
+.plat{background:#262a35;color:#cbd2e0;padding:2px 7px;border-radius:6px;font-size:11px;white-space:nowrap;flex:0 0 auto}
+.item-actions{display:flex;gap:6px;flex-shrink:0;margin-left:auto}
+.item .row.mut{flex-wrap:wrap;row-gap:6px}
+.item.seen{border-color:rgba(245,165,36,.55);background:rgba(245,165,36,.05)}
+.btn.seen{background:rgba(245,165,36,.18);border-color:var(--acc);color:var(--acc);cursor:default}
+.ticket{border:1px dashed var(--acc);border-radius:12px;padding:12px;margin-top:10px;display:none;background:#17191f;overflow-wrap:anywhere}
+.ticket-title{font-size:17px;font-weight:700;line-height:1.3;margin-top:8px;overflow-wrap:anywhere}
+.ticket.show{display:block;animation:pop .2s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.plus-box{border:1px solid rgba(124,92,255,.45);background:linear-gradient(180deg,rgba(124,92,255,.12),#1c1e24)}
+#lvlBadge.free{background:rgba(154,160,173,.16);color:#cbd2e0}
+.toast{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--acc);color:#121316;padding:9px 15px;border-radius:99px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;width:max-content;max-width:calc(100vw - 28px);text-align:center;z-index:9}
+.toast.show{opacity:1}
+[hidden]{display:none!important}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:4px;position:sticky;top:max(6px,env(safe-area-inset-top));z-index:5}
+.tab{border:0;background:none;color:var(--mut);padding:11px 4px;border-radius:10px;cursor:pointer;font-size:13px;font-weight:700;min-height:44px}
+.tab[aria-selected="true"]{background:var(--acc);color:#121316}
+.tab[data-tab="plus"][aria-selected="true"]{background:var(--plus);color:#fff}
+.tab:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.panel{display:grid;gap:12px}
+@media (max-width:359px){
+  body{padding:10px}
+  .card{padding:12px}
+  .chip,.btn{padding:8px 9px;font-size:11px}
+  .item-actions{flex-wrap:wrap}
+}
+@media (min-width:560px){body{padding:24px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- Top Bar: Lingua + Paese -->
+  <section class="card">
+    <div class="row">
+      <strong>⚡ TRENDPULSE</strong>
+      <div class="chips" style="margin:0" id="langBar" role="group" aria-label="Lingua">
+        <button type="button" class="chip on" data-lang="it">IT</button>
+        <button type="button" class="chip" data-lang="en">EN</button>
+        <button type="button" class="chip" data-lang="fr">FR</button>
+      </div>
+    </div>
+    <div class="chips" id="countryBar" role="group" aria-label="Paese">
+      <button type="button" class="chip on" data-c="IT">🇮🇹 Italia</button>
+      <button type="button" class="chip" data-c="FR">🇫🇷 France</button>
+      <button type="button" class="chip" data-c="ES">🇪🇸 España</button>
+      <button type="button" class="chip" data-c="EN">🇬🇧 UK/EN</button>
+      <button type="button" class="chip" data-c="GL">🌍 Global</button>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabBar" role="tablist">
+    <button type="button" class="tab" role="tab" id="tab-top" data-tab="top" aria-controls="panel-top" aria-selected="true">Top 10</button>
+    <button type="button" class="tab" role="tab" id="tab-plus" data-tab="plus" aria-controls="panel-plus" aria-selected="false">Plus</button>
+    <button type="button" class="tab" role="tab" id="tab-ticket" data-tab="ticket" aria-controls="panel-ticket" aria-selected="false">Ticket &amp; XP</button>
+  </nav>
+
+  <div class="panel" id="panel-top" role="tabpanel" aria-labelledby="tab-top">
+  <!-- Classifiche Live -->
+  <section class="card">
+    <div class="chips" style="margin-top:0" id="catBar" role="group" aria-label="Categoria">
+      <button type="button" class="chip on" data-cat="movie">🎬 Film</button>
+      <button type="button" class="chip" data-cat="series">📺 Serie TV</button>
+      <button type="button" class="chip" data-cat="game">🎮 Giochi</button>
+    </div>
+    <p class="mut" id="timeLabel" style="margin-top:10px">Tempo libero</p>
+    <div class="chips" style="margin-top:4px" id="timeBar" role="group" aria-labelledby="timeLabel">
+      <button type="button" class="chip on" data-time="all"></button>
+      <button type="button" class="chip" data-time="short"></button>
+      <button type="button" class="chip" data-time="long"></button>
+    </div>
+    <button type="button" class="btn pri wide" id="pickForMe"></button>
+    <p class="mut" id="forMeHint" style="margin-top:6px"></p>
+    <div class="row" style="margin-top:10px">
+      <span class="mut" id="updatedAt"></span>
+      <button type="button" class="btn" id="recalc"></button>
+    </div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+
+  </div>
+  <div class="panel" id="panel-plus" role="tabpanel" aria-labelledby="tab-plus" hidden>
+  <!-- Sezione PLUS -->
+  <section class="card plus-box">
+    <div class="row">
+      <strong id="plusTitle">✨ Plus · Il Mio Mondo</strong>
+      <button type="button" class="btn plus-btn" id="togglePlus" aria-expanded="false">Attiva Demo Plus</button>
+    </div>
+    <p class="mut" id="plusDesc" style="margin-top:6px">Filtra le classifiche solo su abbonamenti e console che possiedi.</p>
+    <div class="chips" id="subFilters" style="display:none" role="group" aria-label="I miei abbonamenti">
+      <button type="button" class="chip on" data-sub="Netflix">Netflix</button>
+      <button type="button" class="chip on" data-sub="Disney+">Disney+</button>
+      <button type="button" class="chip on" data-sub="PS5">PS5</button>
+      <button type="button" class="chip on" data-sub="Switch">Switch</button>
+      <button type="button" class="chip on" data-sub="PC">PC</button>
+    </div>
+  </section>
+
+  </div>
+  <div class="panel" id="panel-ticket" role="tabpanel" aria-labelledby="tab-ticket" hidden>
+  <!-- Livello Personale -->
+  <section class="card">
+    <div class="row">
+      <strong id="lvlTitle">Livello Explorer · 2/5</strong>
+      <span class="rank free" id="lvlBadge">GRATIS</span>
+    </div>
+    <div class="bar"><i id="lvlBar"></i></div>
+    <p class="mut" id="lvlSub">Segna i titoli visti o giocati per salire di grado</p>
+    <p class="mut" id="xpLimit" style="margin-top:4px"></p>
+  </section>
+
+  <!-- Ticket della Serata -->
+  <section class="card" id="ticketCard">
+    <strong id="tkHeader">🎟️ Ticket della Serata</strong>
+    <p class="mut" id="tkHint" style="margin-top:4px">Scegli un titolo dalla classifica per generare il pass.</p>
+    <div class="ticket" id="ticketBox"></div>
+  </section>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const I18N={
+  it:{lvl:"Livello Explorer",sub:"Segna i titoli visti o giocati per salire di grado",pick:"Scegli",done:"Già visto",doneSeen:"Già visto ✓",plusTitle:"✨ Plus · Il Mio Mondo",plusOn:"Plus Attivo",plusOff:"Attiva Demo Plus",plusDesc:"Filtra le classifiche solo su abbonamenti e console che possiedi.",badgeFree:"GRATIS",badgePlus:"PLUS",tkHead:"🎟️ Ticket della Serata",tkHint:"Scegli un titolo dalla classifica per generare il pass.",tkReady:"PASS SERATA PRONTO",trend:"Indice Trend",empty:"Nessun titolo con questi filtri.",max:"Livello massimo raggiunto 🏆",
+    time:"Tempo libero",all:"Tutti",short:"Veloce ≤90m / Sessione",long:"Lungo >90m",forMe:"🎲 Scegli per me stasera",share:"Condividi Ticket",copied:"Ticket copiato negli appunti ✓",shared:"Ticket condiviso ✓",fail:"Condivisione non riuscita",code:"Codice",reset:"Reset filtri",forMeHint:"Sceglie in base al tempo libero e agli abbonamenti attivi.",xpLeft:"Punti oggi: {n}/{max} · restano {r}",xpEnd:"Limite di oggi raggiunto: titolo salvato, 0 XP.",catMovie:"Film",catSeries:"Serie TV",catGame:"Giochi",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Aggiornato oggi",on:"Aggiornato il",recalc:"↻ Ricalcola",recalcDone:"Classifica ricalcolata ✓",calc:"calcolo"},
+  en:{lvl:"Explorer Level",sub:"Log watched or played titles to rank up",pick:"Pick",done:"Already seen",doneSeen:"Seen ✓",plusTitle:"✨ Plus · My World",plusOn:"Plus Active",plusOff:"Try Plus Demo",plusDesc:"Filter charts strictly by subscriptions and consoles you own.",badgeFree:"FREE",badgePlus:"PLUS",tkHead:"🎟️ Tonight's Ticket",tkHint:"Pick any title from the chart to generate your pass.",tkReady:"TONIGHT PASS READY",trend:"Trend Score",empty:"No titles match these filters.",max:"Top level reached 🏆",
+    time:"Free time",all:"All",short:"Quick ≤90m / Session",long:"Long >90m",forMe:"🎲 Pick for me tonight",share:"Share Ticket",copied:"Ticket copied to clipboard ✓",shared:"Ticket shared ✓",fail:"Sharing failed",code:"Code",reset:"Reset filters",forMeHint:"Picks by your free time and active subscriptions.",xpLeft:"Points today: {n}/{max} · {r} left",xpEnd:"Daily limit reached: title saved, 0 XP.",catMovie:"Movie",catSeries:"TV Series",catGame:"Games",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Updated today",on:"Updated on",recalc:"↻ Recalculate",recalcDone:"Chart recalculated ✓",calc:"computed"},
+  fr:{lvl:"Niveau Explorateur",sub:"Note les titres vus ou joués pour monter de rang",pick:"Choisir",done:"Déjà vu",doneSeen:"Déjà vu ✓",plusTitle:"✨ Plus · Mon Monde",plusOn:"Plus Actif",plusOff:"Démo Plus",plusDesc:"Filtre les classements selon tes abonnements et consoles.",badgeFree:"GRATUIT",badgePlus:"PLUS",tkHead:"🎟️ Ticket de la Soirée",tkHint:"Choisis un titre du classement pour créer ton pass.",tkReady:"PASS SOIRÉE PRÊT",trend:"Indice Tendance",empty:"Aucun titre avec ces filtres.",max:"Niveau maximum atteint 🏆",
+    time:"Temps libre",all:"Tous",short:"Rapide ≤90m / Session",long:"Long >90m",forMe:"🎲 Choisis pour moi ce soir",share:"Partager le Ticket",copied:"Ticket copié dans le presse-papiers ✓",shared:"Ticket partagé ✓",fail:"Échec du partage",code:"Code",reset:"Réinitialiser les filtres",forMeHint:"Choisit selon ton temps libre et tes abonnements actifs.",xpLeft:"Points aujourd'hui : {n}/{max} · reste {r}",xpEnd:"Limite du jour atteinte : titre enregistré, 0 XP.",catMovie:"Film",catSeries:"Série TV",catGame:"Jeux",
+    tabTop:"Top 10",tabPlus:"Plus",tabTicket:"Ticket & XP",today:"Mis à jour aujourd'hui",on:"Mis à jour le",recalc:"↻ Recalculer",recalcDone:"Classement recalculé ✓",calc:"calcul"}
+};
+
+const FALLBACK_ITEMS=[
+  {id:1,c:"IT",cat:"movie",rank:1,title:"Dune: Parte Due",plat:"Netflix",time:"166m",score:"98"},
+  {id:2,c:"IT",cat:"movie",rank:2,title:"Inside Out 2",plat:"Disney+",time:"96m",score:"95"},
+  {id:3,c:"FR",cat:"movie",rank:1,title:"Le Comte de Monte-Cristo",plat:"Netflix",time:"178m",score:"97"},
+  {id:4,c:"GL",cat:"movie",rank:1,title:"Deadpool & Wolverine",plat:"Disney+",time:"128m",score:"99"},
+  {id:5,c:"IT",cat:"series",rank:1,title:"La Legge di Lidia Poët",plat:"Netflix",time:"50m/ep",score:"94"},
+  {id:6,c:"FR",cat:"series",rank:1,title:"Lupin",plat:"Netflix",time:"48m/ep",score:"96"},
+  {id:7,c:"GL",cat:"series",rank:1,title:"The Bear",plat:"Disney+",time:"35m/ep",score:"98"},
+  {id:8,c:"IT",cat:"game",rank:1,title:"EA Sports FC 26",plat:"PS5",time:"Match 15m",score:"97"},
+  {id:9,c:"IT",cat:"game",rank:2,title:"Mario Kart 8 Deluxe",plat:"Switch",time:"Cup 20m",score:"93"},
+  {id:10,c:"FR",cat:"game",rank:1,title:"Clair Obscur: Expedition 33",plat:"PC",time:"Story",score:"96"},
+  {id:11,c:"GL",cat:"game",rank:1,title:"GTA Online",plat:"PS5",time:"Session",score:"99"},
+  {id:12,c:"IT",cat:"movie",title:"Pranzo di ferragosto",plat:"Netflix",time:"75m",score:"88"},
+  {id:13,c:"IT",cat:"movie",title:"Il Re Leone (1994)",plat:"Disney+",time:"88m",score:"92"},
+  {id:14,c:"FR",cat:"movie",title:"Le Dîner de cons",plat:"Netflix",time:"80m",score:"90"},
+  {id:15,c:"FR",cat:"movie",title:"Les Triplettes de Belleville",plat:"Netflix",time:"80m",score:"86"},
+  {id:16,c:"ES",cat:"movie",title:"La sociedad de la nieve",plat:"Netflix",time:"144m",score:"97"},
+  {id:17,c:"ES",cat:"movie",title:"El hoyo",plat:"Netflix",time:"94m",score:"91"},
+  {id:18,c:"ES",cat:"movie",title:"[REC]",plat:"Netflix",time:"78m",score:"89"},
+  {id:19,c:"EN",cat:"movie",title:"Shaun the Sheep Movie",plat:"Netflix",time:"85m",score:"88"},
+  {id:20,c:"EN",cat:"movie",title:"Wallace & Gromit: Vengeance Most Fowl",plat:"Netflix",time:"79m",score:"93"},
+  {id:21,c:"EN",cat:"movie",title:"Oppenheimer",plat:"Netflix",time:"180m",score:"96"},
+  {id:22,c:"GL",cat:"movie",title:"Toy Story",plat:"Disney+",time:"81m",score:"94"},
+  {id:23,c:"GL",cat:"movie",title:"My Neighbor Totoro",plat:"Netflix",time:"86m",score:"92"},
+  {id:24,c:"ES",cat:"series",title:"La casa de papel",plat:"Netflix",time:"50m/ep",score:"96"},
+  {id:25,c:"ES",cat:"series",title:"Élite",plat:"Netflix",time:"50m/ep",score:"88"},
+  {id:26,c:"EN",cat:"series",title:"Heartstopper",plat:"Netflix",time:"30m/ep",score:"93"},
+  {id:27,c:"EN",cat:"series",title:"The Crown",plat:"Netflix",time:"58m/ep",score:"92"},
+  {id:28,c:"IT",cat:"series",title:"Strappare lungo i bordi",plat:"Netflix",time:"20m/ep",score:"92"},
+  {id:29,c:"ES",cat:"game",title:"Blasphemous 2",plat:"Switch",time:"Story",score:"90"},
+  {id:30,c:"ES",cat:"game",title:"Gris",plat:"Switch",time:"Story",score:"89"},
+  {id:31,c:"ES",cat:"game",title:"Rocket League",plat:"PC",time:"Match 5m",score:"88"},
+  {id:32,c:"EN",cat:"game",title:"Astro Bot",plat:"PS5",time:"Story",score:"97"},
+  {id:33,c:"EN",cat:"game",title:"Hades",plat:"PC",time:"Run 40m",score:"95"},
+  {id:34,c:"GL",cat:"game",title:"Tetris Effect",plat:"PS5",time:"Session",score:"90"}
+].map(x=>({...x,id:String(x.id)}));
+
+const STORE_KEY="trendpulse:v1",MAX_XP=5,TOP_SIZE=50;
+const TABS=["top","plus","ticket"];
+const COUNTRIES=["IT","FR","ES","EN","GL"],CATS=["movie","series","game"];
+const COUNTRY_NAMES={IT:"🇮🇹 Italia",FR:"🇫🇷 France",ES:"🇪🇸 España",EN:"🇬🇧 UK/EN",GL:"🌍 Global"};
+const XP_DAILY=3; // massimo XP guadagnabili al giorno con "Già visto"
+const visibleLimit=()=>plus?TOP_SIZE:10; // Top 10 gratis, Top 50 con Plus
+const FEED_URL="./trends-daily.json",FEED_TIMEOUT=8000;
+let source=FALLBACK_ITEMS; // sostituita dal feed se valido
+let feedDate=0;            // updatedAt del feed (0 = non disponibile)
+let tab="top",lastRun=0,charts={};
+let lang="it",country="IT",cat="movie",timeFilter="all",plus=false;
+let selected=null; // {id, title, plat, time, cat, c, date}
+let xpTotal=2,xpDay="",xpToday=0; // XP totali + contatore giornaliero anti-farm
+let suggestedToday=[];                  // ID già proposti da "Scegli per me"
+let suggestedDay="",suggestedFeed=0;     // giorno e feed a cui si riferiscono
+let completedItems=new Set(["1","2"]); // valori demo al primo avvio
+const $=id=>document.getElementById(id);
+const findItem=id=>source.find(i=>i.id===id);
+// I dati del feed sono esterni: vanno sempre resi innocui prima di usare innerHTML
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let toastTimer=null;
+const toast=m=>{
+  const t=$("toast");t.textContent=m;t.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),1800);
+};
+
+/* ---------- Persistenza ---------- */
+function getActiveSubs(){
+  return [...document.querySelectorAll("#subFilters .chip.on")].map(b=>b.dataset.sub);
+}
+function save(){
+  try{
+    localStorage.setItem(STORE_KEY,JSON.stringify({
+      lang,country,cat,timeFilter,plus,selected,tab,lastRun,suggestedToday,suggestedDay,suggestedFeed,
+      xpTotal,xpDay,xpToday,subs:getActiveSubs(),done:[...completedItems]
+    }));
+  }catch(e){/* storage bloccato o pieno: l'app continua a funzionare */}
+}
+function load(){
+  let s;
+  try{s=JSON.parse(localStorage.getItem(STORE_KEY));}catch(e){return;}
+  if(!s||typeof s!=="object")return;
+  if(Object.keys(I18N).includes(s.lang))lang=s.lang;
+  if(COUNTRIES.includes(s.country))country=s.country;
+  if(CATS.includes(s.cat))cat=s.cat;
+  if(["all","short","long"].includes(s.timeFilter))timeFilter=s.timeFilter;
+  plus=s.plus===true;
+  if(TABS.includes(s.tab))tab=s.tab;
+  if(Number.isFinite(s.lastRun)&&s.lastRun>0)lastRun=s.lastRun;
+  // "proposals" è il formato del salvataggio precedente
+  const ids=s.suggestedToday??s.proposals?.ids;
+  if(Array.isArray(ids))suggestedToday=ids.map(String);
+  suggestedDay=String(s.suggestedDay??s.proposals?.date??"");
+  suggestedFeed=Number(s.suggestedFeed)||0;
+  if(Array.isArray(s.done))completedItems=new Set(s.done.map(String));
+  xpTotal=Number.isFinite(s.xpTotal)?Math.max(0,Math.min(MAX_XP,s.xpTotal)):Math.min(MAX_XP,completedItems.size);
+  xpDay=String(s.xpDay||"");xpToday=Number(s.xpToday)||0;
+  if(xpDay!==todayKey()){xpDay=todayKey();xpToday=0;}
+  if(Array.isArray(s.subs))document.querySelectorAll("#subFilters .chip").forEach(b=>{
+    b.classList.toggle("on",s.subs.includes(b.dataset.sub));
+  });
+  const k=s.selected;
+  // I vecchi salvataggi avevano un codice casuale: ora il Pass non ne ha più.
+  const x=k&&(k.title?k:findItem(String(k.id)));
+  if(x&&x.title)selected={
+    id:String(k.id??x.id),title:x.title,plat:x.plat||"",time:x.time||"",
+    cat:x.cat||k.cat||"",c:x.c||k.c||"",date:Number(k.date)||Date.now()
+  };
+}
+
+/* ---------- Motore Top 10 giornaliera ---------- */
+// Ordina per punteggio ogni classifica (paese + categoria) e tiene i primi 10.
+// Lavora su `source`: feed giornaliero se caricato, altrimenti catalogo locale.
+function runDailyEngine(){
+  const groups={};
+  source.forEach(x=>(groups[`${x.c}|${x.cat}`]??=[]).push(x));
+  charts={};
+  Object.entries(groups).forEach(([key,list])=>{
+    charts[key]=[...list]
+      .sort((a,b)=>Number(b.score)-Number(a.score)||a.title.localeCompare(b.title))
+      .slice(0,TOP_SIZE)
+      .map((x,i)=>({...x,rank:i+1}));
+  });
+  lastRun=Date.now();
+}
+const isToday=ms=>new Date(ms).toDateString()===new Date().toDateString();
+function updatedLabel(){
+  const t=I18N[lang];
+  const day=ms=>isToday(ms)?t.today:`${t.on} ${new Date(ms).toLocaleDateString(lang)}`;
+  const hour=new Date(lastRun).toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"});
+  // Con il feed: data dei dati + ora dell'ultimo calcolo, tenute distinte
+  return feedDate?`${day(feedDate)} · ${t.calc} ${hour}`:`${day(lastRun)} · ${hour}`;
+}
+
+/* ---------- Feed esterno ---------- */
+const isText=v=>typeof v==="string"&&v.trim()!=="";
+function cleanItems(list){
+  if(!Array.isArray(list))return [];
+  const ids=new Set();
+  return list.reduce((out,x)=>{
+    const ok=x&&(isText(x.id)||Number.isFinite(x.id))
+      &&COUNTRIES.includes(x.c)&&CATS.includes(x.cat)
+      &&[x.title,x.plat,x.time].every(isText)
+      &&(isText(x.score)||typeof x.score==="number")&&Number.isFinite(Number(x.score));
+    if(ok&&!ids.has(String(x.id))){
+      ids.add(String(x.id));
+      out.push({id:String(x.id),c:x.c,cat:x.cat,title:x.title,plat:x.plat,time:x.time,score:Number(x.score)});
+    }
+    return out;
+  },[]);
+}
+async function loadFeed(){
+  // Aprendo il file da disco (file://) fetch non è consentito: resta il fallback
+  if(!location.protocol.startsWith("http"))return;
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),FEED_TIMEOUT);
+  try{
+    const res=await fetch(FEED_URL,{cache:"no-store",signal:ctrl.signal});
+    if(!res.ok)return;
+    const data=await res.json();
+    const items=cleanItems(data?.items);
+    if(!items.length)return;
+    source=items;
+    feedDate=Date.parse(data.updatedAt)||0;
+    runDailyEngine();update();
+  }catch(e){/* offline o JSON non valido: si continua con i dati attuali */}
+  finally{clearTimeout(timer);}
+}
+
+/* ---------- Filtri ---------- */
+function isShort(x){
+  const m=x.time.match(/(\d+)m/);
+  return m?Number(m[1])<=90:x.time==="Session";
+}
+function getPool(){
+  const subs=getActiveSubs();
+  return (charts[`${country}|${cat}`]||[]).filter(x=>(!plus||subs.includes(x.plat))
+    &&(timeFilter==="all"||isShort(x)===(timeFilter==="short")));
+}
+function getRows(){
+  return getPool().slice(0,visibleLimit());
+}
+// Chiave del giorno locale: la memoria di "Scegli per me" si azzera a mezzanotte
+function todayKey(){
+  const d=new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+}
+// Azzera la rotazione se cambia il giorno o la data del feed.
+// Finché il feed non è caricato (feedDate 0) la sua data non viene confrontata.
+function refreshSuggested(){
+  const day=todayKey();
+  if(day!==suggestedDay||(feedDate&&feedDate!==suggestedFeed))suggestedToday=[];
+  suggestedDay=day;
+  if(feedDate)suggestedFeed=feedDate;
+}
+// Contatore XP del giorno: si azzera a mezzanotte
+function rollXp(){
+  const day=todayKey();
+  if(xpDay!==day){xpDay=day;xpToday=0;}
+}
+
+// Allenta i filtri un passo alla volta, fermandosi appena ci sono risultati
+function resetFilters(){
+  timeFilter="all";
+  if(!getRows().length)document.querySelectorAll("#subFilters .chip").forEach(b=>b.classList.add("on"));
+  if(!getRows().length){
+    const key=Object.keys(charts).find(k=>charts[k].length);
+    if(key)[country,cat]=key.split("|");
+  }
+  syncControls();update();
+}
+
+/* ---------- Ticket ---------- */
+function createTicket(item){
+  selected={id:item.id,title:item.title,plat:item.plat,time:item.time,
+    cat:item.cat,c:item.c,date:Date.now()};
+  renderTicket();setTab("ticket");
+}
+const catName=c=>{const t=I18N[lang];return {movie:t.catMovie,series:t.catSeries,game:t.catGame}[c]||"";};
+const passDate=ms=>ms?new Date(ms).toLocaleDateString(lang,{day:"2-digit",month:"short",year:"numeric"}):"";
+function ticketText(){
+  const t=I18N[lang],x=selected;
+  const meta=[catName(x.cat),COUNTRY_NAMES[x.c],x.time,x.plat].filter(Boolean).join(" · ");
+  return `🎟️ TRENDPULSE · ${t.tkReady}\n${x.title}\n${meta}\n${passDate(x.date)}`;
+}
+async function copyText(text){
+  try{await navigator.clipboard.writeText(text);return true;}catch(e){}
+  const a=document.createElement("textarea");
+  a.value=text;a.setAttribute("readonly","");a.style.cssText="position:fixed;opacity:0";
+  document.body.appendChild(a);a.select();
+  let ok=false;
+  try{ok=document.execCommand("copy");}catch(e){}
+  a.remove();
+  return ok;
+}
+async function shareTicket(){
+  if(!selected)return;
+  const t=I18N[lang],text=ticketText();
+  if(navigator.share){
+    try{await navigator.share({title:"TRENDPULSE",text});toast(t.shared);return;}
+    catch(e){if(e.name==="AbortError")return;} // annullato dall'utente
+  }
+  toast(await copyText(text)?t.copied:t.fail);
+}
+function renderTicket(){
+  const t=I18N[lang],box=$("ticketBox");
+  if(!selected){box.classList.remove("show");box.innerHTML="";return;}
+  const x=selected;
+  const meta=[catName(x.cat),COUNTRY_NAMES[x.c],x.time,x.plat].filter(Boolean).map(esc).join(" · ");
+  const when=passDate(x.date);
+  box.innerHTML=`<div class="row"><strong>${t.tkReady}</strong><span class="mut">${when}</span></div>
+  <p class="ticket-title">${esc(x.title)}</p>
+  <p class="mut" style="margin-top:4px">${meta}</p>
+  <button type="button" class="btn wide" data-share>${t.share}</button>`;
+  box.classList.add("show");
+}
+
+/* ---------- Schede ---------- */
+function showTab(){
+  document.querySelectorAll(".tab").forEach(b=>{
+    const on=b.dataset.tab===tab;
+    b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1;
+    $("panel-"+b.dataset.tab).hidden=!on;
+  });
+}
+function setTab(name){
+  tab=name;showTab();save();window.scrollTo({top:0});
+}
+
+/* ---------- Interfaccia ---------- */
+function setGroup(bar,active){
+  bar.querySelectorAll(".chip").forEach(c=>{
+    const on=c===active;c.classList.toggle("on",on);c.setAttribute("aria-pressed",String(on));
+  });
+}
+function syncControls(){
+  [["langBar","lang",lang],["countryBar","c",country],["catBar","cat",cat],["timeBar","time",timeFilter]]
+    .forEach(([id,key,val])=>setGroup($(id),$(id).querySelector(`[data-${key}="${val}"]`)));
+  document.querySelectorAll("#subFilters .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.classList.contains("on"))));
+  $("subFilters").style.display=plus?"flex":"none";
+}
+function render(){
+  const t=I18N[lang];
+  document.documentElement.lang=lang;
+  rollXp();
+  const shownXp=Math.min(xpTotal,MAX_XP);
+  $("lvlTitle").textContent=`${t.lvl} · ${shownXp}/${MAX_XP}`;
+  $("lvlBar").style.width=(shownXp/MAX_XP*100)+"%";
+  $("lvlSub").textContent=t.sub;
+  $("xpLimit").textContent=t.xpLeft.replace("{n}",String(xpToday)).replace("{max}",String(XP_DAILY)).replace("{r}",String(Math.max(0,XP_DAILY-xpToday)));
+  $("forMeHint").textContent=t.forMeHint;
+  $("lvlBadge").textContent=plus?t.badgePlus:t.badgeFree;
+  $("lvlBadge").classList.toggle("free",!plus);
+  $("plusTitle").textContent=t.plusTitle;
+  $("plusDesc").textContent=t.plusDesc;
+  $("togglePlus").textContent=plus?t.plusOn:t.plusOff;
+  $("togglePlus").classList.toggle("on",plus);
+  $("togglePlus").setAttribute("aria-expanded",String(plus));
+  $("tkHeader").textContent=t.tkHead;
+  $("tkHint").textContent=t.tkHint;
+  $("timeLabel").textContent=t.time;
+  $("timeBar").querySelectorAll(".chip").forEach(b=>b.textContent=t[b.dataset.time]);
+  $("pickForMe").textContent=t.forMe;
+  $("tab-top").textContent=t.tabTop.replace("10",String(visibleLimit()));
+  $("tab-plus").textContent=t.tabPlus;
+  $("tab-ticket").textContent=t.tabTicket;
+  $("updatedAt").textContent=updatedLabel();
+  $("recalc").textContent=t.recalc;
+
+  $("list").innerHTML=getRows().map(x=>{
+    const done=completedItems.has(x.id);
+    return `<div class="item${done?" seen":""}">
+      <div class="row">
+        <strong class="title">#${x.rank} ${esc(x.title)}</strong>
+        <span class="plat">${esc(x.plat)}</span>
+      </div>
+      <div class="row mut">
+        <span>${t.trend}: ${esc(x.score)}/100 · ${esc(x.time)}</span>
+        <div class="item-actions">
+          <button type="button" class="btn${done?" seen":""}" data-done="${esc(x.id)}" aria-pressed="${done}"${done?" disabled":""}>${done?t.doneSeen:t.done}</button>
+          <button type="button" class="btn pri" data-pick="${esc(x.id)}">${t.pick}</button>
+        </div>
+      </div>
+    </div>`;
+  }).join("")||`<p class="mut" style="margin-top:8px">${t.empty}</p>
+    <button type="button" class="btn wide" data-reset>${t.reset}</button>`;
+  renderTicket();
+}
+const update=()=>{render();save();};
+
+/* ---------- Eventi ---------- */
+$("list").addEventListener("click",e=>{
+  if(e.target.closest("[data-reset]")){resetFilters();return;}
+  const doneBtn=e.target.closest("[data-done]");
+  if(doneBtn){
+    const item=findItem(doneBtn.dataset.done);
+    if(!item||completedItems.has(item.id))return;
+    rollXp();
+    completedItems.add(item.id);
+    const gained=xpToday<XP_DAILY&&xpTotal<MAX_XP;
+    if(gained){xpToday++;xpTotal=Math.min(MAX_XP,xpTotal+1);}
+    update();
+    toast(gained?`+1 XP · ${item.title}`:I18N[lang].xpEnd);
+    return;
+  }
+  const pickBtn=e.target.closest("[data-pick]");
+  if(pickBtn){
+    const item=findItem(pickBtn.dataset.pick);
+    if(item)createTicket(item);
+  }
+});
+$("pickForMe").addEventListener("click",()=>{
+  // Intero bacino del giorno (fino a 50), non solo i titoli visibili.
+  // I titoli già visti vengono saltati, così non tornano nei consigli.
+  const full=getPool();
+  if(!full.length){toast(I18N[lang].empty);return;}
+  let pool=full.filter(x=>!completedItems.has(x.id));
+  if(!pool.length)pool=full; // tutto visto: si riparte dal bacino completo
+  refreshSuggested();
+  let fresh=pool.filter(x=>!suggestedToday.includes(x.id));
+  if(!fresh.length){
+    // Giro completato: riparte solo questo bacino, le altre categorie restano
+    const inPool=new Set(pool.map(x=>x.id));
+    suggestedToday=suggestedToday.filter(id=>!inPool.has(id));
+    fresh=pool;
+  }
+  const others=fresh.filter(x=>x.id!==selected?.id); // no doppione immediato
+  const choices=others.length?others:fresh;
+  const pick=choices[Math.floor(Math.random()*choices.length)];
+  suggestedToday.push(pick.id);
+  createTicket(pick); // salva anche suggestedToday
+});
+$("ticketBox").addEventListener("click",e=>{
+  if(e.target.closest("[data-share]"))shareTicket();
+});
+[["langBar","lang",v=>lang=v],["countryBar","c",v=>country=v],["catBar","cat",v=>cat=v],["timeBar","time",v=>timeFilter=v]]
+  .forEach(([id,key,set])=>$(id).addEventListener("click",e=>{
+    const b=e.target.closest(`[data-${key}]`);if(!b)return;
+    setGroup($(id),b);set(b.dataset[key]);update();
+  }));
+$("togglePlus").addEventListener("click",()=>{
+  plus=!plus;syncControls();update();
+});
+$("subFilters").addEventListener("click",e=>{
+  const b=e.target.closest("[data-sub]");if(!b)return;
+  b.classList.toggle("on");syncControls();update();
+});
+
+$("tabBar").addEventListener("click",e=>{
+  const b=e.target.closest("[data-tab]");if(b)setTab(b.dataset.tab);
+});
+$("tabBar").addEventListener("keydown",e=>{
+  const step={ArrowRight:1,ArrowLeft:-1}[e.key];if(!step)return;
+  e.preventDefault();
+  setTab(TABS[(TABS.indexOf(tab)+step+TABS.length)%TABS.length]);
+  $("tab-"+tab).focus();
+});
+$("recalc").addEventListener("click",()=>{
+  runDailyEngine();update();toast(I18N[lang].recalcDone);
+});
+// Se la pagina resta aperta oltre mezzanotte, ricalcola al ritorno
+document.addEventListener("visibilitychange",()=>{
+  if(!document.hidden&&!isToday(lastRun)){runDailyEngine();update();loadFeed();}
+});
+
+load();
+// I ranking si ricostruiscono a ogni avvio; l'orario cambia solo se è un nuovo giorno
+const previousRun=lastRun;
+runDailyEngine();
+if(previousRun&&isToday(previousRun))lastRun=previousRun;
+syncControls();
+showTab();
+update();   // mostra subito il fallback
+loadFeed(); // poi prova il feed, senza bloccare l'app
+</script>
+</body>
+</html>
