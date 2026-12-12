@@ -1,4 +1,4 @@
-// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi, Giochi Gratis Top 10)
+// update-trends.mjs — Motore giornaliero Verve (Film, Serie TV, Giochi, Giochi Gratis + Trailer Gratuiti)
 import { writeFile } from "node:fs/promises";
 
 const REGIONS = ["IT", "FR", "ES", "EN", "GL"];
@@ -9,20 +9,27 @@ const ITUNES_STORE = {
   EN: "gb",
   GL: "us"
 };
-const STREAMING_PLATFORMS = ["Netflix", "Disney+", "Prime Video", "Apple TV+"];
 const LIMIT_PER_BUCKET = 50;
 const FREE_GAMES_LIMIT = 10;
 
-function mapStreamingPlatform(rawName, fallbackIndex) {
-  const text = String(rawName || "").toLowerCase();
-  if (text.includes("netflix")) return "Netflix";
-  if (text.includes("disney")) return "Disney+";
-  if (text.includes("prime") || text.includes("amazon")) return "Prime Video";
-  if (text.includes("apple")) return "Apple TV+";
-  return STREAMING_PLATFORMS[fallbackIndex % STREAMING_PLATFORMS.length];
+// Recupera trailer MP4/WebM ufficiale gratuito da Steam Store (solo per i primi giochi per non rallentare il robot)
+async function fetchSteamTrailer(appid) {
+  if (!appid) return null;
+  try {
+    const res = await fetch(`https://store.steampowered.com/api/appdetails?appids=${appid}&filters=movies`);
+    if (!res.ok) return null;
+    const data = await res.json();
+    const movies = data?.[String(appid)]?.data?.movies;
+    if (Array.isArray(movies) && movies.length > 0) {
+      return movies[0]?.mp4?.["480"] || movies[0]?.mp4?.max || movies[0]?.webm?.["480"] || null;
+    }
+  } catch {
+    return null;
+  }
+  return null;
 }
 
-// 1. Giochi reali PC da SteamSpy + blocco console esplicito (PS5, Xbox, Switch)
+// 1. Giochi reali PC da SteamSpy + trailer ufficiali Steam + blocco console
 async function fetchGames() {
   const res = await fetch("https://steamspy.com/api.php?request=top100in2weeks");
   if (!res.ok) throw new Error(`SteamSpy error: ${res.status}`);
@@ -30,13 +37,22 @@ async function fetchGames() {
   const list = Object.values(raw || {}).sort((a, b) => Number(b.ccu || 0) - Number(a.ccu || 0));
   const maxCcu = Math.max(1, Number(list[0]?.ccu || 1));
 
+  // Scarica i trailer ufficiali per i primi 15 giochi PC (così il robot resta veloce e gratuito)
+  const trailerCache = new Map();
+  for (const g of list.slice(0, 15)) {
+    if (g.appid) {
+      const videoUrl = await fetchSteamTrailer(g.appid);
+      if (videoUrl) trailerCache.set(g.appid, videoUrl);
+    }
+  }
+
   const consoleCatalog = [
-    { id: "console-ps5-1", title: "Grand Theft Auto VI", plat: "PS5", time: "Story 120m", score: 98 },
-    { id: "console-ps5-2", title: "God of War Ragnarök", plat: "PS5", time: "Story 120m", score: 93 },
-    { id: "console-xbox-1", title: "Forza Horizon 5", plat: "Xbox", time: "Session 45m", score: 92 },
-    { id: "console-xbox-2", title: "Halo Infinite", plat: "Xbox", time: "Match 20m", score: 87 },
-    { id: "console-switch-1", title: "Mario Kart 8 Deluxe", plat: "Switch", time: "Match 20m", score: 95 },
-    { id: "console-switch-2", title: "The Legend of Zelda: Tears of the Kingdom", plat: "Switch", time: "Story 120m", score: 96 }
+    { id: "console-ps5-1", title: "Grand Theft Auto VI", time: "Story 120m", score: 98, trailerUrl: null },
+    { id: "console-ps5-2", title: "God of War Ragnarök", time: "Story 120m", score: 93, trailerUrl: null },
+    { id: "console-xbox-1", title: "Forza Horizon 5", time: "Session 45m", score: 92, trailerUrl: null },
+    { id: "console-xbox-2", title: "Halo Infinite", time: "Match 20m", score: 87, trailerUrl: null },
+    { id: "console-switch-1", title: "Mario Kart 8 Deluxe", time: "Match 20m", score: 95, trailerUrl: null },
+    { id: "console-switch-2", title: "The Legend of Zelda: Tears of the Kingdom", time: "Story 120m", score: 96, trailerUrl: null }
   ];
 
   const out = [];
@@ -52,9 +68,9 @@ async function fetchGames() {
         c,
         cat: "game",
         title: g.name || "Game",
-        plat: "PC",
         time: times[idx % times.length],
-        score
+        score,
+        trailerUrl: trailerCache.get(g.appid) || null
       };
     });
 
@@ -63,9 +79,9 @@ async function fetchGames() {
       c,
       cat: "game",
       title: item.title,
-      plat: item.plat,
       time: item.time,
-      score: item.score
+      score: item.score,
+      trailerUrl: item.trailerUrl
     }));
 
     out.push(...consoleSlice, ...pcSlice);
@@ -74,19 +90,19 @@ async function fetchGames() {
   return out;
 }
 
-// 1b. Top 10 Giochi Gratis (Free to Play) senza API key con fallback sicuro
+// 1b. Top 10 Giochi Gratis (Free to Play) con trailer ufficiali Steam
 async function fetchFreeGamesTop10() {
   const fallbackFreeTitles = [
-    "Dota 2",
-    "Team Fortress 2",
-    "Apex Legends",
-    "Warframe",
-    "Path of Exile",
-    "Destiny 2",
-    "War Thunder",
-    "Brawlhalla",
-    "SMITE",
-    "World of Warships"
+    { title: "Dota 2", appid: 570 },
+    { title: "Team Fortress 2", appid: 440 },
+    { title: "Apex Legends", appid: 1172470 },
+    { title: "Warframe", appid: 230410 },
+    { title: "Path of Exile", appid: 238960 },
+    { title: "Destiny 2", appid: 1085660 },
+    { title: "War Thunder", appid: 236390 },
+    { title: "Brawlhalla", appid: 291550 },
+    { title: "SMITE", appid: 386360 },
+    { title: "World of Warships", appid: 552990 }
   ];
 
   let freePool = [];
@@ -97,32 +113,39 @@ async function fetchFreeGamesTop10() {
       freePool = Object.values(raw || {})
         .filter(g => g && (g.name || g.title))
         .sort((a, b) => Number(b.ccu || 0) - Number(a.ccu || 0))
-        .map(g => String(g.name || g.title).trim())
-        .filter(Boolean);
+        .slice(0, FREE_GAMES_LIMIT)
+        .map(g => ({ title: String(g.name || g.title).trim(), appid: g.appid }))
+        .filter(g => g.title.length > 0);
     }
   } catch {
     freePool = [];
   }
 
   const baseList = freePool.length > 0 ? freePool : fallbackFreeTitles;
-  const maxIdx = Math.max(1, FREE_GAMES_LIMIT - 1);
-  const out = [];
+  const trailerCache = new Map();
 
+  for (const g of baseList) {
+    if (g.appid) {
+      const videoUrl = await fetchSteamTrailer(g.appid);
+      if (videoUrl) trailerCache.set(g.appid, videoUrl);
+    }
+  }
+
+  const out = [];
   for (const c of REGIONS) {
-    const top10 = baseList.slice(0, FREE_GAMES_LIMIT);
-    top10.forEach((title, idx) => {
+    baseList.forEach((item, idx) => {
       const score = Math.min(100, Math.max(60, Math.round(96 - idx * 3)));
       out.push({
         id: `free-game-${c}-${idx + 1}`,
         c,
         cat: "free_game",
-        title,
-        plat: "PC",
+        title: item.title,
         free: true,
         price: 0,
         time: idx % 2 === 0 ? "Match 20m" : "Session 45m",
         score,
-        rank: idx + 1
+        rank: idx + 1,
+        trailerUrl: trailerCache.get(item.appid) || null
       });
     });
   }
@@ -130,7 +153,7 @@ async function fetchFreeGamesTop10() {
   return out;
 }
 
-// 2. Serie TV reali (TVMaze pubblico, zero API key) con verifica webChannel/network quando presente
+// 2. Serie TV reali (TVMaze pubblico, zero API key)
 async function fetchSeries() {
   const res = await fetch("https://api.tvmaze.com/shows?page=0");
   if (!res.ok) throw new Error(`TVMaze error: ${res.status}`);
@@ -147,22 +170,21 @@ async function fetchSeries() {
     sorted.slice(start, start + LIMIT_PER_BUCKET).forEach((s, idx) => {
       const mins = Number(s.averageRuntime || s.runtime || 45);
       const score = Math.min(100, Math.max(60, Math.round((s.rating.average || 7) * 9.5 - idx * 0.15)));
-      const channelName = s.webChannel?.name || s.network?.name || "";
       out.push({
         id: `series-${c}-${s.id}-${idx}`,
         c,
         cat: "series",
         title: s.name,
-        plat: mapStreamingPlatform(channelName, idx),
         time: `${mins}m/ep`,
-        score
+        score,
+        trailerUrl: null
       });
     });
   }
   return out;
 }
 
-// 3. Film reali dalle classifiche Apple iTunes RSS per paese (zero API key)
+// 3. Film reali dalle classifiche Apple iTunes RSS per paese (con estrazione anteprima video ufficiale gratuita)
 async function fetchMoviesForRegion(c) {
   const store = ITUNES_STORE[c] || "us";
   const url = `https://itunes.apple.com/${store}/rss/topmovies/limit=${LIMIT_PER_BUCKET}/json`;
@@ -178,14 +200,19 @@ async function fetchMoviesForRegion(c) {
     const rawId = entry?.id?.attributes?.["im:id"] || idx;
     const score = Math.min(100, Math.max(55, Math.round(98 - idx * 0.8)));
 
+    // Estrae il link dell'anteprima video ufficiale Apple se presente nel feed RSS
+    const links = Array.isArray(entry?.link) ? entry.link : entry?.link ? [entry.link] : [];
+    const previewLink = links.find(l => String(l?.attributes?.type || "").includes("video"));
+    const trailerUrl = previewLink?.attributes?.href || null;
+
     return {
       id: `movie-${c}-${rawId}-${idx}`,
       c,
       cat: "movie",
       title,
-      plat: STREAMING_PLATFORMS[idx % STREAMING_PLATFORMS.length],
       time: times[idx % times.length],
-      score
+      score,
+      trailerUrl
     };
   });
 }
