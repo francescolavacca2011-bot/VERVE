@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/libreria/:slug", "destination": "/libreria.html" }
+  ]
+}
