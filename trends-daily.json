@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:59:56.675Z",
+  "updatedAt": "2026-12-29T13:24:40.766Z",
   "items": [
     {
       "id": "movie-IT-1725365997-0",
@@ -38,433 +38,433 @@
       "score": 98
     },
     {
-      "id": "movie-IT-1891848932-4",
+      "id": "movie-IT-547848382-4",
       "c": "IT",
       "cat": "movie",
-      "title": "Michael (2026)",
+      "title": "I ponti di Madison County",
       "plat": "Netflix",
       "time": "118m",
       "score": 97
     },
     {
-      "id": "movie-IT-547848382-5",
+      "id": "movie-IT-1891848932-5",
       "c": "IT",
       "cat": "movie",
-      "title": "I ponti di Madison County",
+      "title": "Michael (2026)",
       "plat": "Disney+",
       "time": "135m",
       "score": 96
     },
     {
-      "id": "movie-IT-1896826363-6",
+      "id": "movie-IT-1839381371-6",
       "c": "IT",
       "cat": "movie",
-      "title": "Disclosure Day",
+      "title": "Una battaglia dopo l'altra",
       "plat": "Prime Video",
       "time": "95m",
       "score": 95
     },
     {
-      "id": "movie-IT-1895899231-7",
+      "id": "movie-IT-1896826363-7",
       "c": "IT",
       "cat": "movie",
-      "title": "Obsession",
+      "title": "Disclosure Day",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 94
     },
     {
-      "id": "movie-IT-6807575287-8",
+      "id": "movie-IT-1895899231-8",
       "c": "IT",
       "cat": "movie",
-      "title": "Resident Evil (2026)",
+      "title": "Obsession",
       "plat": "Netflix",
       "time": "135m",
       "score": 94
     },
     {
-      "id": "movie-IT-6817542115-9",
+      "id": "movie-IT-6841505940-9",
       "c": "IT",
       "cat": "movie",
-      "title": "The Social: Il prezzo della verità",
+      "title": "The Invite: Il piacere è tutto nostro",
       "plat": "Disney+",
       "time": "95m",
       "score": 93
     },
     {
-      "id": "movie-IT-1776110241-10",
+      "id": "movie-IT-6828530304-10",
       "c": "IT",
       "cat": "movie",
-      "title": "Giurato Numero 2",
+      "title": "Ghost Soldier",
       "plat": "Prime Video",
       "time": "118m",
       "score": 92
     },
     {
-      "id": "movie-IT-6841505940-11",
+      "id": "movie-IT-1585877256-11",
       "c": "IT",
       "cat": "movie",
-      "title": "The Invite: Il piacere è tutto nostro",
+      "title": "Dune",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 91
     },
     {
-      "id": "movie-IT-1784359483-12",
+      "id": "movie-IT-6807575287-12",
       "c": "IT",
       "cat": "movie",
-      "title": "Nosferatu",
+      "title": "Resident Evil (2026)",
       "plat": "Netflix",
       "time": "95m",
       "score": 90
     },
     {
-      "id": "movie-IT-1618091032-13",
+      "id": "movie-IT-6830210963-13",
       "c": "IT",
       "cat": "movie",
-      "title": "The northman",
+      "title": "Mutiny: Inverti la rotta",
       "plat": "Disney+",
       "time": "118m",
       "score": 90
     },
     {
-      "id": "movie-IT-6779469550-14",
+      "id": "movie-IT-1618091032-14",
       "c": "IT",
       "cat": "movie",
-      "title": "Minions & Monsters",
+      "title": "The northman",
       "plat": "Prime Video",
       "time": "135m",
       "score": 89
     },
     {
-      "id": "movie-IT-1896820741-15",
+      "id": "movie-IT-1784359483-15",
       "c": "IT",
       "cat": "movie",
-      "title": "Il Diavolo Veste Prada 2",
+      "title": "Nosferatu",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 88
     },
     {
-      "id": "movie-IT-6830210963-16",
+      "id": "movie-IT-6817542115-16",
       "c": "IT",
       "cat": "movie",
-      "title": "Mutiny: Inverti la rotta",
+      "title": "The Social: Il prezzo della verità",
       "plat": "Netflix",
       "time": "118m",
       "score": 87
     },
     {
-      "id": "movie-IT-1879855602-17",
+      "id": "movie-IT-1079276195-17",
       "c": "IT",
       "cat": "movie",
-      "title": "Norimberga",
+      "title": "The Witch",
       "plat": "Disney+",
       "time": "135m",
       "score": 86
     },
     {
-      "id": "movie-IT-1886872394-18",
+      "id": "movie-IT-1491275317-18",
       "c": "IT",
       "cat": "movie",
-      "title": "Super Mario Galaxy il film",
+      "title": "The Lighthouse (2019)",
       "plat": "Prime Video",
       "time": "95m",
       "score": 86
     },
     {
-      "id": "movie-IT-401478951-19",
+      "id": "movie-IT-1879855602-19",
       "c": "IT",
       "cat": "movie",
-      "title": "Gli Spietati",
+      "title": "Norimberga",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 85
     },
     {
-      "id": "movie-IT-1079276195-20",
+      "id": "movie-IT-1896820741-20",
       "c": "IT",
       "cat": "movie",
-      "title": "The Witch",
+      "title": "Il Diavolo Veste Prada 2",
       "plat": "Netflix",
       "time": "135m",
       "score": 84
     },
     {
-      "id": "movie-IT-272819260-21",
+      "id": "movie-IT-1776110241-21",
       "c": "IT",
       "cat": "movie",
-      "title": "Eyes Wide Shut",
+      "title": "Giurato Numero 2",
       "plat": "Disney+",
       "time": "95m",
       "score": 83
     },
     {
-      "id": "movie-IT-1459466643-22",
+      "id": "movie-IT-1886872394-22",
       "c": "IT",
       "cat": "movie",
-      "title": "Marvel Studios Avengers Endgame",
+      "title": "Super Mario Galaxy il film",
       "plat": "Prime Video",
       "time": "118m",
       "score": 82
     },
     {
-      "id": "movie-IT-6844203088-23",
+      "id": "movie-IT-6850381581-23",
       "c": "IT",
       "cat": "movie",
-      "title": "Coyote vs. Acme",
+      "title": "Serpenti",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 82
     },
     {
-      "id": "movie-IT-1839381371-24",
+      "id": "movie-IT-569900313-24",
       "c": "IT",
       "cat": "movie",
-      "title": "Una battaglia dopo l'altra",
+      "title": "Che - L'argentino",
       "plat": "Netflix",
       "time": "95m",
       "score": 81
     },
     {
-      "id": "movie-IT-1491275317-25",
+      "id": "movie-IT-1521612146-25",
       "c": "IT",
       "cat": "movie",
-      "title": "The Lighthouse (2019)",
+      "title": "La vita di adele: Capitoli 1&2",
       "plat": "Disney+",
       "time": "118m",
       "score": 80
     },
     {
-      "id": "movie-IT-1585877256-26",
+      "id": "movie-IT-6825806662-26",
       "c": "IT",
       "cat": "movie",
-      "title": "Dune",
+      "title": "Hokum",
       "plat": "Prime Video",
       "time": "135m",
       "score": 79
     },
     {
-      "id": "movie-IT-6836601601-27",
+      "id": "movie-IT-6824968363-27",
       "c": "IT",
       "cat": "movie",
-      "title": "La vendetta perfetta - Bear Country",
+      "title": "Come rapinare una banca",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 78
     },
     {
-      "id": "movie-IT-931195266-28",
+      "id": "movie-IT-1889830410-28",
       "c": "IT",
       "cat": "movie",
-      "title": "Mamma ho riperso l’aereo – Mi sono smarrito a New York",
+      "title": "Sentimental value",
       "plat": "Netflix",
       "time": "118m",
       "score": 78
     },
     {
-      "id": "movie-IT-672761904-29",
+      "id": "movie-IT-964700810-29",
       "c": "IT",
       "cat": "movie",
-      "title": "Vacanze di Natale",
+      "title": "Per un pugno di dollari",
       "plat": "Disney+",
       "time": "135m",
       "score": 77
     },
     {
-      "id": "movie-IT-6820783850-30",
+      "id": "movie-IT-6844203088-30",
       "c": "IT",
       "cat": "movie",
-      "title": "Clayface",
+      "title": "Coyote vs. Acme",
       "plat": "Prime Video",
       "time": "95m",
       "score": 76
     },
     {
-      "id": "movie-IT-1720903906-31",
+      "id": "movie-IT-1370247448-31",
       "c": "IT",
       "cat": "movie",
-      "title": "The Holdovers - lezioni di vita",
+      "title": "Avengers: Infinity War",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 75
     },
     {
-      "id": "movie-IT-409532566-32",
+      "id": "movie-IT-1459466643-32",
       "c": "IT",
       "cat": "movie",
-      "title": "Mamma, ho perso l'aereo",
+      "title": "Marvel Studios Avengers Endgame",
       "plat": "Netflix",
       "time": "135m",
       "score": 74
     },
     {
-      "id": "movie-IT-6817115489-33",
+      "id": "movie-IT-6820783850-33",
       "c": "IT",
       "cat": "movie",
-      "title": "Mammina",
+      "title": "Clayface",
       "plat": "Disney+",
       "time": "95m",
       "score": 74
     },
     {
-      "id": "movie-IT-1889830410-34",
+      "id": "movie-IT-6779469550-34",
       "c": "IT",
       "cat": "movie",
-      "title": "Sentimental value",
+      "title": "Minions & Monsters",
       "plat": "Prime Video",
       "time": "118m",
       "score": 73
     },
     {
-      "id": "movie-IT-6825806662-35",
+      "id": "movie-IT-1830438012-35",
       "c": "IT",
       "cat": "movie",
-      "title": "Hokum",
+      "title": "The Conjuring: Il rito finale",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 72
     },
     {
-      "id": "movie-IT-506604347-36",
+      "id": "movie-IT-401478951-36",
       "c": "IT",
       "cat": "movie",
-      "title": "Il buono, il brutto, il cattivo",
+      "title": "Gli Spietati",
       "plat": "Netflix",
       "time": "95m",
       "score": 71
     },
     {
-      "id": "movie-IT-528922258-37",
+      "id": "movie-IT-6817115489-37",
       "c": "IT",
       "cat": "movie",
-      "title": "Il Texano dagli occhi di ghiaccio",
+      "title": "Mammina",
       "plat": "Disney+",
       "time": "118m",
       "score": 70
     },
     {
-      "id": "movie-IT-6824968363-38",
+      "id": "movie-IT-1346989388-38",
       "c": "IT",
       "cat": "movie",
-      "title": "Come rapinare una banca",
+      "title": "Chiamami col tuo nome",
       "plat": "Prime Video",
       "time": "135m",
       "score": 70
     },
     {
-      "id": "movie-IT-1510811324-39",
+      "id": "movie-IT-632335047-39",
       "c": "IT",
       "cat": "movie",
-      "title": "Parasite",
+      "title": "Natale sul Nilo",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 69
     },
     {
-      "id": "movie-IT-6781335002-40",
+      "id": "movie-IT-506604347-40",
       "c": "IT",
       "cat": "movie",
-      "title": "Buen camino",
+      "title": "Il buono, il brutto, il cattivo",
       "plat": "Netflix",
       "time": "118m",
       "score": 68
     },
     {
-      "id": "movie-IT-6823693602-41",
+      "id": "movie-IT-1174618339-41",
       "c": "IT",
       "cat": "movie",
-      "title": "Il gatto col cappello",
+      "title": "Arrival",
       "plat": "Disney+",
       "time": "135m",
       "score": 67
     },
     {
-      "id": "movie-IT-405018997-42",
+      "id": "movie-IT-6831484809-42",
       "c": "IT",
       "cat": "movie",
-      "title": "Lettere da Iwo Jima",
+      "title": "Whalefall",
       "plat": "Prime Video",
       "time": "95m",
       "score": 66
     },
     {
-      "id": "movie-IT-1531236555-43",
+      "id": "movie-IT-672761904-43",
       "c": "IT",
       "cat": "movie",
-      "title": "Pulp Fiction",
+      "title": "Vacanze di Natale",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 66
     },
     {
-      "id": "movie-IT-458930562-44",
+      "id": "movie-IT-409532566-44",
       "c": "IT",
       "cat": "movie",
-      "title": "Gran Torino",
+      "title": "Mamma, ho perso l'aereo",
       "plat": "Netflix",
       "time": "135m",
       "score": 65
     },
     {
-      "id": "movie-IT-964700810-45",
+      "id": "movie-IT-272819260-45",
       "c": "IT",
       "cat": "movie",
-      "title": "Per un pugno di dollari",
+      "title": "Eyes Wide Shut",
       "plat": "Disney+",
       "time": "95m",
       "score": 64
     },
     {
-      "id": "movie-IT-1830438012-46",
+      "id": "movie-IT-6836601601-46",
       "c": "IT",
       "cat": "movie",
-      "title": "The Conjuring: Il rito finale",
+      "title": "La vendetta perfetta - Bear Country",
       "plat": "Prime Video",
       "time": "118m",
       "score": 63
     },
     {
-      "id": "movie-IT-6845618548-47",
+      "id": "movie-IT-1445079491-47",
       "c": "IT",
       "cat": "movie",
-      "title": "Mexicali",
+      "title": "Il Corriere – The mule",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 62
     },
     {
-      "id": "movie-IT-1148765936-48",
+      "id": "movie-IT-6808034868-48",
       "c": "IT",
       "cat": "movie",
-      "title": "Balto",
+      "title": "Verity",
       "plat": "Netflix",
       "time": "95m",
       "score": 62
     },
     {
-      "id": "movie-IT-314918278-49",
+      "id": "movie-IT-6850386372-49",
       "c": "IT",
       "cat": "movie",
-      "title": "Harry Potter e la pietra filosofale",
+      "title": "Your Heart Will Be Broken",
       "plat": "Disney+",
       "time": "118m",
       "score": 61
     },
     {
-      "id": "movie-FR-6793590242-0",
+      "id": "movie-FR-1725365997-0",
       "c": "FR",
       "cat": "movie",
-      "title": "Spider-Man: Brand New Day",
+      "title": "Dune : Deuxième Partie",
       "plat": "Netflix",
       "time": "95m",
       "score": 100
     },
     {
-      "id": "movie-FR-1725365997-1",
+      "id": "movie-FR-6793590242-1",
       "c": "FR",
       "cat": "movie",
-      "title": "Dune : Deuxième Partie",
+      "title": "Spider-Man: Brand New Day",
       "plat": "Disney+",
       "time": "118m",
       "score": 99
@@ -497,28 +497,28 @@
       "score": 97
     },
     {
-      "id": "movie-FR-6788867495-5",
+      "id": "movie-FR-6782050151-5",
       "c": "FR",
       "cat": "movie",
-      "title": "Au bout de Oak Street",
+      "title": "La bataille de Gaulle - partie 2 : j'écris ton nom",
       "plat": "Disney+",
       "time": "135m",
       "score": 96
     },
     {
-      "id": "movie-FR-6782050151-6",
+      "id": "movie-FR-1896821963-6",
       "c": "FR",
       "cat": "movie",
-      "title": "La bataille de Gaulle - partie 2 : j'écris ton nom",
+      "title": "La Bataille de Gaulle - partie 1 : L'Âge de fer",
       "plat": "Prime Video",
       "time": "95m",
       "score": 95
     },
     {
-      "id": "movie-FR-1896821963-7",
+      "id": "movie-FR-6788867495-7",
       "c": "FR",
       "cat": "movie",
-      "title": "La Bataille de Gaulle - partie 1 : L'Âge de fer",
+      "title": "Au bout de Oak Street",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 94
@@ -533,136 +533,136 @@
       "score": 94
     },
     {
-      "id": "movie-FR-1585877256-9",
+      "id": "movie-FR-1896820616-9",
       "c": "FR",
       "cat": "movie",
-      "title": "Dune",
+      "title": "Le diable s'habille en Prada 2",
       "plat": "Disney+",
       "time": "95m",
       "score": 93
     },
     {
-      "id": "movie-FR-1896820616-10",
+      "id": "movie-FR-1585877256-10",
       "c": "FR",
       "cat": "movie",
-      "title": "Le diable s'habille en Prada 2",
+      "title": "Dune",
       "plat": "Prime Video",
       "time": "118m",
       "score": 92
     },
     {
-      "id": "movie-FR-367984773-11",
+      "id": "movie-FR-6823298448-11",
       "c": "FR",
       "cat": "movie",
-      "title": "Gran Torino",
+      "title": "De la Comédie-française",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 91
     },
     {
-      "id": "movie-FR-973243195-12",
+      "id": "movie-FR-6842644103-12",
       "c": "FR",
       "cat": "movie",
-      "title": "Pour une poignée de dollars",
+      "title": "Oklahoma Honey",
       "plat": "Netflix",
       "time": "95m",
       "score": 90
     },
     {
-      "id": "movie-FR-6842644103-13",
+      "id": "movie-FR-367984773-13",
       "c": "FR",
       "cat": "movie",
-      "title": "Oklahoma Honey",
+      "title": "Gran Torino",
       "plat": "Disney+",
       "time": "118m",
       "score": 90
     },
     {
-      "id": "movie-FR-6823298448-14",
+      "id": "movie-FR-368930027-14",
       "c": "FR",
       "cat": "movie",
-      "title": "De la Comédie-française",
+      "title": "Million Dollar Baby (2004)",
       "plat": "Prime Video",
       "time": "135m",
       "score": 89
     },
     {
-      "id": "movie-FR-6830893589-15",
+      "id": "movie-FR-973243195-15",
       "c": "FR",
       "cat": "movie",
-      "title": "Fjord",
+      "title": "Pour une poignée de dollars",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 88
     },
     {
-      "id": "movie-FR-368930027-16",
+      "id": "movie-FR-314918278-16",
       "c": "FR",
       "cat": "movie",
-      "title": "Million Dollar Baby (2004)",
+      "title": "Harry Potter à l’école des sorciers",
       "plat": "Netflix",
       "time": "118m",
       "score": 87
     },
     {
-      "id": "movie-FR-821756154-17",
+      "id": "movie-FR-6830893589-17",
       "c": "FR",
       "cat": "movie",
-      "title": "Les bronzés font du ski",
+      "title": "Fjord",
       "plat": "Disney+",
       "time": "135m",
       "score": 86
     },
     {
-      "id": "movie-FR-1880810604-18",
+      "id": "movie-FR-603097338-18",
       "c": "FR",
       "cat": "movie",
-      "title": "Projet dernière chance",
+      "title": "Astérix & Obélix : Mission Cléopâtre",
       "plat": "Prime Video",
       "time": "95m",
       "score": 86
     },
     {
-      "id": "movie-FR-6796854584-19",
+      "id": "movie-FR-6788030157-19",
       "c": "FR",
       "cat": "movie",
-      "title": "Obsession",
+      "title": "PAW Patrol : Le film - Mission Dino",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 85
     },
     {
-      "id": "movie-FR-314918278-20",
+      "id": "movie-FR-1880810604-20",
       "c": "FR",
       "cat": "movie",
-      "title": "Harry Potter à l’école des sorciers",
+      "title": "Projet dernière chance",
       "plat": "Netflix",
       "time": "135m",
       "score": 84
     },
     {
-      "id": "movie-FR-366944599-21",
+      "id": "movie-FR-821756154-21",
       "c": "FR",
       "cat": "movie",
-      "title": "Impitoyable",
+      "title": "Les bronzés font du ski",
       "plat": "Disney+",
       "time": "95m",
       "score": 83
     },
     {
-      "id": "movie-FR-6788030157-22",
+      "id": "movie-FR-851115707-22",
       "c": "FR",
       "cat": "movie",
-      "title": "PAW Patrol : Le film - Mission Dino",
+      "title": "La Grande Vadrouille",
       "plat": "Prime Video",
       "time": "118m",
       "score": 82
     },
     {
-      "id": "movie-FR-1889573696-23",
+      "id": "movie-FR-366944599-23",
       "c": "FR",
       "cat": "movie",
-      "title": "Juste une illusion",
+      "title": "Impitoyable",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 82
@@ -677,226 +677,226 @@
       "score": 81
     },
     {
-      "id": "movie-FR-603097338-25",
+      "id": "movie-FR-1889573696-25",
       "c": "FR",
       "cat": "movie",
-      "title": "Astérix & Obélix : Mission Cléopâtre",
+      "title": "Juste une illusion",
       "plat": "Disney+",
       "time": "118m",
       "score": 80
     },
     {
-      "id": "movie-FR-1871383943-26",
+      "id": "movie-FR-6796854584-26",
       "c": "FR",
       "cat": "movie",
-      "title": "Gourou",
+      "title": "Obsession",
       "plat": "Prime Video",
       "time": "135m",
       "score": 79
     },
     {
-      "id": "movie-FR-1776110241-27",
+      "id": "movie-FR-6796830768-27",
       "c": "FR",
       "cat": "movie",
-      "title": "Juré n°2",
+      "title": "Insidious : L’invasion du Lointain",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 78
     },
     {
-      "id": "movie-FR-6821121076-28",
+      "id": "movie-FR-1445079491-28",
       "c": "FR",
       "cat": "movie",
-      "title": "L'abandon",
+      "title": "La Mule",
       "plat": "Netflix",
       "time": "118m",
       "score": 78
     },
     {
-      "id": "movie-FR-6823313181-29",
+      "id": "movie-FR-849754135-29",
       "c": "FR",
       "cat": "movie",
-      "title": "La Nirvana",
+      "title": "Le Père Noël est une ordure ! (1982)",
       "plat": "Disney+",
       "time": "135m",
       "score": 77
     },
     {
-      "id": "movie-FR-6793024743-30",
+      "id": "movie-FR-1871383943-30",
       "c": "FR",
       "cat": "movie",
-      "title": "Toy Story 5",
+      "title": "Gourou",
       "plat": "Prime Video",
       "time": "95m",
       "score": 76
     },
     {
-      "id": "movie-FR-434807033-31",
+      "id": "movie-FR-540305929-31",
       "c": "FR",
       "cat": "movie",
-      "title": "Josey Wales - Hors la loi",
+      "title": "Sur la Route de Madison",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 75
     },
     {
-      "id": "movie-FR-851115707-32",
+      "id": "movie-FR-434807033-32",
       "c": "FR",
       "cat": "movie",
-      "title": "La Grande Vadrouille",
+      "title": "Josey Wales - Hors la loi",
       "plat": "Netflix",
       "time": "135m",
       "score": 74
     },
     {
-      "id": "movie-FR-6796830768-33",
+      "id": "movie-FR-6821121076-33",
       "c": "FR",
       "cat": "movie",
-      "title": "Insidious : L’invasion du Lointain",
+      "title": "L'abandon",
       "plat": "Disney+",
       "time": "95m",
       "score": 74
     },
     {
-      "id": "movie-FR-285825306-34",
+      "id": "movie-FR-6825623659-34",
       "c": "FR",
       "cat": "movie",
-      "title": "Harry potter et le prisonnier d'azkaban",
+      "title": "Soudain",
       "plat": "Prime Video",
       "time": "118m",
       "score": 73
     },
     {
-      "id": "movie-FR-1445079491-35",
+      "id": "movie-FR-6823313181-35",
       "c": "FR",
       "cat": "movie",
-      "title": "La Mule",
+      "title": "La Nirvana",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 72
     },
     {
-      "id": "movie-FR-565562486-36",
+      "id": "movie-FR-285825306-36",
       "c": "FR",
       "cat": "movie",
-      "title": "Rambo (First Blood)",
+      "title": "Harry potter et le prisonnier d'azkaban",
       "plat": "Netflix",
       "time": "95m",
       "score": 71
     },
     {
-      "id": "movie-FR-540305929-37",
+      "id": "movie-FR-565562486-37",
       "c": "FR",
       "cat": "movie",
-      "title": "Sur la Route de Madison",
+      "title": "Rambo (First Blood)",
       "plat": "Disney+",
       "time": "118m",
       "score": 70
     },
     {
-      "id": "movie-FR-272931585-38",
+      "id": "movie-FR-6818683802-38",
       "c": "FR",
       "cat": "movie",
-      "title": "Harry Potter et la chambre des secrets",
+      "title": "Backrooms",
       "plat": "Prime Video",
       "time": "135m",
       "score": 70
     },
     {
-      "id": "movie-FR-6825623659-39",
+      "id": "movie-FR-543881725-39",
       "c": "FR",
       "cat": "movie",
-      "title": "Soudain",
+      "title": "Le gendarme de Saint-Tropez",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 69
     },
     {
-      "id": "movie-FR-452898520-40",
+      "id": "movie-FR-272931585-40",
       "c": "FR",
       "cat": "movie",
-      "title": "Maman, j'ai raté l'avion !",
+      "title": "Harry Potter et la chambre des secrets",
       "plat": "Netflix",
       "time": "118m",
       "score": 68
     },
     {
-      "id": "movie-FR-270778212-41",
+      "id": "movie-FR-1896826363-41",
       "c": "FR",
       "cat": "movie",
-      "title": "Le bon, la brute, et le truand",
+      "title": "Disclosure Day",
       "plat": "Disney+",
       "time": "135m",
       "score": 67
     },
     {
-      "id": "movie-FR-931195266-42",
+      "id": "movie-FR-285832716-42",
       "c": "FR",
       "cat": "movie",
-      "title": "Maman, j'ai encore raté l'avion",
+      "title": "Harry Potter et la Coupe de Feu",
       "plat": "Prime Video",
       "time": "95m",
       "score": 66
     },
     {
-      "id": "movie-FR-1867811430-43",
+      "id": "movie-FR-1889555808-43",
       "c": "FR",
       "cat": "movie",
-      "title": "Le mage du Kremlin",
+      "title": "Pour le plaisir (2026)",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 66
     },
     {
-      "id": "movie-FR-543881725-44",
+      "id": "movie-FR-1174618339-44",
       "c": "FR",
       "cat": "movie",
-      "title": "Le gendarme de Saint-Tropez",
+      "title": "Premier contact",
       "plat": "Netflix",
       "time": "135m",
       "score": 65
     },
     {
-      "id": "movie-FR-1889555808-45",
+      "id": "movie-FR-389362352-45",
       "c": "FR",
       "cat": "movie",
-      "title": "Pour le plaisir (2026)",
+      "title": "Le dîner de cons",
       "plat": "Disney+",
       "time": "95m",
       "score": 64
     },
     {
-      "id": "movie-FR-1857681049-46",
+      "id": "movie-FR-6793024743-46",
       "c": "FR",
       "cat": "movie",
-      "title": "Marsupilami",
+      "title": "Toy Story 5",
       "plat": "Prime Video",
       "time": "118m",
       "score": 63
     },
     {
-      "id": "movie-FR-849754135-47",
+      "id": "movie-FR-452898520-47",
       "c": "FR",
       "cat": "movie",
-      "title": "Le Père Noël est une ordure ! (1982)",
+      "title": "Maman, j'ai raté l'avion !",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 62
     },
     {
-      "id": "movie-FR-6818683802-48",
+      "id": "movie-FR-1867811430-48",
       "c": "FR",
       "cat": "movie",
-      "title": "Backrooms",
+      "title": "Le mage du Kremlin",
       "plat": "Netflix",
       "time": "95m",
       "score": 62
     },
     {
-      "id": "movie-FR-1174618339-49",
+      "id": "movie-FR-490722430-49",
       "c": "FR",
       "cat": "movie",
-      "title": "Premier contact",
+      "title": "La vérité si je mens",
       "plat": "Disney+",
       "time": "118m",
       "score": 61
@@ -947,379 +947,379 @@
       "score": 97
     },
     {
-      "id": "movie-ES-1725365997-5",
+      "id": "movie-ES-1895899231-5",
       "c": "ES",
       "cat": "movie",
-      "title": "Dune: Parte dos",
+      "title": "Obsession",
       "plat": "Disney+",
       "time": "135m",
       "score": 96
     },
     {
-      "id": "movie-ES-1895899231-6",
+      "id": "movie-ES-1725365997-6",
       "c": "ES",
       "cat": "movie",
-      "title": "Obsession",
+      "title": "Dune: Parte dos",
       "plat": "Prime Video",
       "time": "95m",
       "score": 95
     },
     {
-      "id": "movie-ES-1720903906-7",
+      "id": "movie-ES-1891848932-7",
       "c": "ES",
       "cat": "movie",
-      "title": "Los que se quedan",
+      "title": "Michael (2026)",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 94
     },
     {
-      "id": "movie-ES-1891848932-8",
+      "id": "movie-ES-1896826363-8",
       "c": "ES",
       "cat": "movie",
-      "title": "Michael (2026)",
+      "title": "El día de la revelación",
       "plat": "Netflix",
       "time": "135m",
       "score": 94
     },
     {
-      "id": "movie-ES-1896826363-9",
+      "id": "movie-ES-1720903906-9",
       "c": "ES",
       "cat": "movie",
-      "title": "El día de la revelación",
+      "title": "Los que se quedan",
       "plat": "Disney+",
       "time": "95m",
       "score": 93
     },
     {
-      "id": "movie-ES-1864070947-10",
+      "id": "movie-ES-1851063732-10",
       "c": "ES",
       "cat": "movie",
-      "title": "Hamnet",
+      "title": "Wicked: Parte II",
       "plat": "Prime Video",
       "time": "118m",
       "score": 92
     },
     {
-      "id": "movie-ES-6817542115-11",
+      "id": "movie-ES-1864070947-11",
       "c": "ES",
       "cat": "movie",
-      "title": "El Precio de la Red",
+      "title": "Hamnet",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 91
     },
     {
-      "id": "movie-ES-1886872394-12",
+      "id": "movie-ES-1585877256-12",
       "c": "ES",
       "cat": "movie",
-      "title": "Super Mario Galaxy la película",
+      "title": "Dune",
       "plat": "Netflix",
       "time": "95m",
       "score": 90
     },
     {
-      "id": "movie-ES-1585877256-13",
+      "id": "movie-ES-6825369852-13",
       "c": "ES",
       "cat": "movie",
-      "title": "Dune",
+      "title": "El motín",
       "plat": "Disney+",
       "time": "118m",
       "score": 90
     },
     {
-      "id": "movie-ES-6818669731-14",
+      "id": "movie-ES-1190143686-14",
       "c": "ES",
       "cat": "movie",
-      "title": "Street Fighter",
+      "title": "Contratiempo (2017)",
       "plat": "Prime Video",
       "time": "135m",
       "score": 89
     },
     {
-      "id": "movie-ES-530783541-15",
+      "id": "movie-ES-324708730-15",
       "c": "ES",
       "cat": "movie",
-      "title": "Harry el sucio",
+      "title": "Gone with the Wind (1939)",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 88
     },
     {
-      "id": "movie-ES-1821560849-16",
+      "id": "movie-ES-6817542115-16",
       "c": "ES",
       "cat": "movie",
-      "title": "Jurassic World: El renacer",
+      "title": "El Precio de la Red",
       "plat": "Netflix",
       "time": "118m",
       "score": 87
     },
     {
-      "id": "movie-ES-1851063732-17",
+      "id": "movie-ES-1886872394-17",
       "c": "ES",
       "cat": "movie",
-      "title": "Wicked: Parte II",
+      "title": "Super Mario Galaxy la película",
       "plat": "Disney+",
       "time": "135m",
       "score": 86
     },
     {
-      "id": "movie-ES-398922828-18",
+      "id": "movie-ES-445363372-18",
       "c": "ES",
       "cat": "movie",
-      "title": "Solo en casa",
+      "title": "El precio del poder",
       "plat": "Prime Video",
       "time": "95m",
       "score": 86
     },
     {
-      "id": "movie-ES-928911988-19",
+      "id": "movie-ES-1710346379-19",
       "c": "ES",
       "cat": "movie",
-      "title": "John Wick",
+      "title": "Oppenheimer",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 85
     },
     {
-      "id": "movie-ES-6825369852-20",
+      "id": "movie-ES-530783541-20",
       "c": "ES",
       "cat": "movie",
-      "title": "El motín",
+      "title": "Harry el sucio",
       "plat": "Netflix",
       "time": "135m",
       "score": 84
     },
     {
-      "id": "movie-ES-6820783850-21",
+      "id": "movie-ES-1473165316-21",
       "c": "ES",
       "cat": "movie",
-      "title": "Clayface",
+      "title": "Érase Una Vez En… Hollywood",
       "plat": "Disney+",
       "time": "95m",
       "score": 83
     },
     {
-      "id": "movie-ES-1190143686-22",
+      "id": "movie-ES-421784610-22",
       "c": "ES",
       "cat": "movie",
-      "title": "Contratiempo (2017)",
+      "title": "Los puentes de Madison",
       "plat": "Prime Video",
       "time": "118m",
       "score": 82
     },
     {
-      "id": "movie-ES-1775809226-23",
+      "id": "movie-ES-1688506685-23",
       "c": "ES",
       "cat": "movie",
-      "title": "El Conde de Montecristo",
+      "title": "Spider-Man: Cruzando El Multiverso",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 82
     },
     {
-      "id": "movie-ES-6782276779-24",
+      "id": "movie-ES-304298150-24",
       "c": "ES",
       "cat": "movie",
-      "title": "Cuenta atrás",
+      "title": "Gran Torino",
       "plat": "Netflix",
       "time": "95m",
       "score": 81
     },
     {
-      "id": "movie-ES-324708730-25",
+      "id": "movie-ES-6839372579-25",
       "c": "ES",
       "cat": "movie",
-      "title": "Gone with the Wind (1939)",
+      "title": "Operación Teherán",
       "plat": "Disney+",
       "time": "118m",
       "score": 80
     },
     {
-      "id": "movie-ES-6839372579-26",
+      "id": "movie-ES-6782276779-26",
       "c": "ES",
       "cat": "movie",
-      "title": "Operación Teherán",
+      "title": "Cuenta atrás",
       "plat": "Prime Video",
       "time": "135m",
       "score": 79
     },
     {
-      "id": "movie-ES-6817115489-27",
+      "id": "movie-ES-398922828-27",
       "c": "ES",
       "cat": "movie",
-      "title": "La otra madre",
+      "title": "Solo en casa",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 78
     },
     {
-      "id": "movie-ES-1710346379-28",
+      "id": "movie-ES-1890577745-28",
       "c": "ES",
       "cat": "movie",
-      "title": "Oppenheimer",
+      "title": "Noche de bodas 2",
       "plat": "Netflix",
       "time": "118m",
       "score": 78
     },
     {
-      "id": "movie-ES-283377131-29",
+      "id": "movie-ES-1778320542-29",
       "c": "ES",
       "cat": "movie",
-      "title": "El jinete pálido",
+      "title": "Wicked",
       "plat": "Disney+",
       "time": "135m",
       "score": 77
     },
     {
-      "id": "movie-ES-396303581-30",
+      "id": "movie-ES-928911988-30",
       "c": "ES",
       "cat": "movie",
-      "title": "Sin Perdón",
+      "title": "John Wick",
       "plat": "Prime Video",
       "time": "95m",
       "score": 76
     },
     {
-      "id": "movie-ES-6824968363-31",
+      "id": "movie-ES-625977677-31",
       "c": "ES",
       "cat": "movie",
-      "title": "Cómo robar un banco",
+      "title": "Letters from Iwo Jima",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 75
     },
     {
-      "id": "movie-ES-421784610-32",
+      "id": "movie-ES-1775809226-32",
       "c": "ES",
       "cat": "movie",
-      "title": "Los puentes de Madison",
+      "title": "El Conde de Montecristo",
       "plat": "Netflix",
       "time": "135m",
       "score": 74
     },
     {
-      "id": "movie-ES-6810276404-33",
+      "id": "movie-ES-6818669731-33",
       "c": "ES",
       "cat": "movie",
-      "title": "Sentido y sensibilidad",
+      "title": "Street Fighter",
       "plat": "Disney+",
       "time": "95m",
       "score": 74
     },
     {
-      "id": "movie-ES-533733281-34",
+      "id": "movie-ES-279249597-34",
       "c": "ES",
       "cat": "movie",
-      "title": "La red social",
+      "title": "El Sargento de hierro",
       "plat": "Prime Video",
       "time": "118m",
       "score": 73
     },
     {
-      "id": "movie-ES-1778320542-35",
+      "id": "movie-ES-283377131-35",
       "c": "ES",
       "cat": "movie",
-      "title": "Wicked",
+      "title": "El jinete pálido",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 72
     },
     {
-      "id": "movie-ES-554271655-36",
+      "id": "movie-ES-6824968363-36",
       "c": "ES",
       "cat": "movie",
-      "title": "Los Juegos del Hambre (The Hunger Games)",
+      "title": "Cómo robar un banco",
       "plat": "Netflix",
       "time": "95m",
       "score": 71
     },
     {
-      "id": "movie-ES-1306358635-37",
+      "id": "movie-ES-6810276404-37",
       "c": "ES",
       "cat": "movie",
-      "title": "Se Armó El Belén",
+      "title": "Sentido y sensibilidad",
       "plat": "Disney+",
       "time": "118m",
       "score": 70
     },
     {
-      "id": "movie-ES-6788030157-38",
+      "id": "movie-ES-1306358635-38",
       "c": "ES",
       "cat": "movie",
-      "title": "La patrulla canina: La dino película",
+      "title": "Se Armó El Belén",
       "plat": "Prime Video",
       "time": "135m",
       "score": 70
     },
     {
-      "id": "movie-ES-1890577745-39",
+      "id": "movie-ES-389903124-39",
       "c": "ES",
       "cat": "movie",
-      "title": "Noche de bodas 2",
+      "title": "Iron Man",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 69
     },
     {
-      "id": "movie-ES-931195266-40",
+      "id": "movie-ES-532120991-40",
       "c": "ES",
       "cat": "movie",
-      "title": "Solo En Casa 2: Perdido En Nueva York",
+      "title": "Spider-Man",
       "plat": "Netflix",
       "time": "118m",
       "score": 68
     },
     {
-      "id": "movie-ES-389903124-41",
+      "id": "movie-ES-219214592-41",
       "c": "ES",
       "cat": "movie",
-      "title": "Iron Man",
+      "title": "Rocky",
       "plat": "Disney+",
       "time": "135m",
       "score": 67
     },
     {
-      "id": "movie-ES-665402745-42",
+      "id": "movie-ES-416775638-42",
       "c": "ES",
       "cat": "movie",
-      "title": "Licencia Para Matar",
+      "title": "Un Mundo Perfecto",
       "plat": "Prime Video",
       "time": "95m",
       "score": 66
     },
     {
-      "id": "movie-ES-6796830768-43",
+      "id": "movie-ES-6820783850-43",
       "c": "ES",
       "cat": "movie",
-      "title": "Insidious: fuera del más allá",
+      "title": "Clayface",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 66
     },
     {
-      "id": "movie-ES-1338276030-44",
+      "id": "movie-ES-1821560849-44",
       "c": "ES",
       "cat": "movie",
-      "title": "El Origen de los Guardianes",
+      "title": "Jurassic World: El renacer",
       "plat": "Netflix",
       "time": "135m",
       "score": 65
     },
     {
-      "id": "movie-ES-434807033-45",
+      "id": "movie-ES-931195266-45",
       "c": "ES",
       "cat": "movie",
-      "title": "El Fuera de la Ley",
+      "title": "Solo En Casa 2: Perdido En Nueva York",
       "plat": "Disney+",
       "time": "95m",
       "score": 64
     },
     {
-      "id": "movie-ES-6840102177-46",
+      "id": "movie-ES-883014562-46",
       "c": "ES",
       "cat": "movie",
-      "title": "Tiempo de victoria",
+      "title": "Her",
       "plat": "Prime Video",
       "time": "118m",
       "score": 63
@@ -1334,55 +1334,55 @@
       "score": 62
     },
     {
-      "id": "movie-ES-1804572826-48",
+      "id": "movie-ES-501183148-48",
       "c": "ES",
       "cat": "movie",
-      "title": "Heretic (Hereje)",
+      "title": "Acero Puro",
       "plat": "Netflix",
       "time": "95m",
       "score": 62
     },
     {
-      "id": "movie-ES-279249597-49",
+      "id": "movie-ES-1860673848-49",
       "c": "ES",
       "cat": "movie",
-      "title": "El Sargento de hierro",
+      "title": "Predator: Badlands",
       "plat": "Disney+",
       "time": "118m",
       "score": 61
     },
     {
-      "id": "movie-EN-6822007631-0",
+      "id": "movie-EN-6833116258-0",
       "c": "EN",
       "cat": "movie",
-      "title": "The Odyssey (2026)",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "plat": "Netflix",
       "time": "95m",
       "score": 100
     },
     {
-      "id": "movie-EN-6829126960-1",
+      "id": "movie-EN-6822007631-1",
       "c": "EN",
       "cat": "movie",
-      "title": "You Can See Everything",
+      "title": "The Odyssey (2026)",
       "plat": "Disney+",
       "time": "118m",
       "score": 99
     },
     {
-      "id": "movie-EN-6793590242-2",
+      "id": "movie-EN-6829126960-2",
       "c": "EN",
       "cat": "movie",
-      "title": "Spider-Man: Brand New Day",
+      "title": "You Can See Everything",
       "plat": "Prime Video",
       "time": "135m",
       "score": 98
     },
     {
-      "id": "movie-EN-6833116258-3",
+      "id": "movie-EN-6793590242-3",
       "c": "EN",
       "cat": "movie",
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Spider-Man: Brand New Day",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 98
@@ -1397,19 +1397,19 @@
       "score": 97
     },
     {
-      "id": "movie-EN-6807575287-5",
+      "id": "movie-EN-1895899231-5",
       "c": "EN",
       "cat": "movie",
-      "title": "Resident Evil (2026)",
+      "title": "Obsession",
       "plat": "Disney+",
       "time": "135m",
       "score": 96
     },
     {
-      "id": "movie-EN-1895899231-6",
+      "id": "movie-EN-6807575287-6",
       "c": "EN",
       "cat": "movie",
-      "title": "Obsession",
+      "title": "Resident Evil (2026)",
       "plat": "Prime Video",
       "time": "95m",
       "score": 95
@@ -1433,19 +1433,19 @@
       "score": 94
     },
     {
-      "id": "movie-EN-6783728243-9",
+      "id": "movie-EN-6822809776-9",
       "c": "EN",
       "cat": "movie",
-      "title": "The Invite",
+      "title": "Ghosts: The Possession of Button House",
       "plat": "Disney+",
       "time": "95m",
       "score": 93
     },
     {
-      "id": "movie-EN-6822809776-10",
+      "id": "movie-EN-6817542115-10",
       "c": "EN",
       "cat": "movie",
-      "title": "Ghosts: The Possession of Button House",
+      "title": "The Social Reckoning",
       "plat": "Prime Video",
       "time": "118m",
       "score": 92
@@ -1460,370 +1460,370 @@
       "score": 91
     },
     {
-      "id": "movie-EN-6817542115-12",
+      "id": "movie-EN-1585877256-12",
       "c": "EN",
       "cat": "movie",
-      "title": "The Social Reckoning",
+      "title": "Dune",
       "plat": "Netflix",
       "time": "95m",
       "score": 90
     },
     {
-      "id": "movie-EN-1585877256-13",
+      "id": "movie-EN-6783728243-13",
       "c": "EN",
       "cat": "movie",
-      "title": "Dune",
+      "title": "The Invite",
       "plat": "Disney+",
       "time": "118m",
       "score": 90
     },
     {
-      "id": "movie-EN-6827353295-14",
+      "id": "movie-EN-1219320615-14",
       "c": "EN",
       "cat": "movie",
-      "title": "Wicker",
+      "title": "Ghost In the Shell (25th Anniversary Edition)",
       "plat": "Prime Video",
       "time": "135m",
       "score": 89
     },
     {
-      "id": "movie-EN-6792001121-15",
+      "id": "movie-EN-1817250319-15",
       "c": "EN",
       "cat": "movie",
-      "title": "Pressure",
+      "title": "Ballerina: From the World of John Wick",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 88
     },
     {
-      "id": "movie-EN-1896707964-16",
+      "id": "movie-EN-6827353295-16",
       "c": "EN",
       "cat": "movie",
-      "title": "Tuner",
+      "title": "Wicker",
       "plat": "Netflix",
       "time": "118m",
       "score": 87
     },
     {
-      "id": "movie-EN-314918278-17",
+      "id": "movie-EN-6792001121-17",
       "c": "EN",
       "cat": "movie",
-      "title": "Harry Potter and the Philosopher's Stone",
+      "title": "Pressure",
       "plat": "Disney+",
       "time": "135m",
       "score": 86
     },
     {
-      "id": "movie-EN-434807033-18",
+      "id": "movie-EN-6834037085-18",
       "c": "EN",
       "cat": "movie",
-      "title": "The Outlaw Josey Wales",
+      "title": "Digger",
       "plat": "Prime Video",
       "time": "95m",
       "score": 86
     },
     {
-      "id": "movie-EN-6823145384-19",
+      "id": "movie-EN-6829083192-19",
       "c": "EN",
       "cat": "movie",
-      "title": "Wildwood",
+      "title": "The Uprising",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 85
     },
     {
-      "id": "movie-EN-6817876384-20",
+      "id": "movie-EN-314918278-20",
       "c": "EN",
       "cat": "movie",
-      "title": "Primetime",
+      "title": "Harry Potter and the Philosopher's Stone",
       "plat": "Netflix",
       "time": "135m",
       "score": 84
     },
     {
-      "id": "movie-EN-6781878568-21",
+      "id": "movie-EN-6817876384-21",
       "c": "EN",
       "cat": "movie",
-      "title": "Minions & Monsters",
+      "title": "Primetime",
       "plat": "Disney+",
       "time": "95m",
       "score": 83
     },
     {
-      "id": "movie-EN-279249597-22",
+      "id": "movie-EN-1715087295-22",
       "c": "EN",
       "cat": "movie",
-      "title": "Heartbreak Ridge",
+      "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
       "plat": "Prime Video",
       "time": "118m",
       "score": 82
     },
     {
-      "id": "movie-EN-206329718-23",
+      "id": "movie-EN-6824968363-23",
       "c": "EN",
       "cat": "movie",
-      "title": "The Muppet Christmas Carol",
+      "title": "How to Rob a Bank",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 82
     },
     {
-      "id": "movie-EN-1886872394-24",
+      "id": "movie-EN-1896707964-24",
       "c": "EN",
       "cat": "movie",
-      "title": "The Super Mario Galaxy Movie",
+      "title": "Tuner",
       "plat": "Netflix",
       "time": "95m",
       "score": 81
     },
     {
-      "id": "movie-EN-270092210-25",
+      "id": "movie-EN-434807033-25",
       "c": "EN",
       "cat": "movie",
-      "title": "Escape from Alcatraz",
+      "title": "The Outlaw Josey Wales",
       "plat": "Disney+",
       "time": "118m",
       "score": 80
     },
     {
-      "id": "movie-EN-572877870-26",
+      "id": "movie-EN-6781878568-26",
       "c": "EN",
       "cat": "movie",
-      "title": "National Lampoon's Christmas Vacation",
+      "title": "Minions & Monsters",
       "plat": "Prime Video",
       "time": "135m",
       "score": 79
     },
     {
-      "id": "movie-EN-6799248851-27",
+      "id": "movie-EN-922628991-27",
       "c": "EN",
       "cat": "movie",
-      "title": "Hope",
+      "title": "Fury",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 78
     },
     {
-      "id": "movie-EN-1715087295-28",
+      "id": "movie-EN-1880810604-28",
       "c": "EN",
       "cat": "movie",
-      "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+      "title": "Project Hail Mary",
       "plat": "Netflix",
       "time": "118m",
       "score": 78
     },
     {
-      "id": "movie-EN-6820783850-29",
+      "id": "movie-EN-6838445102-29",
       "c": "EN",
       "cat": "movie",
-      "title": "Clayface",
+      "title": "Fjord",
       "plat": "Disney+",
       "time": "135m",
       "score": 77
     },
     {
-      "id": "movie-EN-1817250319-30",
+      "id": "movie-EN-6820783850-30",
       "c": "EN",
       "cat": "movie",
-      "title": "Ballerina: From the World of John Wick",
+      "title": "Clayface",
       "plat": "Prime Video",
       "time": "95m",
       "score": 76
     },
     {
-      "id": "movie-EN-1851063732-31",
+      "id": "movie-EN-279249597-31",
       "c": "EN",
       "cat": "movie",
-      "title": "Wicked: For Good",
+      "title": "Heartbreak Ridge",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 75
     },
     {
-      "id": "movie-EN-1880810604-32",
+      "id": "movie-EN-6823145384-32",
       "c": "EN",
       "cat": "movie",
-      "title": "Project Hail Mary",
+      "title": "Wildwood",
       "plat": "Netflix",
       "time": "135m",
       "score": 74
     },
     {
-      "id": "movie-EN-1721086047-33",
+      "id": "movie-EN-1315255745-33",
       "c": "EN",
       "cat": "movie",
-      "title": "The Holdovers",
+      "title": "Jumanji: Welcome to the Jungle",
       "plat": "Disney+",
       "time": "95m",
       "score": 74
     },
     {
-      "id": "movie-EN-1315255745-34",
+      "id": "movie-EN-1886872394-34",
       "c": "EN",
       "cat": "movie",
-      "title": "Jumanji: Welcome to the Jungle",
+      "title": "The Super Mario Galaxy Movie",
       "plat": "Prime Video",
       "time": "118m",
       "score": 73
     },
     {
-      "id": "movie-EN-1488964698-35",
+      "id": "movie-EN-1851063732-35",
       "c": "EN",
       "cat": "movie",
-      "title": "Jumanji: The Next Level",
+      "title": "Wicked: For Good",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 72
     },
     {
-      "id": "movie-EN-270778212-36",
+      "id": "movie-EN-6799248851-36",
       "c": "EN",
       "cat": "movie",
-      "title": "The Good, the Bad and the Ugly",
+      "title": "Hope",
       "plat": "Netflix",
       "time": "95m",
       "score": 71
     },
     {
-      "id": "movie-EN-1896873728-37",
+      "id": "movie-EN-460368162-37",
       "c": "EN",
       "cat": "movie",
-      "title": "Backrooms",
+      "title": "Tucker & Dale vs. Evil",
       "plat": "Disney+",
       "time": "118m",
       "score": 70
     },
     {
-      "id": "movie-EN-6829083192-38",
+      "id": "movie-EN-6810276404-38",
       "c": "EN",
       "cat": "movie",
-      "title": "The Uprising",
+      "title": "Sense and Sensibility (2026)",
       "plat": "Prime Video",
       "time": "135m",
       "score": 70
     },
     {
-      "id": "movie-EN-6818669731-39",
+      "id": "movie-EN-604012296-39",
       "c": "EN",
       "cat": "movie",
-      "title": "Street Fighter",
+      "title": "Hot Fuzz",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 69
     },
     {
-      "id": "movie-EN-285825306-40",
+      "id": "movie-EN-1488964698-40",
       "c": "EN",
       "cat": "movie",
-      "title": "Harry Potter and the Prisoner of Azkaban",
+      "title": "Jumanji: The Next Level",
       "plat": "Netflix",
       "time": "118m",
       "score": 68
     },
     {
-      "id": "movie-EN-211846663-41",
+      "id": "movie-EN-1896873728-41",
       "c": "EN",
       "cat": "movie",
-      "title": "The Italian Job (1969)",
+      "title": "Backrooms",
       "plat": "Disney+",
       "time": "135m",
       "score": 67
     },
     {
-      "id": "movie-EN-297250466-42",
+      "id": "movie-EN-6812750172-42",
       "c": "EN",
       "cat": "movie",
-      "title": "It's a Wonderful Life",
+      "title": "Normal",
       "plat": "Prime Video",
       "time": "95m",
       "score": 66
     },
     {
-      "id": "movie-EN-272931585-43",
+      "id": "movie-EN-285825306-43",
       "c": "EN",
       "cat": "movie",
-      "title": "Harry Potter and the Chamber of Secrets",
+      "title": "Harry Potter and the Prisoner of Azkaban",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 66
     },
     {
-      "id": "movie-EN-6812750172-44",
+      "id": "movie-EN-270092210-44",
       "c": "EN",
       "cat": "movie",
-      "title": "Normal",
+      "title": "Escape from Alcatraz",
       "plat": "Netflix",
       "time": "135m",
       "score": 65
     },
     {
-      "id": "movie-EN-1219320615-45",
+      "id": "movie-EN-6818669731-45",
       "c": "EN",
       "cat": "movie",
-      "title": "Ghost In the Shell (25th Anniversary Edition)",
+      "title": "Street Fighter",
       "plat": "Disney+",
       "time": "95m",
       "score": 64
     },
     {
-      "id": "movie-EN-553389257-46",
+      "id": "movie-EN-280338635-46",
       "c": "EN",
       "cat": "movie",
-      "title": "In the Line of Fire",
+      "title": "The Big Lebowski",
       "plat": "Prime Video",
       "time": "118m",
       "score": 63
     },
     {
-      "id": "movie-EN-1656146669-47",
+      "id": "movie-EN-272931585-47",
       "c": "EN",
       "cat": "movie",
-      "title": "Violent Night",
+      "title": "Harry Potter and the Chamber of Secrets",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 62
     },
     {
-      "id": "movie-EN-601284107-48",
+      "id": "movie-EN-6829913311-48",
       "c": "EN",
       "cat": "movie",
-      "title": "Gremlins",
+      "title": "Prima Facie",
       "plat": "Netflix",
       "time": "95m",
       "score": 62
     },
     {
-      "id": "movie-EN-1852212618-49",
+      "id": "movie-EN-263687870-49",
       "c": "EN",
       "cat": "movie",
-      "title": "Dogma",
+      "title": "Short Circuit 2",
       "plat": "Disney+",
       "time": "118m",
       "score": 61
     },
     {
-      "id": "movie-GL-6821732138-0",
+      "id": "movie-GL-6833116258-0",
       "c": "GL",
       "cat": "movie",
-      "title": "The Odyssey (2026)",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "plat": "Netflix",
       "time": "95m",
       "score": 100
     },
     {
-      "id": "movie-GL-6793590242-1",
+      "id": "movie-GL-6821732138-1",
       "c": "GL",
       "cat": "movie",
-      "title": "Spider-Man: Brand New Day",
+      "title": "The Odyssey (2026)",
       "plat": "Disney+",
       "time": "118m",
       "score": 99
     },
     {
-      "id": "movie-GL-6828031084-2",
+      "id": "movie-GL-6793590242-2",
       "c": "GL",
       "cat": "movie",
-      "title": "I Play Rocky",
+      "title": "Spider-Man: Brand New Day",
       "plat": "Prime Video",
       "time": "135m",
       "score": 98
@@ -1838,19 +1838,19 @@
       "score": 98
     },
     {
-      "id": "movie-GL-6828530304-4",
+      "id": "movie-GL-6828031084-4",
       "c": "GL",
       "cat": "movie",
-      "title": "Ghost Soldier",
+      "title": "I Play Rocky",
       "plat": "Netflix",
       "time": "118m",
       "score": 97
     },
     {
-      "id": "movie-GL-6833116258-5",
+      "id": "movie-GL-6828530304-5",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Ghost Soldier",
       "plat": "Disney+",
       "time": "135m",
       "score": 96
@@ -1874,55 +1874,55 @@
       "score": 94
     },
     {
-      "id": "movie-GL-273937379-8",
+      "id": "movie-GL-1725365997-8",
       "c": "GL",
       "cat": "movie",
-      "title": "Unforgiven",
+      "title": "Dune: Part Two",
       "plat": "Netflix",
       "time": "135m",
       "score": 94
     },
     {
-      "id": "movie-GL-1725365997-9",
+      "id": "movie-GL-273937379-9",
       "c": "GL",
       "cat": "movie",
-      "title": "Dune: Part Two",
+      "title": "Unforgiven",
       "plat": "Disney+",
       "time": "95m",
       "score": 93
     },
     {
-      "id": "movie-GL-6822472796-10",
+      "id": "movie-GL-6817876384-10",
       "c": "GL",
       "cat": "movie",
-      "title": "Paper Tiger",
+      "title": "Primetime",
       "plat": "Prime Video",
       "time": "118m",
       "score": 92
     },
     {
-      "id": "movie-GL-6819998893-11",
+      "id": "movie-GL-6822472796-11",
       "c": "GL",
       "cat": "movie",
-      "title": "Wildwood",
+      "title": "Paper Tiger",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 91
     },
     {
-      "id": "movie-GL-6837132178-12",
+      "id": "movie-GL-6819998893-12",
       "c": "GL",
       "cat": "movie",
-      "title": "The Only Living Pickpocket in New York",
+      "title": "Wildwood",
       "plat": "Netflix",
       "time": "95m",
       "score": 90
     },
     {
-      "id": "movie-GL-6808370288-13",
+      "id": "movie-GL-6837132178-13",
       "c": "GL",
       "cat": "movie",
-      "title": "Heart of the Beast",
+      "title": "The Only Living Pickpocket in New York",
       "plat": "Disney+",
       "time": "118m",
       "score": 90
@@ -1937,208 +1937,208 @@
       "score": 89
     },
     {
-      "id": "movie-GL-6817876384-15",
+      "id": "movie-GL-1715087295-15",
       "c": "GL",
       "cat": "movie",
-      "title": "Primetime",
+      "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 88
     },
     {
-      "id": "movie-GL-6818669720-16",
+      "id": "movie-GL-6808370288-16",
       "c": "GL",
       "cat": "movie",
-      "title": "Street Fighter",
+      "title": "Heart of the Beast",
       "plat": "Netflix",
       "time": "118m",
       "score": 87
     },
     {
-      "id": "movie-GL-523502254-17",
+      "id": "movie-GL-6818669720-17",
       "c": "GL",
       "cat": "movie",
-      "title": "Gran Torino",
+      "title": "Street Fighter",
       "plat": "Disney+",
       "time": "135m",
       "score": 86
     },
     {
-      "id": "movie-GL-1715087295-18",
+      "id": "movie-GL-6817481148-18",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+      "title": "Wicker",
       "plat": "Prime Video",
       "time": "95m",
       "score": 86
     },
     {
-      "id": "movie-GL-6817481148-19",
+      "id": "movie-GL-521035514-19",
       "c": "GL",
       "cat": "movie",
-      "title": "Wicker",
+      "title": "The Hunger Games",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 85
     },
     {
-      "id": "movie-GL-286621192-20",
+      "id": "movie-GL-6823693602-20",
       "c": "GL",
       "cat": "movie",
-      "title": "Dr. Seuss' How the Grinch Stole Christmas",
+      "title": "The Cat In the Hat",
       "plat": "Netflix",
       "time": "135m",
       "score": 84
     },
     {
-      "id": "movie-GL-6823693602-21",
+      "id": "movie-GL-6834037085-21",
       "c": "GL",
       "cat": "movie",
-      "title": "The Cat In the Hat",
+      "title": "Digger",
       "plat": "Disney+",
       "time": "95m",
       "score": 83
     },
     {
-      "id": "movie-GL-521035514-22",
+      "id": "movie-GL-6833736107-22",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games",
+      "title": "Focker In-Law",
       "plat": "Prime Video",
       "time": "118m",
       "score": 82
     },
     {
-      "id": "movie-GL-741296001-23",
+      "id": "movie-GL-523502254-23",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games: Catching Fire",
+      "title": "Gran Torino",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 82
     },
     {
-      "id": "movie-GL-6831299853-24",
+      "id": "movie-GL-741296001-24",
       "c": "GL",
       "cat": "movie",
-      "title": "Jimmy",
+      "title": "The Hunger Games: Catching Fire",
       "plat": "Netflix",
       "time": "95m",
       "score": 81
     },
     {
-      "id": "movie-GL-6820783850-25",
+      "id": "movie-GL-1880810604-25",
       "c": "GL",
       "cat": "movie",
-      "title": "Clayface",
+      "title": "Project Hail Mary",
       "plat": "Disney+",
       "time": "118m",
       "score": 80
     },
     {
-      "id": "movie-GL-6817052242-26",
+      "id": "movie-GL-1055440915-26",
       "c": "GL",
       "cat": "movie",
-      "title": "Other Mommy",
+      "title": "The Hunger Games: Mockingjay - Part 2",
       "plat": "Prime Video",
       "time": "135m",
       "score": 79
     },
     {
-      "id": "movie-GL-1880810604-27",
+      "id": "movie-GL-938538816-27",
       "c": "GL",
       "cat": "movie",
-      "title": "Project Hail Mary",
+      "title": "The Hunger Games: Mockingjay - Part 1",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 78
     },
     {
-      "id": "movie-GL-938538816-28",
+      "id": "movie-GL-6820783850-28",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games: Mockingjay - Part 1",
+      "title": "Clayface",
       "plat": "Netflix",
       "time": "118m",
       "score": 78
     },
     {
-      "id": "movie-GL-1055440915-29",
+      "id": "movie-GL-6818671497-29",
       "c": "GL",
       "cat": "movie",
-      "title": "The Hunger Games: Mockingjay - Part 2",
+      "title": "Ebenezer",
       "plat": "Disney+",
       "time": "135m",
       "score": 77
     },
     {
-      "id": "movie-GL-6817542115-30",
+      "id": "movie-GL-6817052242-30",
       "c": "GL",
       "cat": "movie",
-      "title": "The Social Reckoning",
+      "title": "Other Mommy",
       "plat": "Prime Video",
       "time": "95m",
       "score": 76
     },
     {
-      "id": "movie-GL-344796733-31",
+      "id": "movie-GL-6817542115-31",
       "c": "GL",
       "cat": "movie",
-      "title": "Home Alone",
+      "title": "The Social Reckoning",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 75
     },
     {
-      "id": "movie-GL-6799165508-32",
+      "id": "movie-GL-6831299853-32",
       "c": "GL",
       "cat": "movie",
-      "title": "Buddy",
+      "title": "Jimmy",
       "plat": "Netflix",
       "time": "135m",
       "score": 74
     },
     {
-      "id": "movie-GL-581019360-33",
+      "id": "movie-GL-6799165508-33",
       "c": "GL",
       "cat": "movie",
-      "title": "Home Alone 2: Lost In New York",
+      "title": "Buddy",
       "plat": "Disney+",
       "time": "95m",
       "score": 74
     },
     {
-      "id": "movie-GL-270778212-34",
+      "id": "movie-GL-298048384-34",
       "c": "GL",
       "cat": "movie",
-      "title": "The Good, the Bad and the Ugly",
+      "title": "When Harry Met Sally",
       "plat": "Prime Video",
       "time": "118m",
       "score": 73
     },
     {
-      "id": "movie-GL-6824968363-35",
+      "id": "movie-GL-286621192-35",
       "c": "GL",
       "cat": "movie",
-      "title": "How to Rob a Bank",
+      "title": "Dr. Seuss' How the Grinch Stole Christmas",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 72
     },
     {
-      "id": "movie-GL-6817068146-36",
+      "id": "movie-GL-6812502198-36",
       "c": "GL",
       "cat": "movie",
-      "title": "Drummer Boy",
+      "title": "The History of Concrete",
       "plat": "Netflix",
       "time": "95m",
       "score": 71
     },
     {
-      "id": "movie-GL-298048384-37",
+      "id": "movie-GL-270778212-37",
       "c": "GL",
       "cat": "movie",
-      "title": "When Harry Met Sally",
+      "title": "The Good, the Bad and the Ugly",
       "plat": "Disney+",
       "time": "118m",
       "score": 70
@@ -2153,91 +2153,91 @@
       "score": 70
     },
     {
-      "id": "movie-GL-1713434224-39",
+      "id": "movie-GL-6824968363-39",
       "c": "GL",
       "cat": "movie",
-      "title": "The Holdovers",
+      "title": "How to Rob a Bank",
       "plat": "Apple TV+",
       "time": "95m",
       "score": 69
     },
     {
-      "id": "movie-GL-1440401528-40",
+      "id": "movie-GL-271469503-40",
       "c": "GL",
       "cat": "movie",
-      "title": "Illumination Presents: Dr. Seuss' The Grinch",
+      "title": "Harry Potter and the Sorcerer's Stone",
       "plat": "Netflix",
       "time": "118m",
       "score": 68
     },
     {
-      "id": "movie-GL-1895068395-41",
+      "id": "movie-GL-272819260-41",
       "c": "GL",
       "cat": "movie",
-      "title": "Michael",
+      "title": "Eyes Wide Shut",
       "plat": "Disney+",
       "time": "135m",
       "score": 67
     },
     {
-      "id": "movie-GL-272819260-42",
+      "id": "movie-GL-1179249419-42",
       "c": "GL",
       "cat": "movie",
-      "title": "Eyes Wide Shut",
+      "title": "La La Land",
       "plat": "Prime Video",
       "time": "95m",
       "score": 66
     },
     {
-      "id": "movie-GL-271469503-43",
+      "id": "movie-GL-313929027-43",
       "c": "GL",
       "cat": "movie",
-      "title": "Harry Potter and the Sorcerer's Stone",
+      "title": "Pride & Prejudice (2005)",
       "plat": "Apple TV+",
       "time": "118m",
       "score": 66
     },
     {
-      "id": "movie-GL-6812502198-44",
+      "id": "movie-GL-333325378-44",
       "c": "GL",
       "cat": "movie",
-      "title": "The History of Concrete",
+      "title": "Inglourious Basterds",
       "plat": "Netflix",
       "time": "135m",
       "score": 65
     },
     {
-      "id": "movie-GL-6831481164-45",
+      "id": "movie-GL-1895068395-45",
       "c": "GL",
       "cat": "movie",
-      "title": "Whalefall",
+      "title": "Michael",
       "plat": "Disney+",
       "time": "95m",
       "score": 64
     },
     {
-      "id": "movie-GL-434807033-46",
+      "id": "movie-GL-344796733-46",
       "c": "GL",
       "cat": "movie",
-      "title": "The Outlaw Josey Wales",
+      "title": "Home Alone",
       "plat": "Prime Video",
       "time": "118m",
       "score": 63
     },
     {
-      "id": "movie-GL-333325378-47",
+      "id": "movie-GL-6842096476-47",
       "c": "GL",
       "cat": "movie",
-      "title": "Inglourious Basterds",
+      "title": "Killing Castro",
       "plat": "Apple TV+",
       "time": "135m",
       "score": 62
     },
     {
-      "id": "movie-GL-1592867461-48",
+      "id": "movie-GL-434807033-48",
       "c": "GL",
       "cat": "movie",
-      "title": "Rudolph the Red-Nosed Reindeer",
+      "title": "The Outlaw Josey Wales",
       "plat": "Netflix",
       "time": "95m",
       "score": 62
@@ -2378,139 +2378,139 @@
       "score": 74
     },
     {
-      "id": "series-IT-73-14",
-      "c": "IT",
-      "cat": "series",
-      "title": "The Walking Dead",
-      "plat": "Prime Video",
-      "time": "62m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-IT-81-15",
+      "id": "series-IT-81-14",
       "c": "IT",
       "cat": "series",
       "title": "Criminal Minds",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "59m/ep",
       "score": 75
     },
     {
-      "id": "series-IT-82-16",
+      "id": "series-IT-82-15",
       "c": "IT",
       "cat": "series",
       "title": "Game of Thrones",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "61m/ep",
       "score": 82
     },
     {
-      "id": "series-IT-83-17",
+      "id": "series-IT-83-16",
       "c": "IT",
       "cat": "series",
       "title": "The Simpsons",
-      "plat": "Disney+",
-      "time": "30m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-IT-84-18",
-      "c": "IT",
-      "cat": "series",
-      "title": "Family Guy",
-      "plat": "Prime Video",
-      "time": "30m/ep",
-      "score": 69
-    },
-    {
-      "id": "series-IT-98-19",
-      "c": "IT",
-      "cat": "series",
-      "title": "Scandal",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 71
-    },
-    {
-      "id": "series-IT-100-20",
-      "c": "IT",
-      "cat": "series",
-      "title": "Blue Bloods",
       "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-IT-103-21",
-      "c": "IT",
-      "cat": "series",
-      "title": "Law & Order: Special Victims Unit",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-IT-107-22",
-      "c": "IT",
-      "cat": "series",
-      "title": "Bob's Burgers",
-      "plat": "Prime Video",
-      "time": "30m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-IT-112-23",
-      "c": "IT",
-      "cat": "series",
-      "title": "South Park",
-      "plat": "Apple TV+",
       "time": "30m/ep",
       "score": 75
     },
     {
-      "id": "series-IT-114-24",
+      "id": "series-IT-84-17",
       "c": "IT",
       "cat": "series",
-      "title": "Survivor",
-      "plat": "Netflix",
-      "time": "68m/ep",
-      "score": 66
+      "title": "Family Guy",
+      "plat": "Disney+",
+      "time": "30m/ep",
+      "score": 69
     },
     {
-      "id": "series-IT-116-25",
+      "id": "series-IT-98-18",
       "c": "IT",
       "cat": "series",
-      "title": "The Mentalist",
-      "plat": "Disney+",
+      "title": "Scandal",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 71
+    },
+    {
+      "id": "series-IT-100-19",
+      "c": "IT",
+      "cat": "series",
+      "title": "Blue Bloods",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 74
     },
     {
-      "id": "series-IT-118-26",
+      "id": "series-IT-103-20",
+      "c": "IT",
+      "cat": "series",
+      "title": "Law & Order: Special Victims Unit",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 72
+    },
+    {
+      "id": "series-IT-107-21",
+      "c": "IT",
+      "cat": "series",
+      "title": "Bob's Burgers",
+      "plat": "Disney+",
+      "time": "30m/ep",
+      "score": 72
+    },
+    {
+      "id": "series-IT-112-22",
+      "c": "IT",
+      "cat": "series",
+      "title": "South Park",
+      "plat": "Prime Video",
+      "time": "30m/ep",
+      "score": 76
+    },
+    {
+      "id": "series-IT-114-23",
+      "c": "IT",
+      "cat": "series",
+      "title": "Survivor",
+      "plat": "Apple TV+",
+      "time": "68m/ep",
+      "score": 66
+    },
+    {
+      "id": "series-IT-116-24",
+      "c": "IT",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 74
+    },
+    {
+      "id": "series-IT-118-25",
       "c": "IT",
       "cat": "series",
       "title": "House",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 79
     },
     {
-      "id": "series-IT-158-27",
+      "id": "series-IT-158-26",
       "c": "IT",
       "cat": "series",
       "title": "Fringe",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "61m/ep",
       "score": 78
     },
     {
-      "id": "series-IT-161-28",
+      "id": "series-IT-161-27",
       "c": "IT",
       "cat": "series",
       "title": "Dexter",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 76
+    },
+    {
+      "id": "series-IT-167-28",
+      "c": "IT",
+      "cat": "series",
+      "title": "24",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 74
     },
     {
       "id": "series-IT-169-29",
@@ -2594,112 +2594,112 @@
       "score": 72
     },
     {
-      "id": "series-IT-9-38",
-      "c": "IT",
-      "cat": "series",
-      "title": "Revenge",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 68
-    },
-    {
-      "id": "series-IT-10-39",
+      "id": "series-IT-10-38",
       "c": "IT",
       "cat": "series",
       "title": "Grimm",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 74
     },
     {
-      "id": "series-IT-14-40",
-      "c": "IT",
-      "cat": "series",
-      "title": "Continuum",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-IT-15-41",
+      "id": "series-IT-15-39",
       "c": "IT",
       "cat": "series",
       "title": "Constantine",
-      "plat": "Disney+",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 65
     },
     {
-      "id": "series-IT-16-42",
+      "id": "series-IT-16-40",
       "c": "IT",
       "cat": "series",
       "title": "Penny Dreadful",
-      "plat": "Prime Video",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-IT-18-43",
+      "id": "series-IT-18-41",
       "c": "IT",
       "cat": "series",
       "title": "The Amazing Race",
-      "plat": "Apple TV+",
+      "plat": "Disney+",
       "time": "65m/ep",
       "score": 60
     },
     {
-      "id": "series-IT-21-44",
-      "c": "IT",
-      "cat": "series",
-      "title": "The Last Ship",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 65
-    },
-    {
-      "id": "series-IT-22-45",
+      "id": "series-IT-22-42",
       "c": "IT",
       "cat": "series",
       "title": "True Blood",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 68
-    },
-    {
-      "id": "series-IT-29-46",
-      "c": "IT",
-      "cat": "series",
-      "title": "Vikings",
       "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 75
-    },
-    {
-      "id": "series-IT-31-47",
-      "c": "IT",
-      "cat": "series",
-      "title": "Marvel's Agents of S.H.I.E.L.D.",
-      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 69
     },
     {
-      "id": "series-IT-34-48",
+      "id": "series-IT-29-43",
+      "c": "IT",
+      "cat": "series",
+      "title": "Vikings",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 75
+    },
+    {
+      "id": "series-IT-31-44",
+      "c": "IT",
+      "cat": "series",
+      "title": "Marvel's Agents of S.H.I.E.L.D.",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 69
+    },
+    {
+      "id": "series-IT-34-45",
       "c": "IT",
       "cat": "series",
       "title": "Helix",
-      "plat": "Netflix",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 60
     },
     {
-      "id": "series-IT-35-49",
+      "id": "series-IT-35-46",
       "c": "IT",
       "cat": "series",
       "title": "The Killing",
-      "plat": "Disney+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 71
+    },
+    {
+      "id": "series-IT-40-47",
+      "c": "IT",
+      "cat": "series",
+      "title": "Death Note",
+      "plat": "Apple TV+",
+      "time": "30m/ep",
+      "score": 77
+    },
+    {
+      "id": "series-IT-42-48",
+      "c": "IT",
+      "cat": "series",
+      "title": "Sleepy Hollow",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 64
+    },
+    {
+      "id": "series-IT-43-49",
+      "c": "IT",
+      "cat": "series",
+      "title": "Outlander",
+      "plat": "Disney+",
+      "time": "61m/ep",
+      "score": 68
     },
     {
       "id": "series-FR-65-0",
@@ -2738,139 +2738,139 @@
       "score": 76
     },
     {
-      "id": "series-FR-73-4",
-      "c": "FR",
-      "cat": "series",
-      "title": "The Walking Dead",
-      "plat": "Netflix",
-      "time": "62m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-FR-81-5",
+      "id": "series-FR-81-4",
       "c": "FR",
       "cat": "series",
       "title": "Criminal Minds",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "59m/ep",
       "score": 76
     },
     {
-      "id": "series-FR-82-6",
+      "id": "series-FR-82-5",
       "c": "FR",
       "cat": "series",
       "title": "Game of Thrones",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "61m/ep",
       "score": 84
     },
     {
-      "id": "series-FR-83-7",
+      "id": "series-FR-83-6",
       "c": "FR",
       "cat": "series",
       "title": "The Simpsons",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "30m/ep",
       "score": 76
     },
     {
-      "id": "series-FR-84-8",
+      "id": "series-FR-84-7",
       "c": "FR",
       "cat": "series",
       "title": "Family Guy",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "30m/ep",
       "score": 70
     },
     {
-      "id": "series-FR-98-9",
+      "id": "series-FR-98-8",
       "c": "FR",
       "cat": "series",
       "title": "Scandal",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 73
     },
     {
-      "id": "series-FR-100-10",
+      "id": "series-FR-100-9",
       "c": "FR",
       "cat": "series",
       "title": "Blue Bloods",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 75
-    },
-    {
-      "id": "series-FR-103-11",
-      "c": "FR",
-      "cat": "series",
-      "title": "Law & Order: Special Victims Unit",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-FR-107-12",
-      "c": "FR",
-      "cat": "series",
-      "title": "Bob's Burgers",
-      "plat": "Netflix",
-      "time": "30m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-FR-112-13",
-      "c": "FR",
-      "cat": "series",
-      "title": "South Park",
       "plat": "Disney+",
-      "time": "30m/ep",
-      "score": 77
-    },
-    {
-      "id": "series-FR-114-14",
-      "c": "FR",
-      "cat": "series",
-      "title": "Survivor",
-      "plat": "Prime Video",
-      "time": "68m/ep",
-      "score": 67
-    },
-    {
-      "id": "series-FR-116-15",
-      "c": "FR",
-      "cat": "series",
-      "title": "The Mentalist",
-      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 76
     },
     {
-      "id": "series-FR-118-16",
+      "id": "series-FR-103-10",
+      "c": "FR",
+      "cat": "series",
+      "title": "Law & Order: Special Victims Unit",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 74
+    },
+    {
+      "id": "series-FR-107-11",
+      "c": "FR",
+      "cat": "series",
+      "title": "Bob's Burgers",
+      "plat": "Apple TV+",
+      "time": "30m/ep",
+      "score": 73
+    },
+    {
+      "id": "series-FR-112-12",
+      "c": "FR",
+      "cat": "series",
+      "title": "South Park",
+      "plat": "Netflix",
+      "time": "30m/ep",
+      "score": 77
+    },
+    {
+      "id": "series-FR-114-13",
+      "c": "FR",
+      "cat": "series",
+      "title": "Survivor",
+      "plat": "Disney+",
+      "time": "68m/ep",
+      "score": 67
+    },
+    {
+      "id": "series-FR-116-14",
+      "c": "FR",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 76
+    },
+    {
+      "id": "series-FR-118-15",
       "c": "FR",
       "cat": "series",
       "title": "House",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 80
     },
     {
-      "id": "series-FR-158-17",
+      "id": "series-FR-158-16",
       "c": "FR",
       "cat": "series",
       "title": "Fringe",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "61m/ep",
       "score": 79
     },
     {
-      "id": "series-FR-161-18",
+      "id": "series-FR-161-17",
       "c": "FR",
       "cat": "series",
       "title": "Dexter",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 77
+    },
+    {
+      "id": "series-FR-167-18",
+      "c": "FR",
+      "cat": "series",
+      "title": "24",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 75
     },
     {
       "id": "series-FR-169-19",
@@ -2954,178 +2954,142 @@
       "score": 74
     },
     {
-      "id": "series-FR-9-28",
-      "c": "FR",
-      "cat": "series",
-      "title": "Revenge",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-FR-10-29",
+      "id": "series-FR-10-28",
       "c": "FR",
       "cat": "series",
       "title": "Grimm",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 75
-    },
-    {
-      "id": "series-FR-14-30",
-      "c": "FR",
-      "cat": "series",
-      "title": "Continuum",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-FR-15-31",
-      "c": "FR",
-      "cat": "series",
-      "title": "Constantine",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 67
-    },
-    {
-      "id": "series-FR-16-32",
-      "c": "FR",
-      "cat": "series",
-      "title": "Penny Dreadful",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-FR-18-33",
-      "c": "FR",
-      "cat": "series",
-      "title": "The Amazing Race",
-      "plat": "Disney+",
-      "time": "65m/ep",
-      "score": 60
-    },
-    {
-      "id": "series-FR-21-34",
-      "c": "FR",
-      "cat": "series",
-      "title": "The Last Ship",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 66
-    },
-    {
-      "id": "series-FR-22-35",
-      "c": "FR",
-      "cat": "series",
-      "title": "True Blood",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-FR-29-36",
-      "c": "FR",
-      "cat": "series",
-      "title": "Vikings",
       "plat": "Netflix",
       "time": "60m/ep",
       "score": 76
     },
     {
-      "id": "series-FR-31-37",
+      "id": "series-FR-15-29",
       "c": "FR",
       "cat": "series",
-      "title": "Marvel's Agents of S.H.I.E.L.D.",
+      "title": "Constantine",
       "plat": "Disney+",
+      "time": "60m/ep",
+      "score": 67
+    },
+    {
+      "id": "series-FR-16-30",
+      "c": "FR",
+      "cat": "series",
+      "title": "Penny Dreadful",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 73
+    },
+    {
+      "id": "series-FR-18-31",
+      "c": "FR",
+      "cat": "series",
+      "title": "The Amazing Race",
+      "plat": "Apple TV+",
+      "time": "65m/ep",
+      "score": 60
+    },
+    {
+      "id": "series-FR-22-32",
+      "c": "FR",
+      "cat": "series",
+      "title": "True Blood",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 70
     },
     {
-      "id": "series-FR-34-38",
+      "id": "series-FR-29-33",
       "c": "FR",
       "cat": "series",
-      "title": "Helix",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 60
-    },
-    {
-      "id": "series-FR-35-39",
-      "c": "FR",
-      "cat": "series",
-      "title": "The Killing",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-FR-40-40",
-      "c": "FR",
-      "cat": "series",
-      "title": "Death Note",
-      "plat": "Netflix",
-      "time": "30m/ep",
-      "score": 78
-    },
-    {
-      "id": "series-FR-42-41",
-      "c": "FR",
-      "cat": "series",
-      "title": "Sleepy Hollow",
+      "title": "Vikings",
       "plat": "Disney+",
       "time": "60m/ep",
-      "score": 65
+      "score": 77
     },
     {
-      "id": "series-FR-43-42",
+      "id": "series-FR-31-34",
       "c": "FR",
       "cat": "series",
-      "title": "Outlander",
+      "title": "Marvel's Agents of S.H.I.E.L.D.",
       "plat": "Prime Video",
-      "time": "61m/ep",
-      "score": 69
-    },
-    {
-      "id": "series-FR-46-43",
-      "c": "FR",
-      "cat": "series",
-      "title": "Forever",
-      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 71
     },
     {
-      "id": "series-FR-49-44",
+      "id": "series-FR-34-35",
+      "c": "FR",
+      "cat": "series",
+      "title": "Helix",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 60
+    },
+    {
+      "id": "series-FR-35-36",
+      "c": "FR",
+      "cat": "series",
+      "title": "The Killing",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 72
+    },
+    {
+      "id": "series-FR-40-37",
+      "c": "FR",
+      "cat": "series",
+      "title": "Death Note",
+      "plat": "Disney+",
+      "time": "30m/ep",
+      "score": 78
+    },
+    {
+      "id": "series-FR-42-38",
+      "c": "FR",
+      "cat": "series",
+      "title": "Sleepy Hollow",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 66
+    },
+    {
+      "id": "series-FR-43-39",
+      "c": "FR",
+      "cat": "series",
+      "title": "Outlander",
+      "plat": "Apple TV+",
+      "time": "61m/ep",
+      "score": 69
+    },
+    {
+      "id": "series-FR-49-40",
       "c": "FR",
       "cat": "series",
       "title": "Brooklyn Nine-Nine",
       "plat": "Netflix",
       "time": "30m/ep",
-      "score": 69
+      "score": 70
     },
     {
-      "id": "series-FR-52-45",
+      "id": "series-FR-52-41",
       "c": "FR",
       "cat": "series",
       "title": "How to Get Away with Murder",
       "plat": "Disney+",
       "time": "60m/ep",
-      "score": 65
+      "score": 66
     },
     {
-      "id": "series-FR-58-46",
+      "id": "series-FR-58-42",
       "c": "FR",
       "cat": "series",
       "title": "New Girl",
       "plat": "Prime Video",
       "time": "30m/ep",
-      "score": 62
+      "score": 63
     },
     {
-      "id": "series-FR-61-47",
+      "id": "series-FR-61-43",
       "c": "FR",
       "cat": "series",
       "title": "Orphan Black",
@@ -3134,7 +3098,7 @@
       "score": 75
     },
     {
-      "id": "series-FR-62-48",
+      "id": "series-FR-62-44",
       "c": "FR",
       "cat": "series",
       "title": "The Originals",
@@ -3143,7 +3107,7 @@
       "score": 71
     },
     {
-      "id": "series-FR-63-49",
+      "id": "series-FR-63-45",
       "c": "FR",
       "cat": "series",
       "title": "The Vampire Diaries",
@@ -3152,85 +3116,121 @@
       "score": 68
     },
     {
-      "id": "series-ES-100-0",
-      "c": "ES",
+      "id": "series-FR-68-46",
+      "c": "FR",
       "cat": "series",
-      "title": "Blue Bloods",
-      "plat": "Netflix",
+      "title": "Castle",
+      "plat": "Prime Video",
       "time": "60m/ep",
-      "score": 77
+      "score": 71
     },
     {
-      "id": "series-ES-103-1",
+      "id": "series-FR-70-47",
+      "c": "FR",
+      "cat": "series",
+      "title": "The Voice",
+      "plat": "Apple TV+",
+      "time": "96m/ep",
+      "score": 60
+    },
+    {
+      "id": "series-FR-72-48",
+      "c": "FR",
+      "cat": "series",
+      "title": "NCIS: Los Angeles",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 68
+    },
+    {
+      "id": "series-FR-73-49",
+      "c": "FR",
+      "cat": "series",
+      "title": "The Walking Dead",
+      "plat": "Disney+",
+      "time": "62m/ep",
+      "score": 68
+    },
+    {
+      "id": "series-ES-103-0",
       "c": "ES",
       "cat": "series",
       "title": "Law & Order: Special Victims Unit",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 75
     },
     {
-      "id": "series-ES-107-2",
+      "id": "series-ES-107-1",
       "c": "ES",
       "cat": "series",
       "title": "Bob's Burgers",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "30m/ep",
       "score": 75
     },
     {
-      "id": "series-ES-112-3",
+      "id": "series-ES-112-2",
       "c": "ES",
       "cat": "series",
       "title": "South Park",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "30m/ep",
-      "score": 78
+      "score": 79
     },
     {
-      "id": "series-ES-114-4",
+      "id": "series-ES-114-3",
       "c": "ES",
       "cat": "series",
       "title": "Survivor",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "68m/ep",
       "score": 69
     },
     {
-      "id": "series-ES-116-5",
+      "id": "series-ES-116-4",
       "c": "ES",
       "cat": "series",
       "title": "The Mentalist",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 77
     },
     {
-      "id": "series-ES-118-6",
+      "id": "series-ES-118-5",
       "c": "ES",
       "cat": "series",
       "title": "House",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 82
     },
     {
-      "id": "series-ES-158-7",
+      "id": "series-ES-158-6",
       "c": "ES",
       "cat": "series",
       "title": "Fringe",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "61m/ep",
       "score": 81
     },
     {
-      "id": "series-ES-161-8",
+      "id": "series-ES-161-7",
       "c": "ES",
       "cat": "series",
       "title": "Dexter",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 79
+    },
+    {
+      "id": "series-ES-167-8",
+      "c": "ES",
+      "cat": "series",
+      "title": "24",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 77
     },
     {
       "id": "series-ES-169-9",
@@ -3314,205 +3314,169 @@
       "score": 75
     },
     {
-      "id": "series-ES-9-18",
-      "c": "ES",
-      "cat": "series",
-      "title": "Revenge",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 71
-    },
-    {
-      "id": "series-ES-10-19",
+      "id": "series-ES-10-18",
       "c": "ES",
       "cat": "series",
       "title": "Grimm",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 77
     },
     {
-      "id": "series-ES-14-20",
-      "c": "ES",
-      "cat": "series",
-      "title": "Continuum",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-ES-15-21",
+      "id": "series-ES-15-19",
       "c": "ES",
       "cat": "series",
       "title": "Constantine",
-      "plat": "Disney+",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 68
     },
     {
-      "id": "series-ES-16-22",
+      "id": "series-ES-16-20",
       "c": "ES",
       "cat": "series",
       "title": "Penny Dreadful",
-      "plat": "Prime Video",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 75
     },
     {
-      "id": "series-ES-18-23",
+      "id": "series-ES-18-21",
       "c": "ES",
       "cat": "series",
       "title": "The Amazing Race",
-      "plat": "Apple TV+",
+      "plat": "Disney+",
       "time": "65m/ep",
       "score": 61
     },
     {
-      "id": "series-ES-21-24",
-      "c": "ES",
-      "cat": "series",
-      "title": "The Last Ship",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 68
-    },
-    {
-      "id": "series-ES-22-25",
+      "id": "series-ES-22-22",
       "c": "ES",
       "cat": "series",
       "title": "True Blood",
-      "plat": "Disney+",
+      "plat": "Prime Video",
       "time": "60m/ep",
-      "score": 71
+      "score": 72
     },
     {
-      "id": "series-ES-29-26",
+      "id": "series-ES-29-23",
       "c": "ES",
       "cat": "series",
       "title": "Vikings",
-      "plat": "Prime Video",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 78
     },
     {
-      "id": "series-ES-31-27",
+      "id": "series-ES-31-24",
       "c": "ES",
       "cat": "series",
       "title": "Marvel's Agents of S.H.I.E.L.D.",
-      "plat": "Apple TV+",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-ES-34-28",
+      "id": "series-ES-34-25",
       "c": "ES",
       "cat": "series",
       "title": "Helix",
-      "plat": "Netflix",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 60
     },
     {
-      "id": "series-ES-35-29",
+      "id": "series-ES-35-26",
       "c": "ES",
       "cat": "series",
       "title": "The Killing",
-      "plat": "Disney+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 74
     },
     {
-      "id": "series-ES-40-30",
+      "id": "series-ES-40-27",
       "c": "ES",
       "cat": "series",
       "title": "Death Note",
-      "plat": "Prime Video",
+      "plat": "Apple TV+",
       "time": "30m/ep",
-      "score": 79
+      "score": 80
     },
     {
-      "id": "series-ES-42-31",
+      "id": "series-ES-42-28",
       "c": "ES",
       "cat": "series",
       "title": "Sleepy Hollow",
-      "plat": "Apple TV+",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 67
     },
     {
-      "id": "series-ES-43-32",
+      "id": "series-ES-43-29",
       "c": "ES",
       "cat": "series",
       "title": "Outlander",
-      "plat": "Netflix",
-      "time": "61m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-ES-46-33",
-      "c": "ES",
-      "cat": "series",
-      "title": "Forever",
       "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 72
+      "time": "61m/ep",
+      "score": 71
     },
     {
-      "id": "series-ES-49-34",
+      "id": "series-ES-49-30",
       "c": "ES",
       "cat": "series",
       "title": "Brooklyn Nine-Nine",
       "plat": "Prime Video",
       "time": "30m/ep",
-      "score": 71
+      "score": 72
     },
     {
-      "id": "series-ES-52-35",
+      "id": "series-ES-52-31",
       "c": "ES",
       "cat": "series",
       "title": "How to Get Away with Murder",
       "plat": "Apple TV+",
       "time": "60m/ep",
-      "score": 67
+      "score": 68
     },
     {
-      "id": "series-ES-58-36",
+      "id": "series-ES-58-32",
       "c": "ES",
       "cat": "series",
       "title": "New Girl",
       "plat": "Netflix",
       "time": "30m/ep",
-      "score": 64
+      "score": 65
     },
     {
-      "id": "series-ES-61-37",
+      "id": "series-ES-61-33",
       "c": "ES",
       "cat": "series",
       "title": "Orphan Black",
       "plat": "Disney+",
       "time": "60m/ep",
-      "score": 76
+      "score": 77
     },
     {
-      "id": "series-ES-62-38",
+      "id": "series-ES-62-34",
       "c": "ES",
       "cat": "series",
       "title": "The Originals",
       "plat": "Prime Video",
       "time": "60m/ep",
-      "score": 72
+      "score": 73
     },
     {
-      "id": "series-ES-63-39",
+      "id": "series-ES-63-35",
       "c": "ES",
       "cat": "series",
       "title": "The Vampire Diaries",
       "plat": "Apple TV+",
       "time": "60m/ep",
-      "score": 69
+      "score": 70
     },
     {
-      "id": "series-ES-68-40",
+      "id": "series-ES-68-36",
       "c": "ES",
       "cat": "series",
       "title": "Castle",
@@ -3521,7 +3485,7 @@
       "score": 72
     },
     {
-      "id": "series-ES-70-41",
+      "id": "series-ES-70-37",
       "c": "ES",
       "cat": "series",
       "title": "The Voice",
@@ -3530,7 +3494,7 @@
       "score": 60
     },
     {
-      "id": "series-ES-72-42",
+      "id": "series-ES-72-38",
       "c": "ES",
       "cat": "series",
       "title": "NCIS: Los Angeles",
@@ -3539,67 +3503,103 @@
       "score": 69
     },
     {
-      "id": "series-ES-76-43",
+      "id": "series-ES-73-39",
+      "c": "ES",
+      "cat": "series",
+      "title": "The Walking Dead",
+      "plat": "Apple TV+",
+      "time": "62m/ep",
+      "score": 69
+    },
+    {
+      "id": "series-ES-76-40",
       "c": "ES",
       "cat": "series",
       "title": "Sons of Anarchy",
-      "plat": "Apple TV+",
+      "plat": "Netflix",
       "time": "60m/ep",
-      "score": 72
+      "score": 73
     },
     {
-      "id": "series-ES-77-44",
+      "id": "series-ES-77-41",
       "c": "ES",
       "cat": "series",
       "title": "The Middle",
-      "plat": "Netflix",
+      "plat": "Disney+",
       "time": "30m/ep",
-      "score": 70
+      "score": 71
     },
     {
-      "id": "series-ES-80-45",
+      "id": "series-ES-80-42",
       "c": "ES",
       "cat": "series",
       "title": "Modern Family",
-      "plat": "Disney+",
+      "plat": "Prime Video",
       "time": "30m/ep",
-      "score": 67
+      "score": 68
     },
     {
-      "id": "series-ES-89-46",
+      "id": "series-ES-88-43",
+      "c": "ES",
+      "cat": "series",
+      "title": "Reign",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 66
+    },
+    {
+      "id": "series-ES-89-44",
       "c": "ES",
       "cat": "series",
       "title": "Unforgettable",
-      "plat": "Prime Video",
+      "plat": "Netflix",
       "time": "60m/ep",
-      "score": 64
+      "score": 65
     },
     {
-      "id": "series-ES-101-47",
+      "id": "series-ES-101-45",
       "c": "ES",
       "cat": "series",
       "title": "The Good Wife",
-      "plat": "Apple TV+",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 70
     },
     {
-      "id": "series-ES-102-48",
+      "id": "series-ES-102-46",
       "c": "ES",
       "cat": "series",
       "title": "Boardwalk Empire",
-      "plat": "Netflix",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-ES-106-49",
+      "id": "series-ES-106-47",
       "c": "ES",
       "cat": "series",
       "title": "Justified",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 76
+    },
+    {
+      "id": "series-ES-109-48",
+      "c": "ES",
+      "cat": "series",
+      "title": "CSI: Crime Scene Investigation",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 70
+    },
+    {
+      "id": "series-ES-111-49",
+      "c": "ES",
+      "cat": "series",
+      "title": "Once Upon a Time",
       "plat": "Disney+",
       "time": "60m/ep",
-      "score": 75
+      "score": 64
     },
     {
       "id": "series-EN-30-0",
@@ -3683,139 +3683,139 @@
       "score": 75
     },
     {
-      "id": "series-EN-73-9",
-      "c": "EN",
-      "cat": "series",
-      "title": "The Walking Dead",
-      "plat": "Disney+",
-      "time": "62m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-EN-81-10",
+      "id": "series-EN-81-9",
       "c": "EN",
       "cat": "series",
       "title": "Criminal Minds",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "59m/ep",
-      "score": 75
+      "score": 76
     },
     {
-      "id": "series-EN-82-11",
+      "id": "series-EN-82-10",
       "c": "EN",
       "cat": "series",
       "title": "Game of Thrones",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "61m/ep",
       "score": 83
     },
     {
-      "id": "series-EN-83-12",
+      "id": "series-EN-83-11",
       "c": "EN",
       "cat": "series",
       "title": "The Simpsons",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "30m/ep",
       "score": 75
     },
     {
-      "id": "series-EN-84-13",
+      "id": "series-EN-84-12",
       "c": "EN",
       "cat": "series",
       "title": "Family Guy",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "30m/ep",
       "score": 69
     },
     {
-      "id": "series-EN-98-14",
+      "id": "series-EN-98-13",
       "c": "EN",
       "cat": "series",
       "title": "Scandal",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-EN-100-15",
+      "id": "series-EN-100-14",
       "c": "EN",
       "cat": "series",
       "title": "Blue Bloods",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 75
     },
     {
-      "id": "series-EN-103-16",
+      "id": "series-EN-103-15",
       "c": "EN",
       "cat": "series",
       "title": "Law & Order: Special Victims Unit",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 73
     },
     {
-      "id": "series-EN-107-17",
+      "id": "series-EN-107-16",
       "c": "EN",
       "cat": "series",
       "title": "Bob's Burgers",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "30m/ep",
       "score": 73
     },
     {
-      "id": "series-EN-112-18",
+      "id": "series-EN-112-17",
       "c": "EN",
       "cat": "series",
       "title": "South Park",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "30m/ep",
       "score": 76
     },
     {
-      "id": "series-EN-114-19",
+      "id": "series-EN-114-18",
       "c": "EN",
       "cat": "series",
       "title": "Survivor",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "68m/ep",
       "score": 67
     },
     {
-      "id": "series-EN-116-20",
+      "id": "series-EN-116-19",
       "c": "EN",
       "cat": "series",
       "title": "The Mentalist",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 75
     },
     {
-      "id": "series-EN-118-21",
+      "id": "series-EN-118-20",
       "c": "EN",
       "cat": "series",
       "title": "House",
-      "plat": "Disney+",
+      "plat": "Netflix",
       "time": "60m/ep",
-      "score": 79
+      "score": 80
     },
     {
-      "id": "series-EN-158-22",
+      "id": "series-EN-158-21",
       "c": "EN",
       "cat": "series",
       "title": "Fringe",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "61m/ep",
-      "score": 78
+      "score": 79
     },
     {
-      "id": "series-EN-161-23",
+      "id": "series-EN-161-22",
       "c": "EN",
       "cat": "series",
       "title": "Dexter",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 77
+    },
+    {
+      "id": "series-EN-167-23",
+      "c": "EN",
+      "cat": "series",
+      "title": "24",
       "plat": "Apple TV+",
       "time": "60m/ep",
-      "score": 76
+      "score": 74
     },
     {
       "id": "series-EN-169-24",
@@ -3899,157 +3899,157 @@
       "score": 73
     },
     {
-      "id": "series-EN-9-33",
-      "c": "EN",
-      "cat": "series",
-      "title": "Revenge",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 69
-    },
-    {
-      "id": "series-EN-10-34",
+      "id": "series-EN-10-33",
       "c": "EN",
       "cat": "series",
       "title": "Grimm",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 75
     },
     {
-      "id": "series-EN-14-35",
-      "c": "EN",
-      "cat": "series",
-      "title": "Continuum",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 71
-    },
-    {
-      "id": "series-EN-15-36",
+      "id": "series-EN-15-34",
       "c": "EN",
       "cat": "series",
       "title": "Constantine",
-      "plat": "Netflix",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 66
     },
     {
-      "id": "series-EN-16-37",
+      "id": "series-EN-16-35",
       "c": "EN",
       "cat": "series",
       "title": "Penny Dreadful",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 73
+    },
+    {
+      "id": "series-EN-18-36",
+      "c": "EN",
+      "cat": "series",
+      "title": "The Amazing Race",
+      "plat": "Netflix",
+      "time": "65m/ep",
+      "score": 60
+    },
+    {
+      "id": "series-EN-22-37",
+      "c": "EN",
+      "cat": "series",
+      "title": "True Blood",
+      "plat": "Disney+",
+      "time": "60m/ep",
+      "score": 70
+    },
+    {
+      "id": "series-EN-29-38",
+      "c": "EN",
+      "cat": "series",
+      "title": "Vikings",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 76
+    },
+    {
+      "id": "series-EN-31-39",
+      "c": "EN",
+      "cat": "series",
+      "title": "Marvel's Agents of S.H.I.E.L.D.",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 70
+    },
+    {
+      "id": "series-EN-34-40",
+      "c": "EN",
+      "cat": "series",
+      "title": "Helix",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 60
+    },
+    {
+      "id": "series-EN-35-41",
+      "c": "EN",
+      "cat": "series",
+      "title": "The Killing",
       "plat": "Disney+",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-EN-18-38",
+      "id": "series-EN-40-42",
       "c": "EN",
       "cat": "series",
-      "title": "The Amazing Race",
+      "title": "Death Note",
       "plat": "Prime Video",
-      "time": "65m/ep",
-      "score": 60
+      "time": "30m/ep",
+      "score": 77
     },
     {
-      "id": "series-EN-21-39",
+      "id": "series-EN-42-43",
       "c": "EN",
       "cat": "series",
-      "title": "The Last Ship",
+      "title": "Sleepy Hollow",
       "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 65
     },
     {
-      "id": "series-EN-22-40",
-      "c": "EN",
-      "cat": "series",
-      "title": "True Blood",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 69
-    },
-    {
-      "id": "series-EN-29-41",
-      "c": "EN",
-      "cat": "series",
-      "title": "Vikings",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 76
-    },
-    {
-      "id": "series-EN-31-42",
-      "c": "EN",
-      "cat": "series",
-      "title": "Marvel's Agents of S.H.I.E.L.D.",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-EN-34-43",
-      "c": "EN",
-      "cat": "series",
-      "title": "Helix",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 60
-    },
-    {
-      "id": "series-EN-35-44",
-      "c": "EN",
-      "cat": "series",
-      "title": "The Killing",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 71
-    },
-    {
-      "id": "series-EN-40-45",
-      "c": "EN",
-      "cat": "series",
-      "title": "Death Note",
-      "plat": "Disney+",
-      "time": "30m/ep",
-      "score": 77
-    },
-    {
-      "id": "series-EN-42-46",
-      "c": "EN",
-      "cat": "series",
-      "title": "Sleepy Hollow",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 64
-    },
-    {
-      "id": "series-EN-43-47",
+      "id": "series-EN-43-44",
       "c": "EN",
       "cat": "series",
       "title": "Outlander",
-      "plat": "Apple TV+",
+      "plat": "Netflix",
       "time": "61m/ep",
       "score": 68
     },
     {
-      "id": "series-EN-46-48",
-      "c": "EN",
-      "cat": "series",
-      "title": "Forever",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-EN-49-49",
+      "id": "series-EN-49-45",
       "c": "EN",
       "cat": "series",
       "title": "Brooklyn Nine-Nine",
       "plat": "Disney+",
       "time": "30m/ep",
       "score": 69
+    },
+    {
+      "id": "series-EN-52-46",
+      "c": "EN",
+      "cat": "series",
+      "title": "How to Get Away with Murder",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 65
+    },
+    {
+      "id": "series-EN-58-47",
+      "c": "EN",
+      "cat": "series",
+      "title": "New Girl",
+      "plat": "Apple TV+",
+      "time": "30m/ep",
+      "score": 62
+    },
+    {
+      "id": "series-EN-61-48",
+      "c": "EN",
+      "cat": "series",
+      "title": "Orphan Black",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 75
+    },
+    {
+      "id": "series-EN-62-49",
+      "c": "EN",
+      "cat": "series",
+      "title": "The Originals",
+      "plat": "Disney+",
+      "time": "60m/ep",
+      "score": 71
     },
     {
       "id": "series-GL-2-0",
@@ -4178,139 +4178,139 @@
       "score": 74
     },
     {
-      "id": "series-GL-73-14",
-      "c": "GL",
-      "cat": "series",
-      "title": "The Walking Dead",
-      "plat": "Prime Video",
-      "time": "62m/ep",
-      "score": 73
-    },
-    {
-      "id": "series-GL-81-15",
+      "id": "series-GL-81-14",
       "c": "GL",
       "cat": "series",
       "title": "Criminal Minds",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "59m/ep",
       "score": 75
     },
     {
-      "id": "series-GL-82-16",
+      "id": "series-GL-82-15",
       "c": "GL",
       "cat": "series",
       "title": "Game of Thrones",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "61m/ep",
       "score": 82
     },
     {
-      "id": "series-GL-83-17",
+      "id": "series-GL-83-16",
       "c": "GL",
       "cat": "series",
       "title": "The Simpsons",
-      "plat": "Disney+",
-      "time": "30m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-GL-84-18",
-      "c": "GL",
-      "cat": "series",
-      "title": "Family Guy",
-      "plat": "Prime Video",
-      "time": "30m/ep",
-      "score": 69
-    },
-    {
-      "id": "series-GL-98-19",
-      "c": "GL",
-      "cat": "series",
-      "title": "Scandal",
-      "plat": "Apple TV+",
-      "time": "60m/ep",
-      "score": 71
-    },
-    {
-      "id": "series-GL-100-20",
-      "c": "GL",
-      "cat": "series",
-      "title": "Blue Bloods",
       "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 74
-    },
-    {
-      "id": "series-GL-103-21",
-      "c": "GL",
-      "cat": "series",
-      "title": "Law & Order: Special Victims Unit",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-GL-107-22",
-      "c": "GL",
-      "cat": "series",
-      "title": "Bob's Burgers",
-      "plat": "Prime Video",
-      "time": "30m/ep",
-      "score": 72
-    },
-    {
-      "id": "series-GL-112-23",
-      "c": "GL",
-      "cat": "series",
-      "title": "South Park",
-      "plat": "Apple TV+",
       "time": "30m/ep",
       "score": 75
     },
     {
-      "id": "series-GL-114-24",
+      "id": "series-GL-84-17",
       "c": "GL",
       "cat": "series",
-      "title": "Survivor",
-      "plat": "Netflix",
-      "time": "68m/ep",
-      "score": 66
+      "title": "Family Guy",
+      "plat": "Disney+",
+      "time": "30m/ep",
+      "score": 69
     },
     {
-      "id": "series-GL-116-25",
+      "id": "series-GL-98-18",
       "c": "GL",
       "cat": "series",
-      "title": "The Mentalist",
-      "plat": "Disney+",
+      "title": "Scandal",
+      "plat": "Prime Video",
+      "time": "60m/ep",
+      "score": 71
+    },
+    {
+      "id": "series-GL-100-19",
+      "c": "GL",
+      "cat": "series",
+      "title": "Blue Bloods",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 74
     },
     {
-      "id": "series-GL-118-26",
+      "id": "series-GL-103-20",
+      "c": "GL",
+      "cat": "series",
+      "title": "Law & Order: Special Victims Unit",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 72
+    },
+    {
+      "id": "series-GL-107-21",
+      "c": "GL",
+      "cat": "series",
+      "title": "Bob's Burgers",
+      "plat": "Disney+",
+      "time": "30m/ep",
+      "score": 72
+    },
+    {
+      "id": "series-GL-112-22",
+      "c": "GL",
+      "cat": "series",
+      "title": "South Park",
+      "plat": "Prime Video",
+      "time": "30m/ep",
+      "score": 76
+    },
+    {
+      "id": "series-GL-114-23",
+      "c": "GL",
+      "cat": "series",
+      "title": "Survivor",
+      "plat": "Apple TV+",
+      "time": "68m/ep",
+      "score": 66
+    },
+    {
+      "id": "series-GL-116-24",
+      "c": "GL",
+      "cat": "series",
+      "title": "The Mentalist",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 74
+    },
+    {
+      "id": "series-GL-118-25",
       "c": "GL",
       "cat": "series",
       "title": "House",
-      "plat": "Prime Video",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 79
     },
     {
-      "id": "series-GL-158-27",
+      "id": "series-GL-158-26",
       "c": "GL",
       "cat": "series",
       "title": "Fringe",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "61m/ep",
       "score": 78
     },
     {
-      "id": "series-GL-161-28",
+      "id": "series-GL-161-27",
       "c": "GL",
       "cat": "series",
       "title": "Dexter",
-      "plat": "Netflix",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 76
+    },
+    {
+      "id": "series-GL-167-28",
+      "c": "GL",
+      "cat": "series",
+      "title": "24",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 74
     },
     {
       "id": "series-GL-169-29",
@@ -4394,118 +4394,118 @@
       "score": 72
     },
     {
-      "id": "series-GL-9-38",
-      "c": "GL",
-      "cat": "series",
-      "title": "Revenge",
-      "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 68
-    },
-    {
-      "id": "series-GL-10-39",
+      "id": "series-GL-10-38",
       "c": "GL",
       "cat": "series",
       "title": "Grimm",
-      "plat": "Apple TV+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 74
     },
     {
-      "id": "series-GL-14-40",
-      "c": "GL",
-      "cat": "series",
-      "title": "Continuum",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 70
-    },
-    {
-      "id": "series-GL-15-41",
+      "id": "series-GL-15-39",
       "c": "GL",
       "cat": "series",
       "title": "Constantine",
-      "plat": "Disney+",
+      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 65
     },
     {
-      "id": "series-GL-16-42",
+      "id": "series-GL-16-40",
       "c": "GL",
       "cat": "series",
       "title": "Penny Dreadful",
-      "plat": "Prime Video",
+      "plat": "Netflix",
       "time": "60m/ep",
       "score": 72
     },
     {
-      "id": "series-GL-18-43",
+      "id": "series-GL-18-41",
       "c": "GL",
       "cat": "series",
       "title": "The Amazing Race",
-      "plat": "Apple TV+",
+      "plat": "Disney+",
       "time": "65m/ep",
       "score": 60
     },
     {
-      "id": "series-GL-21-44",
-      "c": "GL",
-      "cat": "series",
-      "title": "The Last Ship",
-      "plat": "Netflix",
-      "time": "60m/ep",
-      "score": 65
-    },
-    {
-      "id": "series-GL-22-45",
+      "id": "series-GL-22-42",
       "c": "GL",
       "cat": "series",
       "title": "True Blood",
-      "plat": "Disney+",
-      "time": "60m/ep",
-      "score": 68
-    },
-    {
-      "id": "series-GL-29-46",
-      "c": "GL",
-      "cat": "series",
-      "title": "Vikings",
       "plat": "Prime Video",
-      "time": "60m/ep",
-      "score": 75
-    },
-    {
-      "id": "series-GL-31-47",
-      "c": "GL",
-      "cat": "series",
-      "title": "Marvel's Agents of S.H.I.E.L.D.",
-      "plat": "Apple TV+",
       "time": "60m/ep",
       "score": 69
     },
     {
-      "id": "series-GL-34-48",
+      "id": "series-GL-29-43",
+      "c": "GL",
+      "cat": "series",
+      "title": "Vikings",
+      "plat": "Apple TV+",
+      "time": "60m/ep",
+      "score": 75
+    },
+    {
+      "id": "series-GL-31-44",
+      "c": "GL",
+      "cat": "series",
+      "title": "Marvel's Agents of S.H.I.E.L.D.",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 69
+    },
+    {
+      "id": "series-GL-34-45",
       "c": "GL",
       "cat": "series",
       "title": "Helix",
-      "plat": "Netflix",
+      "plat": "Disney+",
       "time": "60m/ep",
       "score": 60
     },
     {
-      "id": "series-GL-35-49",
+      "id": "series-GL-35-46",
       "c": "GL",
       "cat": "series",
       "title": "The Killing",
-      "plat": "Disney+",
+      "plat": "Prime Video",
       "time": "60m/ep",
       "score": 71
     },
     {
-      "id": "game-IT-578080-0",
+      "id": "series-GL-40-47",
+      "c": "GL",
+      "cat": "series",
+      "title": "Death Note",
+      "plat": "Apple TV+",
+      "time": "30m/ep",
+      "score": 77
+    },
+    {
+      "id": "series-GL-42-48",
+      "c": "GL",
+      "cat": "series",
+      "title": "Sleepy Hollow",
+      "plat": "Netflix",
+      "time": "60m/ep",
+      "score": 64
+    },
+    {
+      "id": "series-GL-43-49",
+      "c": "GL",
+      "cat": "series",
+      "title": "Outlander",
+      "plat": "Disney+",
+      "time": "61m/ep",
+      "score": 68
+    },
+    {
+      "id": "game-IT-730-0",
       "c": "IT",
       "cat": "game",
-      "title": "PUBG: BATTLEGROUNDS",
+      "title": "Counter-Strike 2",
       "plat": "PC",
       "time": "Match 20m",
       "score": 100
@@ -4517,7 +4517,7 @@
       "title": "Dota 2",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 97
+      "score": 85
     },
     {
       "id": "game-IT-2694490-2",
@@ -4526,7 +4526,7 @@
       "title": "Path of Exile 2",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 83
+      "score": 77
     },
     {
       "id": "game-IT-4262460-3",
@@ -4535,7 +4535,7 @@
       "title": "ROB RUN",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 78
+      "score": 73
     },
     {
       "id": "game-IT-1172470-4",
@@ -4544,7 +4544,7 @@
       "title": "Apex Legends",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 70
+      "score": 67
     },
     {
       "id": "game-IT-252490-5",
@@ -4553,7 +4553,7 @@
       "title": "Rust",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-IT-440-6",
@@ -4562,7 +4562,7 @@
       "title": "Team Fortress 2",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-IT-431960-7",
@@ -4571,7 +4571,7 @@
       "title": "Wallpaper Engine",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-IT-413150-8",
@@ -4580,7 +4580,7 @@
       "title": "Stardew Valley",
       "plat": "PC",
       "time": "Story 120m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-IT-236390-9",
@@ -4589,7 +4589,7 @@
       "title": "War Thunder",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 65
+      "score": 63
     },
     {
       "id": "game-IT-359550-10",
@@ -4598,7 +4598,7 @@
       "title": "Tom Clancy's Rainbow Six Siege",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 64
+      "score": 63
     },
     {
       "id": "game-IT-2767030-11",
@@ -4610,22 +4610,22 @@
       "score": 63
     },
     {
-      "id": "game-IT-3240220-12",
-      "c": "IT",
-      "cat": "game",
-      "title": "Grand Theft Auto V Enhanced",
-      "plat": "PC",
-      "time": "Match 20m",
-      "score": 63
-    },
-    {
-      "id": "game-IT-230410-13",
+      "id": "game-IT-230410-12",
       "c": "IT",
       "cat": "game",
       "title": "Warframe",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 62
+    },
+    {
+      "id": "game-IT-3240220-13",
+      "c": "IT",
+      "cat": "game",
+      "title": "Grand Theft Auto V Enhanced",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 63
+      "score": 62
     },
     {
       "id": "game-IT-1623730-14",
@@ -4634,25 +4634,25 @@
       "title": "Palworld",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 62
+      "score": 61
     },
     {
-      "id": "game-IT-1091500-15",
-      "c": "IT",
-      "cat": "game",
-      "title": "Cyberpunk 2077",
-      "plat": "Switch",
-      "time": "Match 20m",
-      "score": 62
-    },
-    {
-      "id": "game-IT-1203220-16",
+      "id": "game-IT-1203220-15",
       "c": "IT",
       "cat": "game",
       "title": "NARAKA: BLADEPOINT",
+      "plat": "Switch",
+      "time": "Match 20m",
+      "score": 61
+    },
+    {
+      "id": "game-IT-1091500-16",
+      "c": "IT",
+      "cat": "game",
+      "title": "Cyberpunk 2077",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-IT-1174180-17",
@@ -4661,7 +4661,7 @@
       "title": "Red Dead Redemption 2",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 61
+      "score": 60
     },
     {
       "id": "game-IT-438100-18",
@@ -4670,7 +4670,7 @@
       "title": "VRChat",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 61
+      "score": 60
     },
     {
       "id": "game-IT-1086940-19",
@@ -4679,58 +4679,58 @@
       "title": "Baldur's Gate 3",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 61
+      "score": 60
     },
     {
-      "id": "game-IT-381210-20",
+      "id": "game-IT-322170-20",
       "c": "IT",
       "cat": "game",
-      "title": "Dead by Daylight",
+      "title": "Geometry Dash",
       "plat": "PC",
       "time": "Story 120m",
       "score": 60
     },
     {
-      "id": "game-IT-221100-21",
+      "id": "game-IT-381210-21",
       "c": "IT",
       "cat": "game",
-      "title": "DayZ",
+      "title": "Dead by Daylight",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 60
     },
     {
-      "id": "game-IT-108600-22",
+      "id": "game-IT-221100-22",
       "c": "IT",
       "cat": "game",
-      "title": "Project Zomboid",
+      "title": "DayZ",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 60
+      "score": 59
     },
     {
-      "id": "game-IT-227300-23",
-      "c": "IT",
-      "cat": "game",
-      "title": "Euro Truck Simulator 2",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 60
-    },
-    {
-      "id": "game-IT-322330-24",
+      "id": "game-IT-322330-23",
       "c": "IT",
       "cat": "game",
       "title": "Don't Starve Together",
-      "plat": "PC",
-      "time": "Match 20m",
-      "score": 60
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 59
     },
     {
-      "id": "game-IT-322170-25",
+      "id": "game-IT-227300-24",
       "c": "IT",
       "cat": "game",
-      "title": "Geometry Dash",
+      "title": "Euro Truck Simulator 2",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 59
+    },
+    {
+      "id": "game-IT-108600-25",
+      "c": "IT",
+      "cat": "game",
+      "title": "Project Zomboid",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 59
@@ -4742,7 +4742,7 @@
       "title": "Left 4 Dead 2",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-IT-105600-27",
@@ -4751,16 +4751,16 @@
       "title": "Terraria",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-IT-1808500-28",
+      "id": "game-IT-1245620-28",
       "c": "IT",
       "cat": "game",
-      "title": "ARC Raiders",
+      "title": "ELDEN RING",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-IT-261550-29",
@@ -4772,127 +4772,127 @@
       "score": 58
     },
     {
-      "id": "game-IT-1245620-30",
+      "id": "game-IT-1808500-30",
       "c": "IT",
       "cat": "game",
-      "title": "ELDEN RING",
+      "title": "ARC Raiders",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 58
+      "score": 57
     },
     {
-      "id": "game-IT-1867240-31",
+      "id": "game-IT-289070-31",
+      "c": "IT",
+      "cat": "game",
+      "title": "Sid Meier’s Civilization VI",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 57
+    },
+    {
+      "id": "game-IT-1867240-32",
       "c": "IT",
       "cat": "game",
       "title": "WARDOGS",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 58
-    },
-    {
-      "id": "game-IT-553850-32",
-      "c": "IT",
-      "cat": "game",
-      "title": "HELLDIVERS 2",
       "plat": "PC",
       "time": "Story 120m",
       "score": 57
     },
     {
-      "id": "game-IT-289070-33",
+      "id": "game-IT-2246340-33",
       "c": "IT",
       "cat": "game",
-      "title": "Sid Meier’s Civilization VI",
+      "title": "Monster Hunter Wilds",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 57
     },
     {
-      "id": "game-IT-4115450-34",
+      "id": "game-IT-892970-34",
+      "c": "IT",
+      "cat": "game",
+      "title": "Valheim",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-IT-4115450-35",
       "c": "IT",
       "cat": "game",
       "title": "Phantom Blade Zero",
-      "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 57
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 56
     },
     {
-      "id": "game-IT-1426210-35",
+      "id": "game-IT-250900-36",
+      "c": "IT",
+      "cat": "game",
+      "title": "The Binding of Isaac: Rebirth",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 56
+    },
+    {
+      "id": "game-IT-1030300-37",
+      "c": "IT",
+      "cat": "game",
+      "title": "Hollow Knight: Silksong",
+      "plat": "PS5",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-IT-4000-38",
+      "c": "IT",
+      "cat": "game",
+      "title": "Garry's Mod",
+      "plat": "Xbox",
+      "time": "Story 120m",
+      "score": 56
+    },
+    {
+      "id": "game-IT-1426210-39",
       "c": "IT",
       "cat": "game",
       "title": "It Takes Two",
       "plat": "Switch",
-      "time": "Story 120m",
-      "score": 57
-    },
-    {
-      "id": "game-IT-2246340-36",
-      "c": "IT",
-      "cat": "game",
-      "title": "Monster Hunter Wilds",
-      "plat": "PC",
       "time": "Match 20m",
-      "score": 57
+      "score": 55
     },
     {
-      "id": "game-IT-250900-37",
-      "c": "IT",
-      "cat": "game",
-      "title": "The Binding of Isaac: Rebirth",
-      "plat": "PS5",
-      "time": "Session 45m",
-      "score": 56
-    },
-    {
-      "id": "game-IT-1222670-38",
+      "id": "game-IT-1222670-40",
       "c": "IT",
       "cat": "game",
       "title": "The Sims 4",
-      "plat": "Xbox",
-      "time": "Story 120m",
-      "score": 56
-    },
-    {
-      "id": "game-IT-4000-39",
-      "c": "IT",
-      "cat": "game",
-      "title": "Garry's Mod",
-      "plat": "Switch",
-      "time": "Match 20m",
-      "score": 56
-    },
-    {
-      "id": "game-IT-2622380-40",
-      "c": "IT",
-      "cat": "game",
-      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PC",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-IT-3241660-41",
+      "id": "game-IT-2622380-41",
       "c": "IT",
       "cat": "game",
-      "title": "R.E.P.O.",
+      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PS5",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-IT-292030-42",
+      "id": "game-IT-284160-42",
       "c": "IT",
       "cat": "game",
-      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "title": "BeamNG.drive",
       "plat": "Xbox",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-IT-284160-43",
+      "id": "game-IT-3241660-43",
       "c": "IT",
       "cat": "game",
-      "title": "BeamNG.drive",
+      "title": "R.E.P.O.",
       "plat": "Switch",
       "time": "Session 45m",
       "score": 55
@@ -4907,46 +4907,46 @@
       "score": 55
     },
     {
-      "id": "game-IT-251570-45",
+      "id": "game-IT-990080-45",
       "c": "IT",
       "cat": "game",
-      "title": "7 Days to Die",
+      "title": "Hogwarts Legacy",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-IT-1818450-46",
+      "id": "game-IT-292030-46",
       "c": "IT",
       "cat": "game",
-      "title": "STALZONE",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-IT-594650-47",
+      "id": "game-IT-251570-47",
       "c": "IT",
       "cat": "game",
-      "title": "Hunt: Showdown 1896",
+      "title": "7 Days to Die",
       "plat": "Switch",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-IT-526870-48",
+      "id": "game-IT-1818450-48",
       "c": "IT",
       "cat": "game",
-      "title": "Satisfactory",
+      "title": "STALZONE",
       "plat": "PC",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-IT-346110-49",
+      "id": "game-IT-3164500-49",
       "c": "IT",
       "cat": "game",
-      "title": "ARK: Survival Evolved",
+      "title": "Schedule I",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 55
@@ -4958,7 +4958,7 @@
       "title": "Path of Exile 2",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 84
+      "score": 77
     },
     {
       "id": "game-FR-4262460-1",
@@ -4967,7 +4967,7 @@
       "title": "ROB RUN",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 79
+      "score": 74
     },
     {
       "id": "game-FR-1172470-2",
@@ -4976,7 +4976,7 @@
       "title": "Apex Legends",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 70
+      "score": 68
     },
     {
       "id": "game-FR-252490-3",
@@ -4985,7 +4985,7 @@
       "title": "Rust",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 67
+      "score": 66
     },
     {
       "id": "game-FR-440-4",
@@ -4994,7 +4994,7 @@
       "title": "Team Fortress 2",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-FR-431960-5",
@@ -5003,7 +5003,7 @@
       "title": "Wallpaper Engine",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 66
+      "score": 64
     },
     {
       "id": "game-FR-413150-6",
@@ -5012,7 +5012,7 @@
       "title": "Stardew Valley",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-FR-236390-7",
@@ -5021,7 +5021,7 @@
       "title": "War Thunder",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-FR-359550-8",
@@ -5030,7 +5030,7 @@
       "title": "Tom Clancy's Rainbow Six Siege",
       "plat": "PC",
       "time": "Story 120m",
-      "score": 65
+      "score": 63
     },
     {
       "id": "game-FR-2767030-9",
@@ -5039,25 +5039,25 @@
       "title": "Marvel Rivals",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 64
+      "score": 63
     },
     {
-      "id": "game-FR-3240220-10",
+      "id": "game-FR-230410-10",
       "c": "FR",
       "cat": "game",
-      "title": "Grand Theft Auto V Enhanced",
+      "title": "Warframe",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 63
     },
     {
-      "id": "game-FR-230410-11",
+      "id": "game-FR-3240220-11",
       "c": "FR",
       "cat": "game",
-      "title": "Warframe",
+      "title": "Grand Theft Auto V Enhanced",
       "plat": "Switch",
       "time": "Story 120m",
-      "score": 63
+      "score": 62
     },
     {
       "id": "game-FR-1623730-12",
@@ -5066,25 +5066,25 @@
       "title": "Palworld",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 63
-    },
-    {
-      "id": "game-FR-1091500-13",
-      "c": "FR",
-      "cat": "game",
-      "title": "Cyberpunk 2077",
-      "plat": "PS5",
-      "time": "Session 45m",
       "score": 62
     },
     {
-      "id": "game-FR-1203220-14",
+      "id": "game-FR-1203220-13",
       "c": "FR",
       "cat": "game",
       "title": "NARAKA: BLADEPOINT",
+      "plat": "PS5",
+      "time": "Session 45m",
+      "score": 61
+    },
+    {
+      "id": "game-FR-1091500-14",
+      "c": "FR",
+      "cat": "game",
+      "title": "Cyberpunk 2077",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-FR-1174180-15",
@@ -5093,7 +5093,7 @@
       "title": "Red Dead Redemption 2",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-FR-438100-16",
@@ -5102,7 +5102,7 @@
       "title": "VRChat",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-FR-1086940-17",
@@ -5111,61 +5111,61 @@
       "title": "Baldur's Gate 3",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 61
+      "score": 60
     },
     {
-      "id": "game-FR-381210-18",
+      "id": "game-FR-322170-18",
+      "c": "FR",
+      "cat": "game",
+      "title": "Geometry Dash",
+      "plat": "Xbox",
+      "time": "Match 20m",
+      "score": 60
+    },
+    {
+      "id": "game-FR-381210-19",
       "c": "FR",
       "cat": "game",
       "title": "Dead by Daylight",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 61
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 60
     },
     {
-      "id": "game-FR-221100-19",
+      "id": "game-FR-221100-20",
       "c": "FR",
       "cat": "game",
       "title": "DayZ",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 61
-    },
-    {
-      "id": "game-FR-108600-20",
-      "c": "FR",
-      "cat": "game",
-      "title": "Project Zomboid",
       "plat": "PC",
       "time": "Story 120m",
       "score": 60
     },
     {
-      "id": "game-FR-227300-21",
-      "c": "FR",
-      "cat": "game",
-      "title": "Euro Truck Simulator 2",
-      "plat": "PS5",
-      "time": "Match 20m",
-      "score": 60
-    },
-    {
-      "id": "game-FR-322330-22",
+      "id": "game-FR-322330-21",
       "c": "FR",
       "cat": "game",
       "title": "Don't Starve Together",
-      "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 60
+      "plat": "PS5",
+      "time": "Match 20m",
+      "score": 59
     },
     {
-      "id": "game-FR-322170-23",
+      "id": "game-FR-227300-22",
       "c": "FR",
       "cat": "game",
-      "title": "Geometry Dash",
+      "title": "Euro Truck Simulator 2",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 59
+    },
+    {
+      "id": "game-FR-108600-23",
+      "c": "FR",
+      "cat": "game",
+      "title": "Project Zomboid",
       "plat": "Switch",
       "time": "Story 120m",
-      "score": 60
+      "score": 59
     },
     {
       "id": "game-FR-550-24",
@@ -5186,13 +5186,13 @@
       "score": 59
     },
     {
-      "id": "game-FR-1808500-26",
+      "id": "game-FR-1245620-26",
       "c": "FR",
       "cat": "game",
-      "title": "ARC Raiders",
+      "title": "ELDEN RING",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-FR-261550-27",
@@ -5201,130 +5201,130 @@
       "title": "Mount & Blade II: Bannerlord",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-FR-1245620-28",
+      "id": "game-FR-1808500-28",
       "c": "FR",
       "cat": "game",
-      "title": "ELDEN RING",
+      "title": "ARC Raiders",
       "plat": "PC",
       "time": "Session 45m",
       "score": 58
     },
     {
-      "id": "game-FR-1867240-29",
-      "c": "FR",
-      "cat": "game",
-      "title": "WARDOGS",
-      "plat": "PS5",
-      "time": "Story 120m",
-      "score": 58
-    },
-    {
-      "id": "game-FR-553850-30",
-      "c": "FR",
-      "cat": "game",
-      "title": "HELLDIVERS 2",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 58
-    },
-    {
-      "id": "game-FR-289070-31",
+      "id": "game-FR-289070-29",
       "c": "FR",
       "cat": "game",
       "title": "Sid Meier’s Civilization VI",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 58
+      "plat": "PS5",
+      "time": "Story 120m",
+      "score": 57
     },
     {
-      "id": "game-FR-4115450-32",
+      "id": "game-FR-1867240-30",
       "c": "FR",
       "cat": "game",
-      "title": "Phantom Blade Zero",
+      "title": "WARDOGS",
+      "plat": "Xbox",
+      "time": "Match 20m",
+      "score": 57
+    },
+    {
+      "id": "game-FR-2246340-31",
+      "c": "FR",
+      "cat": "game",
+      "title": "Monster Hunter Wilds",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 57
+    },
+    {
+      "id": "game-FR-892970-32",
+      "c": "FR",
+      "cat": "game",
+      "title": "Valheim",
       "plat": "PC",
       "time": "Story 120m",
       "score": 57
     },
     {
-      "id": "game-FR-1426210-33",
+      "id": "game-FR-4115450-33",
+      "c": "FR",
+      "cat": "game",
+      "title": "Phantom Blade Zero",
+      "plat": "PS5",
+      "time": "Match 20m",
+      "score": 57
+    },
+    {
+      "id": "game-FR-250900-34",
+      "c": "FR",
+      "cat": "game",
+      "title": "The Binding of Isaac: Rebirth",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-FR-1030300-35",
+      "c": "FR",
+      "cat": "game",
+      "title": "Hollow Knight: Silksong",
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 56
+    },
+    {
+      "id": "game-FR-4000-36",
+      "c": "FR",
+      "cat": "game",
+      "title": "Garry's Mod",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 56
+    },
+    {
+      "id": "game-FR-1426210-37",
       "c": "FR",
       "cat": "game",
       "title": "It Takes Two",
       "plat": "PS5",
-      "time": "Match 20m",
-      "score": 57
-    },
-    {
-      "id": "game-FR-2246340-34",
-      "c": "FR",
-      "cat": "game",
-      "title": "Monster Hunter Wilds",
-      "plat": "Xbox",
       "time": "Session 45m",
-      "score": 57
+      "score": 56
     },
     {
-      "id": "game-FR-250900-35",
-      "c": "FR",
-      "cat": "game",
-      "title": "The Binding of Isaac: Rebirth",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 57
-    },
-    {
-      "id": "game-FR-1222670-36",
+      "id": "game-FR-1222670-38",
       "c": "FR",
       "cat": "game",
       "title": "The Sims 4",
-      "plat": "PC",
-      "time": "Match 20m",
-      "score": 56
-    },
-    {
-      "id": "game-FR-4000-37",
-      "c": "FR",
-      "cat": "game",
-      "title": "Garry's Mod",
-      "plat": "PS5",
-      "time": "Session 45m",
-      "score": 56
-    },
-    {
-      "id": "game-FR-2622380-38",
-      "c": "FR",
-      "cat": "game",
-      "title": "ELDEN RING NIGHTREIGN",
       "plat": "Xbox",
       "time": "Story 120m",
       "score": 56
     },
     {
-      "id": "game-FR-3241660-39",
+      "id": "game-FR-2622380-39",
       "c": "FR",
       "cat": "game",
-      "title": "R.E.P.O.",
+      "title": "ELDEN RING NIGHTREIGN",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 56
+      "score": 55
     },
     {
-      "id": "game-FR-292030-40",
+      "id": "game-FR-284160-40",
       "c": "FR",
       "cat": "game",
-      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "title": "BeamNG.drive",
       "plat": "PC",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-FR-284160-41",
+      "id": "game-FR-3241660-41",
       "c": "FR",
       "cat": "game",
-      "title": "BeamNG.drive",
+      "title": "R.E.P.O.",
       "plat": "PS5",
       "time": "Story 120m",
       "score": 55
@@ -5339,64 +5339,64 @@
       "score": 55
     },
     {
-      "id": "game-FR-251570-43",
+      "id": "game-FR-990080-43",
       "c": "FR",
       "cat": "game",
-      "title": "7 Days to Die",
+      "title": "Hogwarts Legacy",
       "plat": "Switch",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-FR-1818450-44",
+      "id": "game-FR-292030-44",
       "c": "FR",
       "cat": "game",
-      "title": "STALZONE",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
       "plat": "PC",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-FR-594650-45",
+      "id": "game-FR-251570-45",
       "c": "FR",
       "cat": "game",
-      "title": "Hunt: Showdown 1896",
+      "title": "7 Days to Die",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-FR-526870-46",
+      "id": "game-FR-1818450-46",
       "c": "FR",
       "cat": "game",
-      "title": "Satisfactory",
+      "title": "STALZONE",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-FR-346110-47",
+      "id": "game-FR-3164500-47",
       "c": "FR",
       "cat": "game",
-      "title": "ARK: Survival Evolved",
+      "title": "Schedule I",
       "plat": "Switch",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-FR-3164500-48",
+      "id": "game-FR-346110-48",
       "c": "FR",
       "cat": "game",
-      "title": "Schedule I",
+      "title": "ARK: Survival Evolved",
       "plat": "PC",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-FR-648800-49",
+      "id": "game-FR-367520-49",
       "c": "FR",
       "cat": "game",
-      "title": "Raft",
+      "title": "Hollow Knight",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 55
@@ -5408,7 +5408,7 @@
       "title": "Apex Legends",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 71
+      "score": 68
     },
     {
       "id": "game-ES-252490-1",
@@ -5417,7 +5417,7 @@
       "title": "Rust",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 67
+      "score": 66
     },
     {
       "id": "game-ES-440-2",
@@ -5426,7 +5426,7 @@
       "title": "Team Fortress 2",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 67
+      "score": 66
     },
     {
       "id": "game-ES-431960-3",
@@ -5435,7 +5435,7 @@
       "title": "Wallpaper Engine",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-ES-413150-4",
@@ -5444,7 +5444,7 @@
       "title": "Stardew Valley",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-ES-236390-5",
@@ -5453,7 +5453,7 @@
       "title": "War Thunder",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-ES-359550-6",
@@ -5462,7 +5462,7 @@
       "title": "Tom Clancy's Rainbow Six Siege",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-ES-2767030-7",
@@ -5471,25 +5471,25 @@
       "title": "Marvel Rivals",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 64
+      "score": 63
     },
     {
-      "id": "game-ES-3240220-8",
-      "c": "ES",
-      "cat": "game",
-      "title": "Grand Theft Auto V Enhanced",
-      "plat": "PC",
-      "time": "Story 120m",
-      "score": 64
-    },
-    {
-      "id": "game-ES-230410-9",
+      "id": "game-ES-230410-8",
       "c": "ES",
       "cat": "game",
       "title": "Warframe",
+      "plat": "PC",
+      "time": "Story 120m",
+      "score": 63
+    },
+    {
+      "id": "game-ES-3240220-9",
+      "c": "ES",
+      "cat": "game",
+      "title": "Grand Theft Auto V Enhanced",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 64
+      "score": 62
     },
     {
       "id": "game-ES-1623730-10",
@@ -5498,25 +5498,25 @@
       "title": "Palworld",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 63
+      "score": 62
     },
     {
-      "id": "game-ES-1091500-11",
-      "c": "ES",
-      "cat": "game",
-      "title": "Cyberpunk 2077",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 63
-    },
-    {
-      "id": "game-ES-1203220-12",
+      "id": "game-ES-1203220-11",
       "c": "ES",
       "cat": "game",
       "title": "NARAKA: BLADEPOINT",
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 62
+    },
+    {
+      "id": "game-ES-1091500-12",
+      "c": "ES",
+      "cat": "game",
+      "title": "Cyberpunk 2077",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-ES-1174180-13",
@@ -5525,7 +5525,7 @@
       "title": "Red Dead Redemption 2",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-ES-438100-14",
@@ -5534,7 +5534,7 @@
       "title": "VRChat",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-ES-1086940-15",
@@ -5543,61 +5543,61 @@
       "title": "Baldur's Gate 3",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 62
-    },
-    {
-      "id": "game-ES-381210-16",
-      "c": "ES",
-      "cat": "game",
-      "title": "Dead by Daylight",
-      "plat": "PC",
-      "time": "Session 45m",
       "score": 61
     },
     {
-      "id": "game-ES-221100-17",
-      "c": "ES",
-      "cat": "game",
-      "title": "DayZ",
-      "plat": "PS5",
-      "time": "Story 120m",
-      "score": 61
-    },
-    {
-      "id": "game-ES-108600-18",
-      "c": "ES",
-      "cat": "game",
-      "title": "Project Zomboid",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 61
-    },
-    {
-      "id": "game-ES-227300-19",
-      "c": "ES",
-      "cat": "game",
-      "title": "Euro Truck Simulator 2",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 61
-    },
-    {
-      "id": "game-ES-322330-20",
-      "c": "ES",
-      "cat": "game",
-      "title": "Don't Starve Together",
-      "plat": "PC",
-      "time": "Story 120m",
-      "score": 60
-    },
-    {
-      "id": "game-ES-322170-21",
+      "id": "game-ES-322170-16",
       "c": "ES",
       "cat": "game",
       "title": "Geometry Dash",
+      "plat": "PC",
+      "time": "Session 45m",
+      "score": 61
+    },
+    {
+      "id": "game-ES-381210-17",
+      "c": "ES",
+      "cat": "game",
+      "title": "Dead by Daylight",
       "plat": "PS5",
+      "time": "Story 120m",
+      "score": 60
+    },
+    {
+      "id": "game-ES-221100-18",
+      "c": "ES",
+      "cat": "game",
+      "title": "DayZ",
+      "plat": "Xbox",
       "time": "Match 20m",
       "score": 60
+    },
+    {
+      "id": "game-ES-322330-19",
+      "c": "ES",
+      "cat": "game",
+      "title": "Don't Starve Together",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 60
+    },
+    {
+      "id": "game-ES-227300-20",
+      "c": "ES",
+      "cat": "game",
+      "title": "Euro Truck Simulator 2",
+      "plat": "PC",
+      "time": "Story 120m",
+      "score": 60
+    },
+    {
+      "id": "game-ES-108600-21",
+      "c": "ES",
+      "cat": "game",
+      "title": "Project Zomboid",
+      "plat": "PS5",
+      "time": "Match 20m",
+      "score": 59
     },
     {
       "id": "game-ES-550-22",
@@ -5606,7 +5606,7 @@
       "title": "Left 4 Dead 2",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 60
+      "score": 59
     },
     {
       "id": "game-ES-105600-23",
@@ -5615,13 +5615,13 @@
       "title": "Terraria",
       "plat": "Switch",
       "time": "Story 120m",
-      "score": 60
+      "score": 59
     },
     {
-      "id": "game-ES-1808500-24",
+      "id": "game-ES-1245620-24",
       "c": "ES",
       "cat": "game",
-      "title": "ARC Raiders",
+      "title": "ELDEN RING",
       "plat": "PC",
       "time": "Match 20m",
       "score": 59
@@ -5633,133 +5633,133 @@
       "title": "Mount & Blade II: Bannerlord",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-ES-1245620-26",
+      "id": "game-ES-1808500-26",
       "c": "ES",
       "cat": "game",
-      "title": "ELDEN RING",
+      "title": "ARC Raiders",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-ES-1867240-27",
+      "id": "game-ES-289070-27",
       "c": "ES",
       "cat": "game",
-      "title": "WARDOGS",
+      "title": "Sid Meier’s Civilization VI",
       "plat": "Switch",
       "time": "Match 20m",
       "score": 58
     },
     {
-      "id": "game-ES-553850-28",
+      "id": "game-ES-1867240-28",
       "c": "ES",
       "cat": "game",
-      "title": "HELLDIVERS 2",
+      "title": "WARDOGS",
       "plat": "PC",
       "time": "Session 45m",
       "score": 58
     },
     {
-      "id": "game-ES-289070-29",
+      "id": "game-ES-2246340-29",
       "c": "ES",
       "cat": "game",
-      "title": "Sid Meier’s Civilization VI",
+      "title": "Monster Hunter Wilds",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 58
+      "score": 57
     },
     {
-      "id": "game-ES-4115450-30",
+      "id": "game-ES-892970-30",
+      "c": "ES",
+      "cat": "game",
+      "title": "Valheim",
+      "plat": "Xbox",
+      "time": "Match 20m",
+      "score": 57
+    },
+    {
+      "id": "game-ES-4115450-31",
       "c": "ES",
       "cat": "game",
       "title": "Phantom Blade Zero",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 58
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 57
     },
     {
-      "id": "game-ES-1426210-31",
+      "id": "game-ES-250900-32",
+      "c": "ES",
+      "cat": "game",
+      "title": "The Binding of Isaac: Rebirth",
+      "plat": "PC",
+      "time": "Story 120m",
+      "score": 57
+    },
+    {
+      "id": "game-ES-1030300-33",
+      "c": "ES",
+      "cat": "game",
+      "title": "Hollow Knight: Silksong",
+      "plat": "PS5",
+      "time": "Match 20m",
+      "score": 57
+    },
+    {
+      "id": "game-ES-4000-34",
+      "c": "ES",
+      "cat": "game",
+      "title": "Garry's Mod",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-ES-1426210-35",
       "c": "ES",
       "cat": "game",
       "title": "It Takes Two",
       "plat": "Switch",
-      "time": "Session 45m",
-      "score": 58
-    },
-    {
-      "id": "game-ES-2246340-32",
-      "c": "ES",
-      "cat": "game",
-      "title": "Monster Hunter Wilds",
-      "plat": "PC",
       "time": "Story 120m",
-      "score": 57
+      "score": 56
     },
     {
-      "id": "game-ES-250900-33",
-      "c": "ES",
-      "cat": "game",
-      "title": "The Binding of Isaac: Rebirth",
-      "plat": "PS5",
-      "time": "Match 20m",
-      "score": 57
-    },
-    {
-      "id": "game-ES-1222670-34",
+      "id": "game-ES-1222670-36",
       "c": "ES",
       "cat": "game",
       "title": "The Sims 4",
-      "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 57
-    },
-    {
-      "id": "game-ES-4000-35",
-      "c": "ES",
-      "cat": "game",
-      "title": "Garry's Mod",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 56
-    },
-    {
-      "id": "game-ES-2622380-36",
-      "c": "ES",
-      "cat": "game",
-      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PC",
       "time": "Match 20m",
       "score": 56
     },
     {
-      "id": "game-ES-3241660-37",
+      "id": "game-ES-2622380-37",
       "c": "ES",
       "cat": "game",
-      "title": "R.E.P.O.",
+      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 56
     },
     {
-      "id": "game-ES-292030-38",
-      "c": "ES",
-      "cat": "game",
-      "title": "The Witcher 3: Wild Hunt — Remastered",
-      "plat": "Xbox",
-      "time": "Story 120m",
-      "score": 56
-    },
-    {
-      "id": "game-ES-284160-39",
+      "id": "game-ES-284160-38",
       "c": "ES",
       "cat": "game",
       "title": "BeamNG.drive",
+      "plat": "Xbox",
+      "time": "Story 120m",
+      "score": 55
+    },
+    {
+      "id": "game-ES-3241660-39",
+      "c": "ES",
+      "cat": "game",
+      "title": "R.E.P.O.",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 56
+      "score": 55
     },
     {
       "id": "game-ES-1326470-40",
@@ -5771,82 +5771,82 @@
       "score": 55
     },
     {
-      "id": "game-ES-251570-41",
+      "id": "game-ES-990080-41",
+      "c": "ES",
+      "cat": "game",
+      "title": "Hogwarts Legacy",
+      "plat": "PS5",
+      "time": "Story 120m",
+      "score": 55
+    },
+    {
+      "id": "game-ES-292030-42",
+      "c": "ES",
+      "cat": "game",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "plat": "Xbox",
+      "time": "Match 20m",
+      "score": 55
+    },
+    {
+      "id": "game-ES-251570-43",
       "c": "ES",
       "cat": "game",
       "title": "7 Days to Die",
-      "plat": "PS5",
-      "time": "Story 120m",
+      "plat": "Switch",
+      "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-ES-1818450-42",
+      "id": "game-ES-1818450-44",
       "c": "ES",
       "cat": "game",
       "title": "STALZONE",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 55
-    },
-    {
-      "id": "game-ES-594650-43",
-      "c": "ES",
-      "cat": "game",
-      "title": "Hunt: Showdown 1896",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 55
-    },
-    {
-      "id": "game-ES-526870-44",
-      "c": "ES",
-      "cat": "game",
-      "title": "Satisfactory",
       "plat": "PC",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-ES-346110-45",
+      "id": "game-ES-3164500-45",
       "c": "ES",
       "cat": "game",
-      "title": "ARK: Survival Evolved",
+      "title": "Schedule I",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-ES-3164500-46",
+      "id": "game-ES-346110-46",
       "c": "ES",
       "cat": "game",
-      "title": "Schedule I",
+      "title": "ARK: Survival Evolved",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-ES-648800-47",
+      "id": "game-ES-367520-47",
       "c": "ES",
       "cat": "game",
-      "title": "Raft",
+      "title": "Hollow Knight",
       "plat": "Switch",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-ES-582010-48",
+      "id": "game-ES-1665460-48",
       "c": "ES",
       "cat": "game",
-      "title": "Monster Hunter: World",
+      "title": "eFootball",
       "plat": "PC",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-ES-367520-49",
+      "id": "game-ES-1085660-49",
       "c": "ES",
       "cat": "game",
-      "title": "Hollow Knight",
+      "title": "Destiny 2",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 55
@@ -5858,7 +5858,7 @@
       "title": "Dota 2",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 97
+      "score": 85
     },
     {
       "id": "game-EN-2694490-1",
@@ -5867,7 +5867,7 @@
       "title": "Path of Exile 2",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 84
+      "score": 77
     },
     {
       "id": "game-EN-4262460-2",
@@ -5876,7 +5876,7 @@
       "title": "ROB RUN",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 78
+      "score": 74
     },
     {
       "id": "game-EN-1172470-3",
@@ -5885,7 +5885,7 @@
       "title": "Apex Legends",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 70
+      "score": 68
     },
     {
       "id": "game-EN-252490-4",
@@ -5894,7 +5894,7 @@
       "title": "Rust",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 67
+      "score": 65
     },
     {
       "id": "game-EN-440-5",
@@ -5903,7 +5903,7 @@
       "title": "Team Fortress 2",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-EN-431960-6",
@@ -5912,7 +5912,7 @@
       "title": "Wallpaper Engine",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 66
+      "score": 64
     },
     {
       "id": "game-EN-413150-7",
@@ -5921,7 +5921,7 @@
       "title": "Stardew Valley",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-EN-236390-8",
@@ -5930,7 +5930,7 @@
       "title": "War Thunder",
       "plat": "PC",
       "time": "Story 120m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-EN-359550-9",
@@ -5939,7 +5939,7 @@
       "title": "Tom Clancy's Rainbow Six Siege",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 64
+      "score": 63
     },
     {
       "id": "game-EN-2767030-10",
@@ -5948,25 +5948,25 @@
       "title": "Marvel Rivals",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 64
-    },
-    {
-      "id": "game-EN-3240220-11",
-      "c": "EN",
-      "cat": "game",
-      "title": "Grand Theft Auto V Enhanced",
-      "plat": "Switch",
-      "time": "Story 120m",
       "score": 63
     },
     {
-      "id": "game-EN-230410-12",
+      "id": "game-EN-230410-11",
       "c": "EN",
       "cat": "game",
       "title": "Warframe",
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 62
+    },
+    {
+      "id": "game-EN-3240220-12",
+      "c": "EN",
+      "cat": "game",
+      "title": "Grand Theft Auto V Enhanced",
       "plat": "PC",
       "time": "Match 20m",
-      "score": 63
+      "score": 62
     },
     {
       "id": "game-EN-1623730-13",
@@ -5975,25 +5975,25 @@
       "title": "Palworld",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 63
-    },
-    {
-      "id": "game-EN-1091500-14",
-      "c": "EN",
-      "cat": "game",
-      "title": "Cyberpunk 2077",
-      "plat": "Xbox",
-      "time": "Story 120m",
       "score": 62
     },
     {
-      "id": "game-EN-1203220-15",
+      "id": "game-EN-1203220-14",
       "c": "EN",
       "cat": "game",
       "title": "NARAKA: BLADEPOINT",
+      "plat": "Xbox",
+      "time": "Story 120m",
+      "score": 61
+    },
+    {
+      "id": "game-EN-1091500-15",
+      "c": "EN",
+      "cat": "game",
+      "title": "Cyberpunk 2077",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-EN-1174180-16",
@@ -6002,7 +6002,7 @@
       "title": "Red Dead Redemption 2",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-EN-438100-17",
@@ -6011,7 +6011,7 @@
       "title": "VRChat",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 61
+      "score": 60
     },
     {
       "id": "game-EN-1086940-18",
@@ -6020,58 +6020,58 @@
       "title": "Baldur's Gate 3",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 61
+      "score": 60
     },
     {
-      "id": "game-EN-381210-19",
+      "id": "game-EN-322170-19",
+      "c": "EN",
+      "cat": "game",
+      "title": "Geometry Dash",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 60
+    },
+    {
+      "id": "game-EN-381210-20",
       "c": "EN",
       "cat": "game",
       "title": "Dead by Daylight",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 61
-    },
-    {
-      "id": "game-EN-221100-20",
-      "c": "EN",
-      "cat": "game",
-      "title": "DayZ",
       "plat": "PC",
       "time": "Story 120m",
       "score": 60
     },
     {
-      "id": "game-EN-108600-21",
+      "id": "game-EN-221100-21",
       "c": "EN",
       "cat": "game",
-      "title": "Project Zomboid",
+      "title": "DayZ",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 60
+      "score": 59
     },
     {
-      "id": "game-EN-227300-22",
-      "c": "EN",
-      "cat": "game",
-      "title": "Euro Truck Simulator 2",
-      "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 60
-    },
-    {
-      "id": "game-EN-322330-23",
+      "id": "game-EN-322330-22",
       "c": "EN",
       "cat": "game",
       "title": "Don't Starve Together",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 60
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 59
     },
     {
-      "id": "game-EN-322170-24",
+      "id": "game-EN-227300-23",
       "c": "EN",
       "cat": "game",
-      "title": "Geometry Dash",
+      "title": "Euro Truck Simulator 2",
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 59
+    },
+    {
+      "id": "game-EN-108600-24",
+      "c": "EN",
+      "cat": "game",
+      "title": "Project Zomboid",
       "plat": "PC",
       "time": "Match 20m",
       "score": 59
@@ -6092,16 +6092,16 @@
       "title": "Terraria",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-EN-1808500-27",
+      "id": "game-EN-1245620-27",
       "c": "EN",
       "cat": "game",
-      "title": "ARC Raiders",
+      "title": "ELDEN RING",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-EN-261550-28",
@@ -6110,130 +6110,130 @@
       "title": "Mount & Blade II: Bannerlord",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-EN-1245620-29",
+      "id": "game-EN-1808500-29",
       "c": "EN",
       "cat": "game",
-      "title": "ELDEN RING",
+      "title": "ARC Raiders",
       "plat": "PS5",
       "time": "Story 120m",
       "score": 58
     },
     {
-      "id": "game-EN-1867240-30",
-      "c": "EN",
-      "cat": "game",
-      "title": "WARDOGS",
-      "plat": "Xbox",
-      "time": "Match 20m",
-      "score": 58
-    },
-    {
-      "id": "game-EN-553850-31",
-      "c": "EN",
-      "cat": "game",
-      "title": "HELLDIVERS 2",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 58
-    },
-    {
-      "id": "game-EN-289070-32",
+      "id": "game-EN-289070-30",
       "c": "EN",
       "cat": "game",
       "title": "Sid Meier’s Civilization VI",
+      "plat": "Xbox",
+      "time": "Match 20m",
+      "score": 57
+    },
+    {
+      "id": "game-EN-1867240-31",
+      "c": "EN",
+      "cat": "game",
+      "title": "WARDOGS",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 57
+    },
+    {
+      "id": "game-EN-2246340-32",
+      "c": "EN",
+      "cat": "game",
+      "title": "Monster Hunter Wilds",
       "plat": "PC",
       "time": "Story 120m",
       "score": 57
     },
     {
-      "id": "game-EN-4115450-33",
+      "id": "game-EN-892970-33",
       "c": "EN",
       "cat": "game",
-      "title": "Phantom Blade Zero",
+      "title": "Valheim",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 57
     },
     {
-      "id": "game-EN-1426210-34",
+      "id": "game-EN-4115450-34",
+      "c": "EN",
+      "cat": "game",
+      "title": "Phantom Blade Zero",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-EN-250900-35",
+      "c": "EN",
+      "cat": "game",
+      "title": "The Binding of Isaac: Rebirth",
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 56
+    },
+    {
+      "id": "game-EN-1030300-36",
+      "c": "EN",
+      "cat": "game",
+      "title": "Hollow Knight: Silksong",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 56
+    },
+    {
+      "id": "game-EN-4000-37",
+      "c": "EN",
+      "cat": "game",
+      "title": "Garry's Mod",
+      "plat": "PS5",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-EN-1426210-38",
       "c": "EN",
       "cat": "game",
       "title": "It Takes Two",
       "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 57
-    },
-    {
-      "id": "game-EN-2246340-35",
-      "c": "EN",
-      "cat": "game",
-      "title": "Monster Hunter Wilds",
-      "plat": "Switch",
       "time": "Story 120m",
-      "score": 57
-    },
-    {
-      "id": "game-EN-250900-36",
-      "c": "EN",
-      "cat": "game",
-      "title": "The Binding of Isaac: Rebirth",
-      "plat": "PC",
-      "time": "Match 20m",
       "score": 56
     },
     {
-      "id": "game-EN-1222670-37",
+      "id": "game-EN-1222670-39",
       "c": "EN",
       "cat": "game",
       "title": "The Sims 4",
-      "plat": "PS5",
-      "time": "Session 45m",
-      "score": 56
+      "plat": "Switch",
+      "time": "Match 20m",
+      "score": 55
     },
     {
-      "id": "game-EN-4000-38",
-      "c": "EN",
-      "cat": "game",
-      "title": "Garry's Mod",
-      "plat": "Xbox",
-      "time": "Story 120m",
-      "score": 56
-    },
-    {
-      "id": "game-EN-2622380-39",
+      "id": "game-EN-2622380-40",
       "c": "EN",
       "cat": "game",
       "title": "ELDEN RING NIGHTREIGN",
-      "plat": "Switch",
-      "time": "Match 20m",
-      "score": 56
-    },
-    {
-      "id": "game-EN-3241660-40",
-      "c": "EN",
-      "cat": "game",
-      "title": "R.E.P.O.",
       "plat": "PC",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-EN-292030-41",
+      "id": "game-EN-284160-41",
       "c": "EN",
       "cat": "game",
-      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "title": "BeamNG.drive",
       "plat": "PS5",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-EN-284160-42",
+      "id": "game-EN-3241660-42",
       "c": "EN",
       "cat": "game",
-      "title": "BeamNG.drive",
+      "title": "R.E.P.O.",
       "plat": "Xbox",
       "time": "Match 20m",
       "score": 55
@@ -6248,64 +6248,64 @@
       "score": 55
     },
     {
-      "id": "game-EN-251570-44",
+      "id": "game-EN-990080-44",
       "c": "EN",
       "cat": "game",
-      "title": "7 Days to Die",
+      "title": "Hogwarts Legacy",
       "plat": "PC",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-EN-1818450-45",
+      "id": "game-EN-292030-45",
       "c": "EN",
       "cat": "game",
-      "title": "STALZONE",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-EN-594650-46",
+      "id": "game-EN-251570-46",
       "c": "EN",
       "cat": "game",
-      "title": "Hunt: Showdown 1896",
+      "title": "7 Days to Die",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-EN-526870-47",
+      "id": "game-EN-1818450-47",
       "c": "EN",
       "cat": "game",
-      "title": "Satisfactory",
+      "title": "STALZONE",
       "plat": "Switch",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-EN-346110-48",
+      "id": "game-EN-3164500-48",
       "c": "EN",
       "cat": "game",
-      "title": "ARK: Survival Evolved",
+      "title": "Schedule I",
       "plat": "PC",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-EN-3164500-49",
+      "id": "game-EN-346110-49",
       "c": "EN",
       "cat": "game",
-      "title": "Schedule I",
+      "title": "ARK: Survival Evolved",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-GL-578080-0",
+      "id": "game-GL-730-0",
       "c": "GL",
       "cat": "game",
-      "title": "PUBG: BATTLEGROUNDS",
+      "title": "Counter-Strike 2",
       "plat": "PC",
       "time": "Match 20m",
       "score": 100
@@ -6317,7 +6317,7 @@
       "title": "Dota 2",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 97
+      "score": 85
     },
     {
       "id": "game-GL-2694490-2",
@@ -6326,7 +6326,7 @@
       "title": "Path of Exile 2",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 83
+      "score": 77
     },
     {
       "id": "game-GL-4262460-3",
@@ -6335,7 +6335,7 @@
       "title": "ROB RUN",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 78
+      "score": 73
     },
     {
       "id": "game-GL-1172470-4",
@@ -6344,7 +6344,7 @@
       "title": "Apex Legends",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 70
+      "score": 67
     },
     {
       "id": "game-GL-252490-5",
@@ -6353,7 +6353,7 @@
       "title": "Rust",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-GL-440-6",
@@ -6362,7 +6362,7 @@
       "title": "Team Fortress 2",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 66
+      "score": 65
     },
     {
       "id": "game-GL-431960-7",
@@ -6371,7 +6371,7 @@
       "title": "Wallpaper Engine",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-GL-413150-8",
@@ -6380,7 +6380,7 @@
       "title": "Stardew Valley",
       "plat": "PC",
       "time": "Story 120m",
-      "score": 65
+      "score": 64
     },
     {
       "id": "game-GL-236390-9",
@@ -6389,7 +6389,7 @@
       "title": "War Thunder",
       "plat": "PS5",
       "time": "Match 20m",
-      "score": 65
+      "score": 63
     },
     {
       "id": "game-GL-359550-10",
@@ -6398,7 +6398,7 @@
       "title": "Tom Clancy's Rainbow Six Siege",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 64
+      "score": 63
     },
     {
       "id": "game-GL-2767030-11",
@@ -6410,22 +6410,22 @@
       "score": 63
     },
     {
-      "id": "game-GL-3240220-12",
-      "c": "GL",
-      "cat": "game",
-      "title": "Grand Theft Auto V Enhanced",
-      "plat": "PC",
-      "time": "Match 20m",
-      "score": 63
-    },
-    {
-      "id": "game-GL-230410-13",
+      "id": "game-GL-230410-12",
       "c": "GL",
       "cat": "game",
       "title": "Warframe",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 62
+    },
+    {
+      "id": "game-GL-3240220-13",
+      "c": "GL",
+      "cat": "game",
+      "title": "Grand Theft Auto V Enhanced",
       "plat": "PS5",
       "time": "Session 45m",
-      "score": 63
+      "score": 62
     },
     {
       "id": "game-GL-1623730-14",
@@ -6434,25 +6434,25 @@
       "title": "Palworld",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 62
+      "score": 61
     },
     {
-      "id": "game-GL-1091500-15",
-      "c": "GL",
-      "cat": "game",
-      "title": "Cyberpunk 2077",
-      "plat": "Switch",
-      "time": "Match 20m",
-      "score": 62
-    },
-    {
-      "id": "game-GL-1203220-16",
+      "id": "game-GL-1203220-15",
       "c": "GL",
       "cat": "game",
       "title": "NARAKA: BLADEPOINT",
+      "plat": "Switch",
+      "time": "Match 20m",
+      "score": 61
+    },
+    {
+      "id": "game-GL-1091500-16",
+      "c": "GL",
+      "cat": "game",
+      "title": "Cyberpunk 2077",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 62
+      "score": 61
     },
     {
       "id": "game-GL-1174180-17",
@@ -6461,7 +6461,7 @@
       "title": "Red Dead Redemption 2",
       "plat": "PS5",
       "time": "Story 120m",
-      "score": 61
+      "score": 60
     },
     {
       "id": "game-GL-438100-18",
@@ -6470,7 +6470,7 @@
       "title": "VRChat",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 61
+      "score": 60
     },
     {
       "id": "game-GL-1086940-19",
@@ -6479,58 +6479,58 @@
       "title": "Baldur's Gate 3",
       "plat": "Switch",
       "time": "Session 45m",
-      "score": 61
+      "score": 60
     },
     {
-      "id": "game-GL-381210-20",
+      "id": "game-GL-322170-20",
       "c": "GL",
       "cat": "game",
-      "title": "Dead by Daylight",
+      "title": "Geometry Dash",
       "plat": "PC",
       "time": "Story 120m",
       "score": 60
     },
     {
-      "id": "game-GL-221100-21",
+      "id": "game-GL-381210-21",
       "c": "GL",
       "cat": "game",
-      "title": "DayZ",
+      "title": "Dead by Daylight",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 60
     },
     {
-      "id": "game-GL-108600-22",
+      "id": "game-GL-221100-22",
       "c": "GL",
       "cat": "game",
-      "title": "Project Zomboid",
+      "title": "DayZ",
       "plat": "Xbox",
       "time": "Session 45m",
-      "score": 60
+      "score": 59
     },
     {
-      "id": "game-GL-227300-23",
-      "c": "GL",
-      "cat": "game",
-      "title": "Euro Truck Simulator 2",
-      "plat": "Switch",
-      "time": "Story 120m",
-      "score": 60
-    },
-    {
-      "id": "game-GL-322330-24",
+      "id": "game-GL-322330-23",
       "c": "GL",
       "cat": "game",
       "title": "Don't Starve Together",
-      "plat": "PC",
-      "time": "Match 20m",
-      "score": 60
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 59
     },
     {
-      "id": "game-GL-322170-25",
+      "id": "game-GL-227300-24",
       "c": "GL",
       "cat": "game",
-      "title": "Geometry Dash",
+      "title": "Euro Truck Simulator 2",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 59
+    },
+    {
+      "id": "game-GL-108600-25",
+      "c": "GL",
+      "cat": "game",
+      "title": "Project Zomboid",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 59
@@ -6542,7 +6542,7 @@
       "title": "Left 4 Dead 2",
       "plat": "Xbox",
       "time": "Story 120m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-GL-105600-27",
@@ -6551,16 +6551,16 @@
       "title": "Terraria",
       "plat": "Switch",
       "time": "Match 20m",
-      "score": 59
+      "score": 58
     },
     {
-      "id": "game-GL-1808500-28",
+      "id": "game-GL-1245620-28",
       "c": "GL",
       "cat": "game",
-      "title": "ARC Raiders",
+      "title": "ELDEN RING",
       "plat": "PC",
       "time": "Session 45m",
-      "score": 59
+      "score": 58
     },
     {
       "id": "game-GL-261550-29",
@@ -6572,127 +6572,127 @@
       "score": 58
     },
     {
-      "id": "game-GL-1245620-30",
+      "id": "game-GL-1808500-30",
       "c": "GL",
       "cat": "game",
-      "title": "ELDEN RING",
+      "title": "ARC Raiders",
       "plat": "Xbox",
       "time": "Match 20m",
-      "score": 58
+      "score": 57
     },
     {
-      "id": "game-GL-1867240-31",
+      "id": "game-GL-289070-31",
+      "c": "GL",
+      "cat": "game",
+      "title": "Sid Meier’s Civilization VI",
+      "plat": "Switch",
+      "time": "Session 45m",
+      "score": 57
+    },
+    {
+      "id": "game-GL-1867240-32",
       "c": "GL",
       "cat": "game",
       "title": "WARDOGS",
-      "plat": "Switch",
-      "time": "Session 45m",
-      "score": 58
-    },
-    {
-      "id": "game-GL-553850-32",
-      "c": "GL",
-      "cat": "game",
-      "title": "HELLDIVERS 2",
       "plat": "PC",
       "time": "Story 120m",
       "score": 57
     },
     {
-      "id": "game-GL-289070-33",
+      "id": "game-GL-2246340-33",
       "c": "GL",
       "cat": "game",
-      "title": "Sid Meier’s Civilization VI",
+      "title": "Monster Hunter Wilds",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 57
     },
     {
-      "id": "game-GL-4115450-34",
+      "id": "game-GL-892970-34",
+      "c": "GL",
+      "cat": "game",
+      "title": "Valheim",
+      "plat": "Xbox",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-GL-4115450-35",
       "c": "GL",
       "cat": "game",
       "title": "Phantom Blade Zero",
-      "plat": "Xbox",
-      "time": "Session 45m",
-      "score": 57
+      "plat": "Switch",
+      "time": "Story 120m",
+      "score": 56
     },
     {
-      "id": "game-GL-1426210-35",
+      "id": "game-GL-250900-36",
+      "c": "GL",
+      "cat": "game",
+      "title": "The Binding of Isaac: Rebirth",
+      "plat": "PC",
+      "time": "Match 20m",
+      "score": 56
+    },
+    {
+      "id": "game-GL-1030300-37",
+      "c": "GL",
+      "cat": "game",
+      "title": "Hollow Knight: Silksong",
+      "plat": "PS5",
+      "time": "Session 45m",
+      "score": 56
+    },
+    {
+      "id": "game-GL-4000-38",
+      "c": "GL",
+      "cat": "game",
+      "title": "Garry's Mod",
+      "plat": "Xbox",
+      "time": "Story 120m",
+      "score": 56
+    },
+    {
+      "id": "game-GL-1426210-39",
       "c": "GL",
       "cat": "game",
       "title": "It Takes Two",
       "plat": "Switch",
-      "time": "Story 120m",
-      "score": 57
-    },
-    {
-      "id": "game-GL-2246340-36",
-      "c": "GL",
-      "cat": "game",
-      "title": "Monster Hunter Wilds",
-      "plat": "PC",
       "time": "Match 20m",
-      "score": 57
+      "score": 55
     },
     {
-      "id": "game-GL-250900-37",
-      "c": "GL",
-      "cat": "game",
-      "title": "The Binding of Isaac: Rebirth",
-      "plat": "PS5",
-      "time": "Session 45m",
-      "score": 56
-    },
-    {
-      "id": "game-GL-1222670-38",
+      "id": "game-GL-1222670-40",
       "c": "GL",
       "cat": "game",
       "title": "The Sims 4",
-      "plat": "Xbox",
-      "time": "Story 120m",
-      "score": 56
-    },
-    {
-      "id": "game-GL-4000-39",
-      "c": "GL",
-      "cat": "game",
-      "title": "Garry's Mod",
-      "plat": "Switch",
-      "time": "Match 20m",
-      "score": 56
-    },
-    {
-      "id": "game-GL-2622380-40",
-      "c": "GL",
-      "cat": "game",
-      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PC",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-GL-3241660-41",
+      "id": "game-GL-2622380-41",
       "c": "GL",
       "cat": "game",
-      "title": "R.E.P.O.",
+      "title": "ELDEN RING NIGHTREIGN",
       "plat": "PS5",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-GL-292030-42",
+      "id": "game-GL-284160-42",
       "c": "GL",
       "cat": "game",
-      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "title": "BeamNG.drive",
       "plat": "Xbox",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-GL-284160-43",
+      "id": "game-GL-3241660-43",
       "c": "GL",
       "cat": "game",
-      "title": "BeamNG.drive",
+      "title": "R.E.P.O.",
       "plat": "Switch",
       "time": "Session 45m",
       "score": 55
@@ -6707,46 +6707,46 @@
       "score": 55
     },
     {
-      "id": "game-GL-251570-45",
+      "id": "game-GL-990080-45",
       "c": "GL",
       "cat": "game",
-      "title": "7 Days to Die",
+      "title": "Hogwarts Legacy",
       "plat": "PS5",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-GL-1818450-46",
+      "id": "game-GL-292030-46",
       "c": "GL",
       "cat": "game",
-      "title": "STALZONE",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
       "plat": "Xbox",
       "time": "Session 45m",
       "score": 55
     },
     {
-      "id": "game-GL-594650-47",
+      "id": "game-GL-251570-47",
       "c": "GL",
       "cat": "game",
-      "title": "Hunt: Showdown 1896",
+      "title": "7 Days to Die",
       "plat": "Switch",
       "time": "Story 120m",
       "score": 55
     },
     {
-      "id": "game-GL-526870-48",
+      "id": "game-GL-1818450-48",
       "c": "GL",
       "cat": "game",
-      "title": "Satisfactory",
+      "title": "STALZONE",
       "plat": "PC",
       "time": "Match 20m",
       "score": 55
     },
     {
-      "id": "game-GL-346110-49",
+      "id": "game-GL-3164500-49",
       "c": "GL",
       "cat": "game",
-      "title": "ARK: Survival Evolved",
+      "title": "Schedule I",
       "plat": "PS5",
       "time": "Session 45m",
       "score": 55
